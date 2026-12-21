@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>French Verb Conjugator — All Tenses with Être, Avoir, Aller | Toolingua</title>
+<meta name="description" content="Conjugate 70+ common French verbs in présent, passé composé, imparfait, futur, conditionnel and subjonctif. Irregular verbs included; regular -er, -ir and -re verbs are derived automatically." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="French Verb Conjugator — All Tenses with Être, Avoir, Aller | Toolingua" />
+<meta property="og:description" content="Conjugate 70+ common French verbs in présent, passé composé, imparfait, futur, conditionnel and subjonctif. Irregular verbs included; regular -er, -ir and -re verbs are derived automatically." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/french-verb-conjugator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/french-verb-conjugator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "French Verb Conjugator — All Tenses with Être, Avoir, Aller", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/french-verb-conjugator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>French Verb Conjugator</h1>
+<p class="sub">Type a French infinitive and see six tenses, all persons, instantly.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+<p class="muted" data-i18n="fallbackNote"></p>
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+ <div class="grid"><label class="f"><span data-i18n="verb"></span><input type="text" id="verbIn" value="être" autocomplete="off"></label>
+ <label class="f"><span data-i18n="pick"></span><select id="verbSel"></select></label></div>
+ <div id="verbOut"></div></section>
+<section class="calc" lang="en">
+<h2>How to use this French verb conjugator</h2><p>Type any infinitive — <em>être</em>, <em>aller</em>, <em>finir</em> — or pick from the list of more than 70 common verbs. You instantly get six tenses for all six persons: présent, passé composé, imparfait, futur simple, conditionnel présent and subjonctif présent, plus the auxiliary verb and past participle. For example, <em>être</em> gives <em>je suis, tu es, il est…</em> in the present and <em>que je sois</em> in the subjunctive.</p><h3>Irregular and regular verbs</h3><p>The built-in list covers the irregular verbs learners actually meet: être, avoir, aller, faire, pouvoir, vouloir, venir, prendre, boire, connaître and more, including spelling-change verbs like <em>manger</em> (nous mangeons), <em>acheter</em> (j'achète) and <em>appeler</em> (j'appelle). If you type a regular -er, -ir or -re verb that is not in the list, the page derives it with the standard rules and labels it as derived, so you know to double-check before an exam.</p><h3>Study tip</h3><p>For TCF and DELF preparation, drill one verb family at a time: first the présent, then passé composé with the correct auxiliary (avoir or être), then imparfait versus passé composé in short sentences about your day.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../french-number-converter/">French Number Converter</a><a href="../tcf-score-converter/">TCF Score Converter</a><a href="../recipe-scaler/">Recipe Scaler</a><a href="../cup-to-grams/">Cups to Grams Converter</a><a href="../oven-temperature-converter/">Oven Temperature Converter</a><a href="../bakers-percentage-calculator/">Baker&#x27;s Percentage Calculator</a><a href="../compound-interest-calculator/">Compound Interest Calculator</a><a href="../stock-average-down-calculator/">Stock Average Down Calculator</a><a href="../dividend-yield-calculator/">Dividend Yield Calculator</a><a href="../kelly-criterion-calculator/">Kelly Criterion Calculator</a><a href="../french-date-pronunciation/">French Date Pronunciation</a><a href="../number-to-words/">Number to Words Converter</a><a href="../roman-numeral-converter/">Roman Numeral Converter</a><a href="../word-counter/">Word Counter</a><a href="../case-converter/">Case Converter</a><a href="../password-generator/">Password Generator</a><a href="../unit-converter/">Unit Converter</a><a href="../age-calculator/">Age Calculator</a><a href="../percentage-calculator/">Percentage Calculator</a><a href="../chinese-age-calculator/">虛歲實歲計算 Chinese Age Calculator</a><a href="../lunar-calendar-converter/">國曆農曆轉換 Lunar Calendar Converter</a><a href="../chinese-zodiac-calculator/">Chinese Zodiac Calculator</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../privacy.html">Privacy</a> · <a href="../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"h": "Conjugate a French verb", "d": "70+ built-in verbs including irregulars. Unknown regular -er / -ir / -re verbs are derived and marked.", "verb": "Infinitive", "pick": "Or pick a common verb", "auxLabel": "Auxiliary", "ppLabel": "Past participle", "derivedNote": "derived with regular rules — verify before exams", "notFound": "Verb not recognised. Try an infinitive ending in -er, -ir or -re, e.g. parler, finir, vendre.", "backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool."}, "zh-Hant": {"h": "法文動詞變化查詢", "d": "內建 70 個以上常用動詞（含不規則）。查不到的規則 -er／-ir／-re 動詞會自動推導並標明。", "verb": "動詞原形", "pick": "或選常用動詞", "auxLabel": "助動詞", "ppLabel": "過去分詞", "derivedNote": "以規則推導，考試前請再核對", "notFound": "無法辨識。請輸入 -er、-ir 或 -re 結尾的原形，例如 parler、finir、vendre。", "backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+const PRON=['je','tu','il/elle','nous','vous','ils/elles'];
+function conj(p,form){if(p==='je'&&/^[aeiouyàâéèêëîïôöùûüh]/i.test(form))return "j'"+form;return p+' '+form;}
+// p=present[6], pp=past participle, aux, imp=imparfait stem, fut=futur stem, subj=subjonctif[6] or stem
+const V={
+'être':{p:['suis','es','est','sommes','êtes','sont'],pp:'été',aux:'avoir',imp:'ét',fut:'ser',subj:['sois','sois','soit','soyons','soyez','soient']},
+'avoir':{p:['ai','as','a','avons','avez','ont'],pp:'eu',aux:'avoir',imp:'av',fut:'aur',subj:['aie','aies','ait','ayons','ayez','aient']},
+'aller':{p:['vais','vas','va','allons','allez','vont'],pp:'allé',aux:'être',imp:'all',fut:'ir',subj:['aille','ailles','aille','allions','alliez','aillent']},
+'faire':{p:['fais','fais','fait','faisons','faites','font'],pp:'fait',aux:'avoir',imp:'fais',fut:'fer',subj:['fasse','fasses','fasse','fassions','fassiez','fassent']},
+'pouvoir':{p:['peux','peux','peut','pouvons','pouvez','peuvent'],pp:'pu',aux:'avoir',imp:'pouv',fut:'pourr',subj:['puisse','puisses','puisse','puissions','puissiez','puissent']},
+'vouloir':{p:['veux','veux','veut','voulons','voulez','veulent'],pp:'voulu',aux:'avoir',imp:'voul',fut:'voudr',subj:['veuille','veuilles','veuille','voulions','vouliez','veuillent']},
+'devoir':{p:['dois','dois','doit','devons','devez','doivent'],pp:'dû',aux:'avoir',imp:'dev',fut:'devr',subj:['doive','doives','doive','devions','deviez','doivent']},
+'savoir':{p:['sais','sais','sait','savons','savez','savent'],pp:'su',aux:'avoir',imp:'sav',fut:'saur',subj:['sache','saches','sache','sachions','sachiez','sachent']},
+'venir':{p:['viens','viens','vient','venons','venez','viennent'],pp:'venu',aux:'être',imp:'ven',fut:'viendr',subj:['vienne','viennes','vienne','venions','veniez','viennent']},
+'revenir':{p:['reviens','reviens','revient','revenons','revenez','reviennent'],pp:'revenu',aux:'être',imp:'reven',fut:'reviendr',subj:['revienne','reviennes','revienne','revenions','reveniez','reviennent']},
+'devenir':{p:['deviens','deviens','devient','devenons','devenez','deviennent'],pp:'devenu',aux:'être',imp:'deven',fut:'deviendr',subj:['devienne','deviennes','devienne','devenions','deveniez','deviennent']},
+'prendre':{p:['prends','prends','prend','prenons','prenez','prennent'],pp:'pris',aux:'avoir',imp:'pren',fut:'prendr',subj:['prenne','prennes','prenne','prenions','preniez','prennent']},
+'mettre':{p:['mets','mets','met','mettons','mettez','mettent'],pp:'mis',aux:'avoir',imp:'mett',fut:'mettr',subj:['mette','mettes','mette','mettions','mettiez','mettent']},
+'dire':{p:['dis','dis','dit','disons','dites','disent'],pp:'dit',aux:'avoir',imp:'dis',fut:'dir',subj:['dise','dises','dise','disions','disiez','disent']},
+'voir':{p:['vois','vois','voit','voyons','voyez','voient'],pp:'vu',aux:'avoir',imp:'voy',fut:'verr',subj:['voie','voies','voie','voyions','voyiez','voient']},
+'connaître':{p:['connais','connais','connaît','connaissons','connaissez','connaissent'],pp:'connu',aux:'avoir',imp:'connaiss',fut:'connaîtr',subj:['connaisse','connaisses','connaisse','connaissions','connaissiez','connaissent']},
+'écrire':{p:['écris','écris','écrit','écrivons','écrivez','écrivent'],pp:'écrit',aux:'avoir',imp:'écriv',fut:'écrir',subj:['écrive','écrives','écrive','écrivions','écriviez','écrivent']},
+'lire':{p:['lis','lis','lit','lisons','lisez','lisent'],pp:'lu',aux:'avoir',imp:'lis',fut:'lir',subj:['lise','lises','lise','lisions','lisiez','lisent']},
+'suivre':{p:['suis','suis','suit','suivons','suivez','suivent'],pp:'suivi',aux:'avoir',imp:'suiv',fut:'suivr',subj:['suive','suives','suive','suivions','suiviez','suivent']},
+'vivre':{p:['vis','vis','vit','vivons','vivez','vivent'],pp:'vécu',aux:'avoir',imp:'viv',fut:'vivr',subj:['vive','vives','vive','vivions','viviez','vivent']},
+'mourir':{p:['meurs','meurs','meurt','mourons','mourez','meurent'],pp:'mort',aux:'être',imp:'mour',fut:'mourr',subj:['meure','meures','meure','mourions','mouriez','meurent']},
+'naître':{p:['nais','nais','naît','naissons','naissez','naissent'],pp:'né',aux:'être',imp:'naiss',fut:'naîtr',subj:['naisse','naisses','naisse','naissions','naissiez','naissent']},
+'recevoir':{p:['reçois','reçois','reçoit','recevons','recevez','reçoivent'],pp:'reçu',aux:'avoir',imp:'recev',fut:'recevr',subj:['reçoive','reçoives','reçoive','recevions','receviez','reçoivent']},
+'boire':{p:['bois','bois','boit','buvons','buvez','boivent'],pp:'bu',aux:'avoir',imp:'buv',fut:'boir',subj:['boive','boives','boive','buvions','buviez','boivent']},
+'croire':{p:['crois','crois','croit','croyons','croyez','croient'],pp:'cru',aux:'avoir',imp:'croy',fut:'croir',subj:['croie','croies','croie','croyions','croyiez','croient']},
+'ouvrir':{p:['ouvre','ouvres','ouvre','ouvrons','ouvrez','ouvrent'],pp:'ouvert',aux:'avoir',imp:'ouvr',fut:'ouvrir',subj:['ouvre','ouvres','ouvre','ouvrions','ouvriez','ouvrent']},
+'offrir':{p:['offre','offres','offre','offrons','offrez','offrent'],pp:'offert',aux:'avoir',imp:'offr',fut:'offrir',subj:['offre','offres','offre','offrions','offriez','offrent']},
+'découvrir':{p:['découvre','découvres','découvre','découvrons','découvrez','découvrent'],pp:'découvert',aux:'avoir',imp:'découvr',fut:'découvrir',subj:['découvre','découvres','découvre','découvrions','découvriez','découvrent']},
+'partir':{p:['pars','pars','part','partons','partez','partent'],pp:'parti',aux:'être',imp:'part',fut:'partir',subj:['parte','partes','parte','partions','partiez','partent']},
+'sortir':{p:['sors','sors','sort','sortons','sortez','sortent'],pp:'sorti',aux:'être',imp:'sort',fut:'sortir',subj:['sorte','sortes','sorte','sortions','sortiez','sortent']},
+'dormir':{p:['dors','dors','dort','dormons','dormez','dorment'],pp:'dormi',aux:'avoir',imp:'dorm',fut:'dormir',subj:['dorme','dormes','dorme','dormions','dormiez','dorment']},
+'manger':{p:['mange','manges','mange','mangeons','mangez','mangent'],pp:'mangé',aux:'avoir',imp:'mange',fut:'manger',subj:['mange','manges','mange','mangions','mangiez','mangent']},
+'commencer':{p:['commence','commences','commence','commençons','commencez','commencent'],pp:'commencé',aux:'avoir',imp:'commenç',fut:'commencer',subj:['commence','commences','commence','commencions','commenciez','commencent']},
+'acheter':{p:['achète','achètes','achète','achetons','achetez','achètent'],pp:'acheté',aux:'avoir',imp:'achet',fut:'achèter',subj:['achète','achètes','achète','achetions','achetiez','achètent']},
+'appeler':{p:['appelle','appelles','appelle','appelons','appelez','appellent'],pp:'appelé',aux:'avoir',imp:'appel',fut:'appeller',subj:['appelle','appelles','appelle','appelions','appeliez','appellent']},
+'préférer':{p:['préfère','préfères','préfère','préférons','préférez','préfèrent'],pp:'préféré',aux:'avoir',imp:'préfér',fut:'préférer',subj:['préfère','préfères','préfère','préférions','préfériez','préfèrent']},
+'arriver':{reg:'er',aux:'être'},'entrer':{reg:'er',aux:'être'},'rester':{reg:'er',aux:'être'},'tomber':{reg:'er',aux:'être'},'monter':{reg:'er',aux:'être'},'descendre':{reg:'re',aux:'être'},
+'parler':{reg:'er'},'aimer':{reg:'er'},'regarder':{reg:'er'},'travailler':{reg:'er'},'écouter':{reg:'er'},'jouer':{reg:'er'},'étudier':{reg:'er'},'habiter':{reg:'er'},'chercher':{reg:'er'},'trouver':{reg:'er'},'donner':{reg:'er'},'penser':{reg:'er'},'demander':{reg:'er'},'porter':{reg:'er'},'passer':{reg:'er'},'cuisiner':{reg:'er'},'préparer':{reg:'er'},'visiter':{reg:'er'},'voyager':{p:['voyage','voyages','voyage','voyageons','voyagez','voyagent'],pp:'voyagé',aux:'avoir',imp:'voyage',fut:'voyager',subj:['voyage','voyages','voyage','voyagions','voyagiez','voyagent']},
+'finir':{reg:'ir'},'choisir':{reg:'ir'},'remplir':{reg:'ir'},'réussir':{reg:'ir'},'grandir':{reg:'ir'},'réfléchir':{reg:'ir'},'applaudir':{reg:'ir'},
+'vendre':{reg:'re'},'attendre':{reg:'re'},'répondre':{reg:'re'},'perdre':{reg:'re'},'entendre':{reg:'re'}
+};
+function regular(inf,type,aux){const stem=inf.slice(0,-2);let p,pp,imp,fut,subjStem;
+ if(type==='er'){p=[stem+'e',stem+'es',stem+'e',stem+'ons',stem+'ez',stem+'ent'];pp=stem+'é';imp=stem;fut=inf;subjStem=stem;}
+ else if(type==='ir'){p=[stem+'is',stem+'is',stem+'it',stem+'issons',stem+'issez',stem+'issent'];pp=stem+'i';imp=stem+'iss';fut=inf;subjStem=stem+'iss';}
+ else{p=[stem+'s',stem+'s',stem,stem+'ons',stem+'ez',stem+'ent'];pp=stem+'u';imp=stem;fut=inf.slice(0,-1);subjStem=stem;}
+ return{p:p,pp:pp,aux:aux||'avoir',imp:imp,fut:fut,subj:[subjStem+'e',subjStem+'es',subjStem+'e',subjStem+'ions',subjStem+'iez',subjStem+'ent']};}
+function getVerb(inf){inf=inf.trim().toLowerCase();const e=V[inf];
+ if(e){return{data:e.reg?regular(inf,e.reg,e.aux):e,known:true};}
+ if(/er$/.test(inf)&&inf.length>2)return{data:regular(inf,'er'),known:false};
+ if(/ir$/.test(inf)&&inf.length>2)return{data:regular(inf,'ir'),known:false};
+ if(/re$/.test(inf)&&inf.length>2)return{data:regular(inf,'re'),known:false};
+ return null;}
+function conjugate(inf){const g=getVerb(inf);if(!g)return null;const d=g.data;
+ const impEnd=['ais','ais','ait','ions','iez','aient'],futEnd=['ai','as','a','ons','ez','ont'];
+ const auxP=V[d.aux].p;
+ return{known:g.known,aux:d.aux,pp:d.pp,tenses:{
+  'Présent':d.p.map((f,i)=>conj(PRON[i],f)),
+  'Passé composé':auxP.map((f,i)=>conj(PRON[i],f)+' '+d.pp),
+  'Imparfait':impEnd.map((e,i)=>conj(PRON[i],d.imp+e)),
+  'Futur simple':futEnd.map((e,i)=>conj(PRON[i],d.fut+e)),
+  'Conditionnel présent':impEnd.map((e,i)=>conj(PRON[i],d.fut+e)),
+  'Subjonctif présent':d.subj.map((f,i)=>'que '+conj(PRON[i],f))}};}
+function renderVerb(){const inf=document.getElementById('verbIn').value;const r=conjugate(inf);const box=document.getElementById('verbOut');
+ if(!r){box.innerHTML='<p class="warn">'+t('notFound')+'</p>';return;}
+ let h='<p class="muted">'+t('auxLabel')+': <b>'+r.aux+'</b> · '+t('ppLabel')+': <b>'+r.pp+'</b>'+(r.known?'':' · '+t('derivedNote'))+'</p><div class="verbgrid">';
+ for(const name in r.tenses){h+='<div class="tense"><h3>'+name+'</h3><table>'+r.tenses[name].map(f=>'<tr><td>'+f+'</td></tr>').join('')+'</table></div>';}
+ box.innerHTML=h+'</div>';}
+document.getElementById('verbIn').addEventListener('input',renderVerb);
+document.getElementById('verbSel').addEventListener('change',e=>{document.getElementById('verbIn').value=e.target.value;renderVerb();});
+(function(){const sel=document.getElementById('verbSel');Object.keys(V).sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;sel.appendChild(o);});sel.value='être';})();
+window.__onLang=renderVerb;renderVerb();
+</script>
+</body>
+</html>

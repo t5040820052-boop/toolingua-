@@ -1,0 +1,12 @@
+{
+  // Cloudflare Workers static assets configuration for toolingua.com
+  // "name" must match the existing Cloudflare Worker project name
+  // (inferred from black-disk-ed0d.t5040820052.workers.dev).
+  // If the dashboard project name differs, change this before deploying.
+  "name": "black-disk-ed0d",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
