@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>百分比計算器 — 百分比、增減與折扣 | Toolingua</title>
+<meta name="description" content="三種百分比計算：Y 的 X%、百分比增減、折扣後售價。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="百分比計算器 — 百分比、增減與折扣 | Toolingua" />
+<meta property="og:description" content="三種百分比計算：Y 的 X%、百分比增減、折扣後售價。" />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/zh-hant/percentage-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/percentage-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/percentage-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/percentage-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/percentage-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/percentage-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/percentage-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/percentage-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/percentage-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/percentage-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/percentage-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/percentage-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/percentage-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/percentage-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/percentage-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/percentage-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/percentage-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/percentage-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Percentage Calculator — Percent Of, Change and Discount", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/percentage-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>百分比計算器</h1>
+<p class="sub">百分比、百分比變化與折扣。</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h1"></h2>
+ <div class="grid"><label class="f"><span data-i18n="pct"></span><input type="number" id="pcP" value="15" step="any"></label>
+ <label class="f"><span data-i18n="ofNum"></span><input type="number" id="pcN" value="200" step="any"></label></div>
+ <div class="result"><b id="pcOut1"></b></div></section>
+ <section class="calc"><h2 data-i18n="h2"></h2>
+ <div class="grid"><label class="f"><span data-i18n="fromV"></span><input type="number" id="pcFrom" value="80" step="any"></label>
+ <label class="f"><span data-i18n="toV"></span><input type="number" id="pcTo" value="100" step="any"></label></div>
+ <div class="result"><b id="pcOut2"></b></div></section>
+ <section class="calc"><h2 data-i18n="h3"></h2>
+ <div class="grid"><label class="f"><span data-i18n="price"></span><input type="number" id="pcPrice" value="120" step="any"></label>
+ <label class="f"><span data-i18n="off"></span><input type="number" id="pcOff" value="25" step="any"></label></div>
+ <div class="result"><b id="pcOut3"></b></div></section>
+<section class="calc" lang="zh-Hant">
+<h2>三個百分比公式</h2><p><strong>求百分比：</strong>數字乘百分比再除以 100——200 的 15% 是 30。<strong>百分比變化：</strong>新值減舊值、除以舊值、乘 100——80 升到 100 是增加 25%，100 跌回 80 只減少 20%，這種不對稱常令人意外。<strong>折扣：</strong>價格乘以 (1 − 折扣/100)；120 打 75 折（25% off）剩 90。</p><h3>百分點與百分比</h3><p>利率從 2% 升到 3%，是 1 個百分點，但相對增加 50%。新聞常混淆兩者，反應前先確認是哪一種。</p><h3>心算技巧</h3><p>10% 只是移小數點；15% 是 10% 加上 10% 的一半。Y 的 X% 永遠等於 X 的 Y%——50 的 8% 等於 8 的 50%，好算得多。</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">年齡計算器</a><a href="../bakers-percentage-calculator/">烘焙百分比計算器 — 含水量與麵團重量</a><a href="../bmi-calculator/">BMI 計算器</a><a href="../case-converter/">英文大小寫轉換器</a><a href="../chinese-age-calculator/">虛歲實歲計算</a><a href="../chinese-zodiac-calculator/">我的生肖是什麼？</a><a href="../circle-calculator/">圓計算器</a><a href="../combination-permutation-calculator/">組合與排列計算器</a><a href="../compound-interest-calculator/">複利計算器（每月定存）</a><a href="../cup-to-grams/">杯換克換算器（依食材）</a><a href="../dividend-yield-calculator/">股息殖利率計算器 — 殖利率與年收入</a><a href="../fraction-calculator/">分數計算器</a><a href="../french-date-pronunciation/">法文日期唸法</a><a href="../french-number-converter/">法文數字轉換器（含發音）</a><a href="../french-verb-conjugator/">法文動詞變位</a><a href="../gcd-lcm-calculator/">最大公因數與最小公倍數計算器</a><a href="../herons-formula-calculator/">海龍公式計算器</a><a href="../julian-calendar-converter/">儒略曆轉換器</a><a href="../kelly-criterion-calculator/">凱利公式計算器 — 最佳下注比例</a><a href="../loan-calculator/">貸款計算器</a><a href="../lunar-calendar-converter/">國曆農曆轉換</a><a href="../number-to-words/">數字轉英文單字</a><a href="../oven-temperature-converter/">烤箱溫度換算器 — °C、°F 與 Gas Mark</a><a href="../password-generator/">密碼產生器</a><a href="../prime-number-checker/">質數檢查器</a><a href="../pythagorean-theorem-calculator/">畢氏定理計算器</a><a href="../quadratic-formula-calculator/">二次公式計算器</a><a href="../recipe-scaler/">食譜份量換算器 — 調整份數與食材量</a><a href="../roman-numeral-converter/">羅馬數字轉換器</a><a href="../sequence-calculator/">數列計算器</a><a href="../sphere-calculator/">球體計算器</a><a href="../standard-deviation-calculator/">標準差計算器</a><a href="../stock-average-down-calculator/">股票攤平計算器 — 新平均成本</a><a href="../tcf-score-converter/">TCF 分數換算器 — 分數換 CEFR 等級</a><a href="../trapezoid-area-calculator/">梯形面積計算器</a><a href="../unit-converter/">單位換算器</a><a href="../word-counter/">字數計算器</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"h1": "What is X% of Y?", "pct": "Percent (%)", "ofNum": "Of number", "h2": "Percentage change", "fromV": "From", "toV": "To", "h3": "Discount price", "price": "Original price", "off": "Discount (%)", "save": "you save", "backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool."}, "zh-Hant": {"h1": "X% 的 Y 是多少？", "pct": "百分比 (%)", "ofNum": "的數字", "h2": "漲跌幅計算", "fromV": "原值", "toV": "新值", "h3": "折扣價計算", "price": "原價", "off": "折扣 (%)", "save": "省下", "backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。"}, "fr": {"h1": "Combien font X % de Y ?", "pct": "Pourcentage (%)", "ofNum": "Du nombre", "h2": "Variation en pourcentage", "fromV": "De", "toV": "À", "h3": "Prix après remise", "price": "Prix d'origine", "off": "Remise (%)", "save": "vous économisez", "backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil."}, "de": {"h1": "Was ist X% von Y?", "pct": "Prozent (%)", "ofNum": "Von Zahl", "h2": "Prozentuale Veränderung", "fromV": "Von", "toV": "Zu", "h3": "Rabattpreis", "price": "Originalpreis", "off": "Rabatt (%)", "save": "Sie sparen", "backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt."}, "es": {"h1": "¿Cuánto es X% de Y?", "pct": "Porcentaje (%)", "ofNum": "De (número)", "h2": "Cambio porcentual", "fromV": "Desde", "toV": "Hasta", "h3": "Precio con descuento", "price": "Precio original", "off": "Descuento (%)", "save": "ahorras", "backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta."}, "pt": {"h1": "Quanto é X% de Y?", "pct": "Porcentagem (%)", "ofNum": "Do número", "h2": "Variação percentual", "fromV": "De", "toV": "Para", "h3": "Preço com desconto", "price": "Preço original", "off": "Desconto (%)", "save": "você economiza", "backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta."}, "it": {"h1": "Quanto è X% di Y?", "pct": "Percentuale (%)", "ofNum": "Del numero", "h2": "Variazione percentuale", "fromV": "Da", "toV": "A", "h3": "Prezzo scontato", "price": "Prezzo originale", "off": "Sconto (%)", "save": "risparmi", "backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese."}, "nl": {"h1": "Wat is X% van Y?", "pct": "Percentage (%)", "ofNum": "Van getal", "h2": "Procentuele verandering", "fromV": "Van", "toV": "Naar", "h3": "Kortingsprijs", "price": "Oorspronkelijke prijs", "off": "Korting (%)", "save": "je bespaart", "backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels."}, "ja": {"h1": "Y の X% はいくら？", "pct": "パーセント（%）", "ofNum": "対象の数値", "h2": "変化率", "fromV": "変更前", "toV": "変更後", "h3": "割引後の価格", "price": "元の価格", "off": "割引率（%）", "save": "お得額", "backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。"}, "ko": {"h1": "Y의 X%는 얼마인가요?", "pct": "백분율(%)", "ofNum": "기준 숫자", "h2": "백분율 변화", "fromV": "시작값", "toV": "종료값", "h3": "할인 가격", "price": "원래 가격", "off": "할인율(%)", "save": "절약 금액", "backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다."}, "zh-Hans": {"h1": "Y 的 X% 是多少？", "pct": "百分比（%）", "ofNum": "基数", "h2": "百分比变化", "fromV": "从", "toV": "到", "h3": "折扣价", "price": "原价", "off": "折扣（%）", "save": "你节省了", "backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。"}, "ar": {"h1": "ما هو X% من Y؟", "pct": "النسبة (%)", "ofNum": "من العدد", "h2": "التغير بالنسبة المئوية", "fromV": "من", "toV": "إلى", "h3": "سعر الخصم", "price": "السعر الأصلي", "off": "الخصم (%)", "save": "توفّر", "backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة."}, "hi": {"h1": "Y का X% कितना है?", "pct": "प्रतिशत (%)", "ofNum": "संख्या का", "h2": "प्रतिशत परिवर्तन", "fromV": "से", "toV": "तक", "h3": "छूट के बाद कीमत", "price": "मूल कीमत", "off": "छूट (%)", "save": "आपकी बचत", "backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।"}, "ru": {"h1": "Сколько составляет X% от Y?", "pct": "Процент (%)", "ofNum": "От числа", "h2": "Процентное изменение", "fromV": "От", "toV": "До", "h3": "Цена со скидкой", "price": "Исходная цена", "off": "Скидка (%)", "save": "вы экономите", "backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском."}, "id": {"h1": "Berapa X% dari Y?", "pct": "Persen (%)", "ofNum": "Dari angka", "h2": "Perubahan persentase", "fromV": "Dari", "toV": "Ke", "h3": "Harga diskon", "price": "Harga asli", "off": "Diskon (%)", "save": "Anda menghemat", "backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini."}, "tr": {"h1": "Y'nin %X'i kaçtır?", "pct": "Yüzde (%)", "ofNum": "Sayı", "h2": "Yüzde değişimi", "fromV": "Önceki değer", "toV": "Yeni değer", "h3": "İndirimli fiyat", "price": "Orijinal fiyat", "off": "İndirim (%)", "save": "tasarrufunuz", "backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt2(n){return isFinite(n)?String(Math.round(n*10000)/10000):'—';}
+function renderPC(){const p=parseFloat(pcP.value),n=parseFloat(pcN.value);
+ pcOut1.textContent=fmt2(p)+'% × '+fmt2(n)+' = '+fmt2(p*n/100);
+ const a=parseFloat(pcFrom.value),b=parseFloat(pcTo.value);
+ pcOut2.textContent=a===0?'—':fmt2(a)+' → '+fmt2(b)+' = '+fmt2((b-a)/Math.abs(a)*100)+'%';
+ const price=parseFloat(pcPrice.value),off=parseFloat(pcOff.value);
+ pcOut3.textContent=fmt2(price)+' − '+fmt2(off)+'% = '+fmt2(price*(1-off/100))+' ('+t('save')+' '+fmt2(price*off/100)+')';}
+['pcP','pcN','pcFrom','pcTo','pcPrice','pcOff'].forEach(id=>document.getElementById(id).addEventListener('input',renderPC));
+window.__onLang=renderPC;renderPC();
+</script>
+<script>(function(){var CODE="zh-Hant",SLUG="percentage-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Конвертер лунного календаря — григорианский ⇄ китайский лунный календарь | Toolingua</title>
+<meta name="description" content="Перевод дат из григорианского календаря в китайский лунный и обратно, поддержка 1900–2100 годов, с циклическими знаками, знаком зодиака и праздниками вроде китайского Нового года и праздника середины осени." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Конвертер лунного календаря — григорианский ⇄ китайский лунный календарь | Toolingua" />
+<meta property="og:description" content="Перевод дат из григорианского календаря в китайский лунный и обратно, поддержка 1900–2100 годов, с циклическими знаками, знаком зодиака и праздниками вроде китайского Нового года и праздника середины осени." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ru/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/lunar-calendar-converter/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/lunar-calendar-converter/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "國曆農曆轉換 — Lunar Calendar Converter (Solar ⇄ Chinese Lunar)", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/lunar-calendar-converter/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Конвертер лунного календаря: григорианский ⇄ лунный</h1>
+<p class="sub">Двусторонний перевод григорианский ⇄ лунный, с циклическими знаками, знаком зодиака и праздниками.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h1"></h2>
+ <label class="f"><span data-i18n="solar"></span><input type="date" id="lcSolar" min="1900-01-01" max="2100-12-31" value="2026-02-17"></label>
+ <div class="result"><b id="lcOut1"></b><div class="muted" id="lcNote1"></div></div></section>
+ <section class="calc"><h2 data-i18n="h2"></h2>
+ <div class="grid"><label class="f"><span data-i18n="ly"></span><input type="number" id="lcY" min="1900" max="2100" value="2026"></label>
+ <label class="f"><span data-i18n="lm"></span><input type="number" id="lcM" min="1" max="12" value="1"></label>
+ <label class="f"><span data-i18n="ld"></span><input type="number" id="lcD" min="1" max="30" value="1"></label>
+ <label class="chk"><input type="checkbox" id="lcLeap"> <span data-i18n="leap"></span></label></div>
+ <div class="result"><b id="lcOut2"></b><div class="muted" id="lcNote2"></div></div></section>
+<section class="calc" lang="ru">
+<h2>Как работает китайский лунный календарь</h2><p>Китайский календарь — лунно-солнечный: месяцы начинаются в новолуние и длятся 29 или 30 дней, а вставной (високосный) месяц добавляется примерно каждые три года, чтобы год оставался согласован с сезонами. Каждый год также несёт название шестидесятилетнего цикла, сочетающее небесный ствол и земную ветвь: 2026 год — 丙午 (Bǐngwǔ), год Огненной Лошади, начинающийся 17 февраля 2026 года.</p><h3>Как пользоваться конвертером</h3><p>Выберите любую дату по григорианскому календарю между 1900 и 2100 годами, чтобы увидеть её дату по лунному календарю, животное-знак зодиака, стихию ствола и праздник, если он приходится на этот день. Или введите год, месяц и день по лунному календарю — отметив при необходимости вставной месяц, — чтобы найти дату по григорианскому календарю. Перевод использует китайский календарь, встроенный в ваш браузер (Intl.DateTimeFormat), поэтому результаты совпадают с официальными календарями.</p><h3>Главные праздники</h3><p>Праздник весны (китайский Новый год, 1/1 по лунному календарю), праздник фонарей (1/15), праздник драконьих лодок (5/5), Циси (7/7), праздник середины осени (8/15) и праздник двойной девятки (9/9) отмечаются автоматически, как и канун китайского Нового года.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Калькулятор возраста</a><a href="../bakers-percentage-calculator/">Калькулятор пекарских процентов — гидратация и вес теста</a><a href="../bmi-calculator/">Калькулятор BMI</a><a href="../case-converter/">Конвертер регистра текста</a><a href="../chinese-age-calculator/">Калькулятор китайского возраста: 虛歲 и фактический возраст</a><a href="../chinese-zodiac-calculator/">Какой у меня китайский знак зодиака?</a><a href="../circle-calculator/">Калькулятор круга</a><a href="../combination-permutation-calculator/">Калькулятор сочетаний и размещений</a><a href="../compound-interest-calculator/">Калькулятор сложных процентов с ежемесячными взносами</a><a href="../cup-to-grams/">Конвертер чашек в граммы по ингредиентам</a><a href="../dividend-yield-calculator/">Калькулятор дивидендной доходности — доходность и годовой доход</a><a href="../fraction-calculator/">Калькулятор дробей</a><a href="../french-date-pronunciation/">Произношение дат по-французски</a><a href="../french-number-converter/">Конвертер французских чисел с произношением</a><a href="../french-verb-conjugator/">Спряжение французских глаголов</a><a href="../gcd-lcm-calculator/">Калькулятор НОД и НОК</a><a href="../herons-formula-calculator/">Калькулятор формулы Герона</a><a href="../julian-calendar-converter/">Конвертер юлианского календаря: старый стиль ⇄ новый стиль</a><a href="../kelly-criterion-calculator/">Калькулятор критерия Келли — оптимальный размер ставки</a><a href="../loan-calculator/">Кредитный калькулятор</a><a href="../number-to-words/">Конвертер чисел в слова</a><a href="../oven-temperature-converter/">Конвертер температуры духовки — °C, °F и Gas Mark</a><a href="../password-generator/">Генератор паролей</a><a href="../percentage-calculator/">Калькулятор процентов</a><a href="../prime-number-checker/">Проверка простых чисел</a><a href="../pythagorean-theorem-calculator/">Калькулятор теоремы Пифагора</a><a href="../quadratic-formula-calculator/">Калькулятор квадратных уравнений</a><a href="../recipe-scaler/">Масштаб рецепта — пересчёт порций и количеств ингредиентов</a><a href="../roman-numeral-converter/">Конвертер римских чисел</a><a href="../sequence-calculator/">Калькулятор прогрессий</a><a href="../sphere-calculator/">Калькулятор шара</a><a href="../standard-deviation-calculator/">Калькулятор стандартного отклонения</a><a href="../stock-average-down-calculator/">Калькулятор усреднения акций — новая средняя стоимость</a><a href="../tcf-score-converter/">Конвертер баллов TCF — балл в уровень CEFR</a><a href="../trapezoid-area-calculator/">Калькулятор площади трапеции</a><a href="../unit-converter/">Конвертер единиц</a><a href="../word-counter/">Счётчик слов</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"h1": "Gregorian → Lunar", "solar": "Gregorian date", "h2": "Lunar → Gregorian", "ly": "Lunar year", "lm": "Lunar month (1–12)", "ld": "Lunar day (1–30)", "leap": "Leap month", "noDate": "That lunar date does not exist in that year.", "backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool."}, "zh-Hant": {"h1": "國曆 → 農曆", "solar": "國曆日期", "h2": "農曆 → 國曆", "ly": "農曆年", "lm": "農曆月（1–12）", "ld": "農曆日（1–30）", "leap": "閏月", "noDate": "該農曆日期在這一年不存在。", "backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。"}, "fr": {"h1": "Grégorien → lunaire", "solar": "Date grégorienne", "h2": "Lunaire → grégorien", "ly": "Année lunaire", "lm": "Mois lunaire (1–12)", "ld": "Jour lunaire (1–30)", "leap": "Mois intercalaire", "noDate": "Cette date lunaire n'existe pas cette année-là.", "backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil."}, "de": {"h1": "Gregorianisch → Mondkalender", "solar": "Gregorianisches Datum", "h2": "Mondkalender → Gregorianisch", "ly": "Mondjahr", "lm": "Mondmonat (1–12)", "ld": "Mondtag (1–30)", "leap": "Schaltmonat", "noDate": "Dieses Mondkalender-Datum existiert in diesem Jahr nicht.", "backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt."}, "es": {"h1": "Gregoriano → Lunar", "solar": "Fecha gregoriana", "h2": "Lunar → Gregoriano", "ly": "Año lunar", "lm": "Mes lunar (1–12)", "ld": "Día lunar (1–30)", "leap": "Mes bisiesto", "noDate": "Esa fecha lunar no existe en ese año.", "backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta."}, "pt": {"h1": "Gregoriano → Lunar", "solar": "Data gregoriana", "h2": "Lunar → Gregoriano", "ly": "Ano lunar", "lm": "Mês lunar (1–12)", "ld": "Dia lunar (1–30)", "leap": "Mês bissexto", "noDate": "Essa data lunar não existe nesse ano.", "backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta."}, "it": {"h1": "Gregoriano → Lunare", "solar": "Data gregoriana", "h2": "Lunare → Gregoriano", "ly": "Anno lunare", "lm": "Mese lunare (1–12)", "ld": "Giorno lunare (1–30)", "leap": "Mese intercalare", "noDate": "Quella data lunare non esiste in quell'anno.", "backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese."}, "nl": {"h1": "Gregoriaans → Maankalender", "solar": "Gregoriaanse datum", "h2": "Maankalender → Gregoriaans", "ly": "Maankalenderjaar", "lm": "Maankalendermaand (1–12)", "ld": "Maankalenderdag (1–30)", "leap": "Schrikkelmaand", "noDate": "Die maankalenderdatum bestaat niet in dat jaar.", "backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels."}, "ja": {"h1": "グレゴリオ暦 → 旧暦", "solar": "グレゴリオ暦の日付", "h2": "旧暦 → グレゴリオ暦", "ly": "旧暦の年", "lm": "旧暦の月（1〜12）", "ld": "旧暦の日（1〜30）", "leap": "閏月", "noDate": "その旧暦の日付はその年には存在しません。", "backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。"}, "ko": {"h1": "양력 → 음력", "solar": "양력 날짜", "h2": "음력 → 양력", "ly": "음력 연도", "lm": "음력 월(1–12)", "ld": "음력 일(1–30)", "leap": "윤달", "noDate": "해당 연도에는 그 음력 날짜가 없습니다.", "backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다."}, "zh-Hans": {"h1": "公历 → 农历", "solar": "公历日期", "h2": "农历 → 公历", "ly": "农历年", "lm": "农历月（1–12）", "ld": "农历日（1–30）", "leap": "闰月", "noDate": "该农历日期在该年不存在。", "backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。"}, "ar": {"h1": "الغريغوري → القمري", "solar": "التاريخ الغريغوري", "h2": "القمري → الغريغوري", "ly": "السنة القمرية", "lm": "الشهر القمري (1–12)", "ld": "اليوم القمري (1–30)", "leap": "الشهر الكبيس", "noDate": "هذا التاريخ القمري غير موجود في تلك السنة.", "backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة."}, "hi": {"h1": "ग्रेगोरियन → चंद्र", "solar": "ग्रेगोरियन तिथि", "h2": "चंद्र → ग्रेगोरियन", "ly": "चंद्र वर्ष", "lm": "चंद्र महीना (1–12)", "ld": "चंद्र दिन (1–30)", "leap": "अधिमास (लीप महीना)", "noDate": "वह चंद्र तिथि उस वर्ष में मौजूद नहीं है।", "backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।"}, "ru": {"h1": "Григорианский → лунный", "solar": "Дата по григорианскому календарю", "h2": "Лунный → григорианский", "ly": "Год по лунному календарю", "lm": "Месяц по лунному календарю (1–12)", "ld": "День по лунному календарю (1–30)", "leap": "Високосный (вставной) месяц", "noDate": "Такой даты по лунному календарю в этом году не существует.", "backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском."}, "id": {"h1": "Gregorian → Imlek", "solar": "Tanggal Gregorian", "h2": "Imlek → Gregorian", "ly": "Tahun Imlek", "lm": "Bulan Imlek (1–12)", "ld": "Tanggal Imlek (1–30)", "leap": "Bulan kabisat", "noDate": "Tanggal Imlek itu tidak ada pada tahun tersebut.", "backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini."}, "tr": {"h1": "Gregoryen → Ay takvimi", "solar": "Gregoryen tarih", "h2": "Ay takvimi → Gregoryen", "ly": "Ay yılı", "lm": "Ay takvimi ayı (1–12)", "ld": "Ay takvimi günü (1–30)", "leap": "Artık ay", "noDate": "Bu ay tarihi o yılda yok.", "backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+const L_MONTHS={First:1,Second:2,Third:3,Fourth:4,Fifth:5,Sixth:6,Seventh:7,Eighth:8,Ninth:9,Tenth:10,Eleventh:11,Twelfth:12};
+const STEMS={'jia':['甲','Wood','木','Yang'],'yi':['乙','Wood','木','Yin'],'bing':['丙','Fire','火','Yang'],'ding':['丁','Fire','火','Yin'],'wu':['戊','Earth','土','Yang'],'ji':['己','Earth','土','Yin'],'geng':['庚','Metal','金','Yang'],'xin':['辛','Metal','金','Yin'],'ren':['壬','Water','水','Yang'],'gui':['癸','Water','水','Yin']};
+const BRANCHES={'zi':['子','Rat','鼠'],'chou':['丑','Ox','牛'],'yin':['寅','Tiger','虎'],'mao':['卯','Rabbit','兔'],'chen':['辰','Dragon','龍'],'si':['巳','Snake','蛇'],'wu':['午','Horse','馬'],'wei':['未','Goat','羊'],'shen':['申','Monkey','猴'],'you':['酉','Rooster','雞'],'xu':['戌','Dog','狗'],'hai':['亥','Pig','豬']};
+const _lunarFmt=new Intl.DateTimeFormat('en-u-ca-chinese',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'});
+function solarToLunar(y,m,d){const parts=_lunarFmt.formatToParts(new Date(Date.UTC(y,m-1,d,12)));let month='',day=0,ry=0,yn='';
+ for(const p of parts){if(p.type==='month')month=p.value;else if(p.type==='day')day=+p.value;else if(p.type==='relatedYear')ry=+p.value;else if(p.type==='yearName')yn=p.value;}
+ const leap=month.endsWith('bis');const mname=(leap?month.slice(0,-3):month).replace(/ Month$/,'').trim();
+ const [stemP,branchP]=yn.split('-');
+ return {year:ry,month:L_MONTHS[mname],day:day,leap:leap,stem:STEMS[stemP],branch:BRANCHES[branchP],ganzhi:(STEMS[stemP]?STEMS[stemP][0]:'')+(BRANCHES[branchP]?BRANCHES[branchP][0]:'')}; }
+function lunarToSolar(ly,lm,ld,leap){const start=Date.UTC(ly,0,1,12);for(let i=0;i<440;i++){const dt=new Date(start+i*864e5);const L=solarToLunar(dt.getUTCFullYear(),dt.getUTCMonth()+1,dt.getUTCDate());
+ if(L.year===ly&&L.month===lm&&L.day===ld&&L.leap===!!leap)return{y:dt.getUTCFullYear(),m:dt.getUTCMonth()+1,d:dt.getUTCDate()};}return null;}
+const LUNAR_MONTH_ZH=['正月','二月','三月','四月','五月','六月','七月','八月','九月','十月','冬月','臘月'];
+const LUNAR_DAY_ZH=['初一','初二','初三','初四','初五','初六','初七','初八','初九','初十','十一','十二','十三','十四','十五','十六','十七','十八','十九','二十','廿一','廿二','廿三','廿四','廿五','廿六','廿七','廿八','廿九','三十'];
+function lunarZh(L){return L.ganzhi+'年'+(L.leap?'閏':'')+LUNAR_MONTH_ZH[L.month-1]+LUNAR_DAY_ZH[L.day-1];}
+function lunarFestival(L,solar){const key=L.month+'/'+L.day;const F={'1/1':'春節 Chinese New Year','1/15':'元宵節 Lantern Festival','2/2':'龍抬頭','5/5':'端午節 Dragon Boat Festival','7/7':'七夕 Qixi','7/15':'中元節','8/15':'中秋節 Mid-Autumn Festival','9/9':'重陽節','10/15':'下元節','12/8':'臘八節','12/23':'小年'};
+ if(!L.leap&&F[key])return F[key];
+ if(solar){const nx=new Date(Date.UTC(solar.y,solar.m-1,solar.d,12)+864e5);const NL=solarToLunar(nx.getUTCFullYear(),nx.getUTCMonth()+1,nx.getUTCDate());if(NL.month===1&&NL.day===1&&!NL.leap)return '除夕 Lunar New Year’s Eve';}
+ return '';}
+
+function renderLC1(){const v=lcSolar.value;if(!v)return;const[y,m,d]=v.split('-').map(Number);
+ const L=solarToLunar(y,m,d);lcOut1.textContent=lunarZh(L);
+ lcNote1.textContent=L.branch[2]+'年（'+L.branch[1]+'）· '+L.stem[2]+' · '+lunarFestival(L,{y:y,m:m,d:d});}
+function renderLC2(){const ly=+lcY.value,lm=+lcM.value,ld=+lcD.value;
+ const s=lunarToSolar(ly,lm,ld,lcLeap.checked);
+ if(!s){lcOut2.textContent=t('noDate');lcNote2.textContent='';return;}
+ const L=solarToLunar(s.y,s.m,s.d);
+ lcOut2.textContent=s.y+'-'+String(s.m).padStart(2,'0')+'-'+String(s.d).padStart(2,'0');
+ lcNote2.textContent=lunarZh(L)+' · '+lunarFestival(L,s);}
+lcSolar.addEventListener('input',renderLC1);
+['lcY','lcM','lcD','lcLeap'].forEach(id=>document.getElementById(id).addEventListener('input',renderLC2));
+window.__onLang=()=>{renderLC1();renderLC2();};renderLC1();renderLC2();
+</script>
+<script>(function(){var CODE="ru",SLUG="lunar-calendar-converter",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Конвертер римских чисел — числа в римские цифры и обратно | Toolingua</title>
+<meta name="description" content="Переводите числа 1–3999 в римские цифры, а римские цифры обратно в числа. 2026 — это MMXXVI; изучите I, V, X, L, C, D и M." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Конвертер римских чисел — числа в римские цифры и обратно | Toolingua" />
+<meta property="og:description" content="Переводите числа 1–3999 в римские цифры, а римские цифры обратно в числа. 2026 — это MMXXVI; изучите I, V, X, L, C, D и M." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ru/roman-numeral-converter/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/roman-numeral-converter/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/roman-numeral-converter/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/roman-numeral-converter/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/roman-numeral-converter/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/roman-numeral-converter/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/roman-numeral-converter/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/roman-numeral-converter/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/roman-numeral-converter/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/roman-numeral-converter/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/roman-numeral-converter/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/roman-numeral-converter/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/roman-numeral-converter/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/roman-numeral-converter/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/roman-numeral-converter/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/roman-numeral-converter/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/roman-numeral-converter/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/roman-numeral-converter/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Roman Numeral Converter — Numbers to Roman Numerals and Back", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/roman-numeral-converter/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Конвертер римских чисел</h1>
+<p class="sub">Переводите между обычными числами и римскими цифрами в обе стороны.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+ <div class="grid"><label class="f"><span data-i18n="num"></span><input type="number" id="rnNum" min="1" max="3999" value="2026" inputmode="numeric"></label>
+ <label class="f"><span data-i18n="roman"></span><input type="text" id="rnRom" value="MMXXVI" autocomplete="off"></label></div>
+ <div class="result"><b id="rnOut"></b><div class="muted" id="rnNote"></div></div></section>
+<section class="calc" lang="ru">
+<h2>Как работают римские цифры</h2><p>Римские цифры используют семь букв: I=1, V=5, X=10, L=50, C=100, D=500 и M=1000. Буквы обычно складываются слева направо, от большей к меньшей: MMXXVI — это 1000+1000+10+10+5+1 = 2026. Меньшая буква перед большей вычитается: IV=4, IX=9, XL=40, XC=90, CD=400 и CM=900. Поэтому 4 никогда не пишется как IIII на современных часах и в документах.</p><h3>Как пользоваться конвертером</h3><p>Введите число от 1 до 3999, чтобы получить его римскую запись, или введите римское число, чтобы получить обычное число обратно. Недопустимые формы вроде IC или IIII отклоняются с объяснением. Диапазон заканчивается на 3999 (MMMCMXCIX), потому что в стандартной записи нет символа для 5000 без надчёркиваний.</p><h3>Где их ещё можно встретить</h3><p>Годы авторского права в фильмах, номера Супербоула, монархи и папы (Елизавета II), главы книг, циферблаты часов и закладные камни зданий — всё это сохраняет систему живой.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Калькулятор возраста</a><a href="../bakers-percentage-calculator/">Калькулятор пекарских процентов — гидратация и вес теста</a><a href="../bmi-calculator/">Калькулятор BMI</a><a href="../case-converter/">Конвертер регистра текста</a><a href="../chinese-age-calculator/">Калькулятор китайского возраста: 虛歲 и фактический возраст</a><a href="../chinese-zodiac-calculator/">Какой у меня китайский знак зодиака?</a><a href="../circle-calculator/">Калькулятор круга</a><a href="../combination-permutation-calculator/">Калькулятор сочетаний и размещений</a><a href="../compound-interest-calculator/">Калькулятор сложных процентов с ежемесячными взносами</a><a href="../cup-to-grams/">Конвертер чашек в граммы по ингредиентам</a><a href="../dividend-yield-calculator/">Калькулятор дивидендной доходности — доходность и годовой доход</a><a href="../fraction-calculator/">Калькулятор дробей</a><a href="../french-date-pronunciation/">Произношение дат по-французски</a><a href="../french-number-converter/">Конвертер французских чисел с произношением</a><a href="../french-verb-conjugator/">Спряжение французских глаголов</a><a href="../gcd-lcm-calculator/">Калькулятор НОД и НОК</a><a href="../herons-formula-calculator/">Калькулятор формулы Герона</a><a href="../julian-calendar-converter/">Конвертер юлианского календаря: старый стиль ⇄ новый стиль</a><a href="../kelly-criterion-calculator/">Калькулятор критерия Келли — оптимальный размер ставки</a><a href="../loan-calculator/">Кредитный калькулятор</a><a href="../lunar-calendar-converter/">Конвертер лунного календаря: григорианский ⇄ лунный</a><a href="../number-to-words/">Конвертер чисел в слова</a><a href="../oven-temperature-converter/">Конвертер температуры духовки — °C, °F и Gas Mark</a><a href="../password-generator/">Генератор паролей</a><a href="../percentage-calculator/">Калькулятор процентов</a><a href="../prime-number-checker/">Проверка простых чисел</a><a href="../pythagorean-theorem-calculator/">Калькулятор теоремы Пифагора</a><a href="../quadratic-formula-calculator/">Калькулятор квадратных уравнений</a><a href="../recipe-scaler/">Масштаб рецепта — пересчёт порций и количеств ингредиентов</a><a href="../sequence-calculator/">Калькулятор прогрессий</a><a href="../sphere-calculator/">Калькулятор шара</a><a href="../standard-deviation-calculator/">Калькулятор стандартного отклонения</a><a href="../stock-average-down-calculator/">Калькулятор усреднения акций — новая средняя стоимость</a><a href="../tcf-score-converter/">Конвертер баллов TCF — балл в уровень CEFR</a><a href="../trapezoid-area-calculator/">Калькулятор площади трапеции</a><a href="../unit-converter/">Конвертер единиц</a><a href="../word-counter/">Счётчик слов</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"h": "Convert Roman numerals", "d": "Numbers 1 to 3999. Edit either box; the other updates instantly.", "num": "Number", "roman": "Roman numeral", "range": "Enter a number from 1 to 3999.", "invalid": "Not a valid Roman numeral (check repeated letters, e.g. IIII should be IV).", "backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool."}, "zh-Hant": {"h": "羅馬數字轉換", "d": "1 到 3999，任一欄輸入另一欄即時更新。", "num": "數字", "roman": "羅馬數字", "range": "請輸入 1 到 3999。", "invalid": "不是有效的羅馬數字（注意重複規則，例如 IIII 應寫 IV）。", "backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。"}, "fr": {"h": "Convertir les chiffres romains", "d": "Nombres de 1 à 3999. Modifiez l'une des cases ; l'autre se met à jour instantanément.", "num": "Nombre", "roman": "Chiffre romain", "range": "Entrez un nombre de 1 à 3999.", "invalid": "Chiffre romain invalide (vérifiez les lettres répétées, par ex. IIII devrait être IV).", "backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil."}, "de": {"h": "Römische Zahlen umwandeln", "d": "Zahlen von 1 bis 3999. Bearbeiten Sie ein Feld; das andere wird sofort aktualisiert.", "num": "Zahl", "roman": "Römische Zahl", "range": "Geben Sie eine Zahl von 1 bis 3999 ein.", "invalid": "Keine gültige römische Zahl (prüfen Sie wiederholte Buchstaben, z. B. sollte IIII IV sein).", "backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt."}, "es": {"h": "Convertir números romanos", "d": "Números del 1 al 3999. Edita cualquiera de las casillas; la otra se actualiza al instante.", "num": "Número", "roman": "Número romano", "range": "Introduce un número del 1 al 3999.", "invalid": "No es un número romano válido (revisa las letras repetidas; por ejemplo, IIII debería ser IV).", "backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta."}, "pt": {"h": "Converter algarismos romanos", "d": "Números de 1 a 3999. Edite qualquer caixa; a outra atualiza na hora.", "num": "Número", "roman": "Algarismo romano", "range": "Digite um número de 1 a 3999.", "invalid": "Algarismo romano inválido (verifique letras repetidas, ex.: IIII deve ser IV).", "backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta."}, "it": {"h": "Converti i numeri romani", "d": "Numeri da 1 a 3999. Modifica una casella; l'altra si aggiorna subito.", "num": "Numero", "roman": "Numero romano", "range": "Inserisci un numero da 1 a 3999.", "invalid": "Numero romano non valido (controlla le lettere ripetute, es. IIII dovrebbe essere IV).", "backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese."}, "nl": {"h": "Romeinse cijfers omrekenen", "d": "Getallen 1 tot 3999. Bewerk een vak; het andere wordt direct bijgewerkt.", "num": "Getal", "roman": "Romeins cijfer", "range": "Voer een getal van 1 tot 3999 in.", "invalid": "Geen geldig Romeins cijfer (controleer herhaalde letters, bijv. IIII moet IV zijn).", "backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels."}, "ja": {"h": "ローマ数字を変換", "d": "1から3999までの数値。どちらかの欄を編集すると、もう一方もすぐに更新されます。", "num": "数値", "roman": "ローマ数字", "range": "1から3999までの数値を入力してください。", "invalid": "有効なローマ数字ではありません（文字の繰り返しを確認してください。例：IIII は IV です）。", "backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。"}, "ko": {"h": "로마 숫자 변환", "d": "1부터 3999까지의 숫자. 한쪽 칸을 수정하면 다른 쪽이 즉시 업데이트됩니다.", "num": "숫자", "roman": "로마 숫자", "range": "1부터 3999까지의 숫자를 입력하세요.", "invalid": "올바른 로마 숫자가 아닙니다(반복된 문자를 확인하세요. 예: IIII는 IV여야 합니다).", "backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다."}, "zh-Hans": {"h": "转换罗马数字", "d": "数字1至3999。编辑任一框，另一框即时更新。", "num": "数字", "roman": "罗马数字", "range": "请输入1至3999之间的数字。", "invalid": "不是有效的罗马数字（请检查重复字母，如 IIII 应为 IV）。", "backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。"}, "ar": {"h": "تحويل الأرقام الرومانية", "d": "الأرقام من 1 إلى 3999. عدّل أي مربع؛ يتحدث الآخر فورًا.", "num": "الرقم", "roman": "الرقم الروماني", "range": "أدخل رقمًا من 1 إلى 3999.", "invalid": "ليس رقمًا رومانيًا صالحًا (تحقق من الأحرف المكررة، فمثلًا IIII يجب أن تكون IV).", "backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة."}, "hi": {"h": "रोमन अंक बदलें", "d": "संख्याएँ 1 से 3999 तक। कोई भी बॉक्स बदलें; दूसरा तुरंत अपडेट होता है।", "num": "संख्या", "roman": "रोमन अंक", "range": "1 से 3999 तक की संख्या दर्ज करें।", "invalid": "मान्य रोमन अंक नहीं है (दोहराए अक्षर जाँचें, जैसे IIII के बजाय IV होना चाहिए)।", "backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।"}, "ru": {"h": "Преобразование римских чисел", "d": "Числа от 1 до 3999. Измените любое поле — другое обновится мгновенно.", "num": "Число", "roman": "Римское число", "range": "Введите число от 1 до 3999.", "invalid": "Недопустимое римское число (проверьте повторяющиеся буквы, например IIII должно быть IV).", "backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском."}, "id": {"h": "Konversi angka Romawi", "d": "Angka 1 hingga 3999. Ubah salah satu kotak; yang lain diperbarui seketika.", "num": "Angka", "roman": "Angka Romawi", "range": "Masukkan angka dari 1 hingga 3999.", "invalid": "Bukan angka Romawi yang valid (periksa huruf berulang, mis. IIII seharusnya IV).", "backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini."}, "tr": {"h": "Roma rakamlarını dönüştürün", "d": "1'den 3999'a kadar sayılar. İki kutudan birini düzenleyin; diğeri anında güncellenir.", "num": "Sayı", "roman": "Roma rakamı", "range": "1 ile 3999 arasında bir sayı girin.", "invalid": "Geçerli bir Roma rakamı değil (tekrarlanan harfleri kontrol edin, örn. IIII yerine IV olmalı).", "backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+const RN=[[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']];
+function toRoman(n){if(n<1||n>3999)return '';let s='';for(const[v,r]of RN){while(n>=v){s+=r;n-=v;}}return s;}
+function fromRoman(s){s=s.trim().toUpperCase();if(!/^(M{0,3})(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/.test(s)||!s)return null;
+ const val={I:1,V:5,X:10,L:50,C:100,D:500,M:1000};let n=0;for(let i=0;i<s.length;i++){const a=val[s[i]],b=val[s[i+1]]||0;n+=a<b?-a:a;}return n;}
+function renderFromNum(){const n=parseInt(document.getElementById('rnNum').value,10);const r=toRoman(n);
+ document.getElementById('rnRom').value=r;document.getElementById('rnOut').textContent=isNaN(n)?'':n+' = '+r;
+ document.getElementById('rnNote').textContent=r?'':t('range');}
+function renderFromRom(){const s=document.getElementById('rnRom').value;const n=fromRoman(s);
+ if(n===null){document.getElementById('rnOut').textContent='';document.getElementById('rnNote').textContent=t('invalid');return;}
+ document.getElementById('rnNum').value=n;document.getElementById('rnOut').textContent=s.trim().toUpperCase()+' = '+n;document.getElementById('rnNote').textContent='';}
+document.getElementById('rnNum').addEventListener('input',renderFromNum);
+document.getElementById('rnRom').addEventListener('input',renderFromRom);renderFromNum();
+window.__onLang=renderFromNum;
+</script>
+<script>(function(){var CODE="ru",SLUG="roman-numeral-converter",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

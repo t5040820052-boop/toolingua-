@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Aritmetik ve Geometrik Dizi Hesaplayıcı — n&#x27;inci Terim ve Toplam | Toolingua</title>
+<meta name="description" content="Aritmetik ve geometrik dizi hesaplayıcı: ilk terim, ortak fark veya oran ve n&#x27;den n&#x27;inci terim ve ilk n terimin toplamı." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Aritmetik ve Geometrik Dizi Hesaplayıcı — n&#x27;inci Terim ve Toplam | Toolingua" />
+<meta property="og:description" content="Aritmetik ve geometrik dizi hesaplayıcı: ilk terim, ortak fark veya oran ve n&#x27;den n&#x27;inci terim ve ilk n terimin toplamı." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/tr/sequence-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/sequence-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/sequence-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/sequence-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/sequence-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/sequence-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/sequence-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/sequence-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/sequence-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/sequence-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/sequence-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/sequence-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/sequence-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/sequence-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/sequence-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/sequence-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/sequence-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/sequence-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Arithmetic & Geometric Sequence Calculator — nth Term and Sum", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/sequence-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Dizi Hesaplayıcı</h1>
+<p class="sub">İlk terim, fark veya oran ve n: n&#x27;inci terimi ve toplamı alın.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="a1"></span><input type="number" id="a1" value="2" ></label><label class="f"><span data-i18n="d"></span><input type="number" id="d" value="3" ></label><label class="f"><span data-i18n="r"></span><input type="number" id="r" value="2" ></label><label class="f"><span data-i18n="n"></span><input type="number" id="n" value="10" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="tr">
+<h2>Aritmetik diziler</h2><p>Her terim aynı farkı d ekler: aₙ = a₁ + (n−1)d ve n terimin toplamı n/2 × (2a₁ + (n−1)d)'dir. d = 3 ile 2'den başlamak 2, 5, 8, … verir; 10. terim 29'dur ve ilk on toplam 155'tir.</p><h3>Geometrik diziler</h3><p>Her terim oran r ile çarpar: aₙ = a₁·rⁿ⁻¹ ve toplam a₁(rⁿ−1)/(r−1)'dir. r = 2 ile 2'den başlamak her seferinde ikiye katlar — 10. terim 1024'tür. Bileşik faiz, nüfus artışı ve radyoaktif bozunma geometriktir; basit faiz ve düzenli birikim aritmetiktir.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Yaş Hesaplayıcı</a><a href="../bakers-percentage-calculator/">Fırıncı Yüzdesi Hesaplayıcı — Hidrasyon ve Hamur Ağırlığı</a><a href="../bmi-calculator/">BMI Hesaplayıcı</a><a href="../case-converter/">Büyük/Küçük Harf Dönüştürücü</a><a href="../chinese-age-calculator/">Çin Yaşı Hesaplayıcı</a><a href="../chinese-zodiac-calculator/">Çin Burcum Nedir?</a><a href="../circle-calculator/">Daire Hesaplayıcı</a><a href="../combination-permutation-calculator/">Kombinasyon ve Permütasyon Hesaplayıcı</a><a href="../compound-interest-calculator/">Aylık Katkılı Bileşik Faiz Hesaplayıcı</a><a href="../cup-to-grams/">Malzemeye Göre Bardaktan Grama Dönüştürücü</a><a href="../dividend-yield-calculator/">Temettü Verimi Hesaplayıcı — Verim ve Yıllık Gelir</a><a href="../fraction-calculator/">Kesir Hesaplayıcı</a><a href="../french-date-pronunciation/">Fransızca Tarih Telaffuzu</a><a href="../french-number-converter/">Telaffuzlu Fransızca Sayı Dönüştürücü</a><a href="../french-verb-conjugator/">Fransızca Fiil Çekimleyici</a><a href="../gcd-lcm-calculator/">EBOB ve EKOK Hesaplayıcı</a><a href="../herons-formula-calculator/">Heron Formülü Hesaplayıcı</a><a href="../julian-calendar-converter/">Jülyen Takvimi Dönüştürücü</a><a href="../kelly-criterion-calculator/">Kelly Kriteri Hesaplayıcı — Optimal Bahis Büyüklüğü</a><a href="../loan-calculator/">Kredi Hesaplayıcı</a><a href="../lunar-calendar-converter/">Ay Takvimi Dönüştürücü</a><a href="../number-to-words/">Sayıdan Kelimeye Dönüştürücü</a><a href="../oven-temperature-converter/">Fırın Sıcaklığı Dönüştürücü — °C, °F ve Gas Mark</a><a href="../password-generator/">Parola Oluşturucu</a><a href="../percentage-calculator/">Yüzde Hesaplayıcı</a><a href="../prime-number-checker/">Asal Sayı Kontrolü</a><a href="../pythagorean-theorem-calculator/">Pisagor Teoremi Hesaplayıcı</a><a href="../quadratic-formula-calculator/">İkinci Derece Formülü Hesaplayıcı</a><a href="../recipe-scaler/">Tarif Ölçekleyici — Porsiyonları ve Malzeme Miktarlarını Ayarlayın</a><a href="../roman-numeral-converter/">Roma Rakamı Dönüştürücü</a><a href="../sphere-calculator/">Küre Hesaplayıcı</a><a href="../standard-deviation-calculator/">Standart Sapma Hesaplayıcı</a><a href="../stock-average-down-calculator/">Hisse Ortalama Düşürme Hesaplayıcı — Yeni Ortalama Maliyet</a><a href="../tcf-score-converter/">TCF Puan Dönüştürücü — Puandan CEFR Seviyesine</a><a href="../trapezoid-area-calculator/">Yamuk Alanı Hesaplayıcı</a><a href="../unit-converter/">Birim Dönüştürücü</a><a href="../word-counter/">Kelime Sayacı</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Arithmetic & geometric sequences", "d": "Difference d (arithmetic)", "a1": "First term a₁", "r": "Ratio r (geometric)", "n": "Number of terms n", "arith": "Arithmetic", "geo": "Geometric", "nth": "nth term", "sum": "sum"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "等差與等比級數", "d": "公差 d（等差）", "a1": "首項 a₁", "r": "公比 r（等比）", "n": "項數 n", "arith": "等差", "geo": "等比", "nth": "第 n 項", "sum": "總和"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Suites arithmétiques et géométriques", "d": "Différence d (arithmétique)", "a1": "Premier terme a₁", "r": "Raison r (géométrique)", "n": "Nombre de termes n", "arith": "Arithmétique", "geo": "Géométrique", "nth": "terme de rang n", "sum": "somme"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Arithmetische & geometrische Folgen", "d": "Differenz d (arithmetisch)", "a1": "Erstes Glied a₁", "r": "Quotient r (geometrisch)", "n": "Anzahl der Glieder n", "arith": "Arithmetisch", "geo": "Geometrisch", "nth": "n-tes Glied", "sum": "Summe"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Sucesiones aritméticas y geométricas", "d": "Diferencia d (aritmética)", "a1": "Primer término a₁", "r": "Razón r (geométrica)", "n": "Número de términos n", "arith": "Aritmética", "geo": "Geométrica", "nth": "término n-ésimo", "sum": "suma"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Progressões aritméticas e geométricas", "d": "Diferença d (aritmética)", "a1": "Primeiro termo a₁", "r": "Razão r (geométrica)", "n": "Número de termos n", "arith": "Aritmética", "geo": "Geométrica", "nth": "n-ésimo termo", "sum": "soma"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Successioni aritmetiche e geometriche", "d": "Differenza d (aritmetica)", "a1": "Primo termine a₁", "r": "Ragione r (geometrica)", "n": "Numero di termini n", "arith": "Aritmetica", "geo": "Geometrica", "nth": "n-esimo termine", "sum": "somma"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Rekenkundige & meetkundige rijen", "d": "Verschil d (rekenkundig)", "a1": "Eerste term a₁", "r": "Reden r (meetkundig)", "n": "Aantal termen n", "arith": "Rekenkundig", "geo": "Meetkundig", "nth": "n-de term", "sum": "som"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "等差数列と等比数列", "d": "公差 d（等差）", "a1": "初項 a₁", "r": "公比 r（等比）", "n": "項数 n", "arith": "等差", "geo": "等比", "nth": "第n項", "sum": "和"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "등차수열 및 등비수열", "d": "공차 d(등차)", "a1": "첫째항 a₁", "r": "공비 r(등비)", "n": "항의 개수 n", "arith": "등차", "geo": "등비", "nth": "n번째 항", "sum": "합"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "等差与等比数列", "d": "公差 d（等差）", "a1": "首项 a₁", "r": "公比 r（等比）", "n": "项数 n", "arith": "等差", "geo": "等比", "nth": "第 n 项", "sum": "和"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "المتتاليات الحسابية والهندسية", "d": "الفرق d (حسابية)", "a1": "الحد الأول a₁", "r": "النسبة r (هندسية)", "n": "عدد الحدود n", "arith": "حسابية", "geo": "هندسية", "nth": "الحد النوني", "sum": "المجموع"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "समांतर और गुणोत्तर श्रेणियाँ", "d": "अंतर d (समांतर)", "a1": "पहला पद a₁", "r": "अनुपात r (गुणोत्तर)", "n": "पदों की संख्या n", "arith": "समांतर", "geo": "गुणोत्तर", "nth": "nवाँ पद", "sum": "योग"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Арифметическая и геометрическая прогрессии", "d": "Разность d (арифметическая)", "a1": "Первый член a₁", "r": "Знаменатель r (геометрическая)", "n": "Число членов n", "arith": "Арифметическая", "geo": "Геометрическая", "nth": "n-й член", "sum": "сумма"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Barisan aritmetika & geometri", "d": "Beda d (aritmetika)", "a1": "Suku pertama a₁", "r": "Rasio r (geometri)", "n": "Jumlah suku n", "arith": "Aritmetika", "geo": "Geometri", "nth": "suku ke-n", "sum": "jumlah"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Aritmetik ve geometrik diziler", "d": "Fark d (aritmetik)", "a1": "İlk terim a₁", "r": "Oran r (geometrik)", "n": "Terim sayısı n", "arith": "Aritmetik", "geo": "Geometrik", "nth": "n'inci terim", "sum": "toplam"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function render(){const a=num('a1'),d=num('d'),r=num('r'),n=num('n');
+ if([a,d,r].some(isNaN)||!(n>=1)||n!==Math.floor(n)){setOut('',t('invalid'));return;}
+ const aNth=a+(n-1)*d,aSum=n/2*(2*a+(n-1)*d);
+ const gNth=a*Math.pow(r,n-1),gSum=(r===1)?a*n:a*(Math.pow(r,n)-1)/(r-1);
+ setOut(t('arith')+': '+t('nth')+' = '+fmt(aNth)+', '+t('sum')+' = '+fmt(aSum),''
+ +t('geo')+': '+t('nth')+' = '+fmt(gNth)+', '+t('sum')+' = '+fmt(gSum));}
+bind(['a1','d','r','n'],render);
+</script>
+<script>(function(){var CODE="tr",SLUG="sequence-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>ピタゴラスの定理計算機 — 欠けた辺を求める | Toolingua</title>
+<meta name="description" content="ピタゴラスの定理計算機：a²+b²=c²。直角三角形の任意の2辺を入力して、斜辺または脚を求めます。3-4-5の例付き。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="ピタゴラスの定理計算機 — 欠けた辺を求める | Toolingua" />
+<meta property="og:description" content="ピタゴラスの定理計算機：a²+b²=c²。直角三角形の任意の2辺を入力して、斜辺または脚を求めます。3-4-5の例付き。" />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ja/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/pythagorean-theorem-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/pythagorean-theorem-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pythagorean Theorem Calculator — Find the Missing Side", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/pythagorean-theorem-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>ピタゴラスの定理計算機</h1>
+<p class="sub">直角三角形の任意の2辺を入力して、3番目を取得。</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="a"></span><input type="number" id="a" value="3" ></label><label class="f"><span data-i18n="b"></span><input type="number" id="b" value="4" ></label><label class="f"><span data-i18n="c"></span><input type="number" id="c" value="0" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="ja">
+<h2>ピタゴラスの定理</h2><p>任意の直角三角形では、斜辺の2乗は2つの脚の2乗の和に等しくなります：a² + b² = c²。最もよく知られた例は3-4-5です。9 + 16 = 25 だからです。その他の整数の三つ組みには5-12-13や8-15-17があります。</p><h3>脚を求める</h3><p>斜辺と1つの脚が分かっている場合は、式を変形します：a = √(c² − b²)。斜辺は最も長い辺でなければならないため、計算機は不可能な組み合わせにフラグを立てます。</p><h3>実用的な用途</h3><p>建築業者は3-4-5のロープで直角を確認し、航海者は北と東のずれを直線距離に組み合わせ、画面の対角線は形を変えた斜辺にすぎません。</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">年齢計算機</a><a href="../bakers-percentage-calculator/">ベーカーズパーセント計算機 — 加水率と生地重量</a><a href="../bmi-calculator/">BMI計算機</a><a href="../case-converter/">大文字・小文字変換ツール</a><a href="../chinese-age-calculator/">数え年・満年齢計算</a><a href="../chinese-zodiac-calculator/">私の中国の干支は？</a><a href="../circle-calculator/">円計算機</a><a href="../combination-permutation-calculator/">組み合わせ・順列計算機</a><a href="../compound-interest-calculator/">毎月の積立付き複利計算機</a><a href="../cup-to-grams/">材料別カップからグラムへの変換</a><a href="../dividend-yield-calculator/">配当利回り計算機 — 利回りと年間収入</a><a href="../fraction-calculator/">分数計算機</a><a href="../french-date-pronunciation/">フランス語の日付の発音</a><a href="../french-number-converter/">発音付きフランス語数字変換</a><a href="../french-verb-conjugator/">フランス語動詞活用ツール</a><a href="../gcd-lcm-calculator/">最大公約数・最小公倍数計算機</a><a href="../herons-formula-calculator/">ヘロンの公式計算機</a><a href="../julian-calendar-converter/">ユリウス暦変換ツール</a><a href="../kelly-criterion-calculator/">ケリー基準計算機 — 最適な賭け金サイズ</a><a href="../loan-calculator/">ローン計算機</a><a href="../lunar-calendar-converter/">グレゴリオ暦・旧暦変換</a><a href="../number-to-words/">数字を単語に変換するツール</a><a href="../oven-temperature-converter/">オーブン温度変換 — °C、°F、Gas Mark</a><a href="../password-generator/">パスワード生成ツール</a><a href="../percentage-calculator/">パーセント計算機</a><a href="../prime-number-checker/">素数チェッカー</a><a href="../quadratic-formula-calculator/">二次方程式の解の公式計算機</a><a href="../recipe-scaler/">レシピスケーラー — 人数と材料量を調整</a><a href="../roman-numeral-converter/">ローマ数字変換ツール</a><a href="../sequence-calculator/">数列計算機</a><a href="../sphere-calculator/">球計算機</a><a href="../standard-deviation-calculator/">標準偏差計算機</a><a href="../stock-average-down-calculator/">株式ナンピン計算機 — 新しい平均取得コスト</a><a href="../tcf-score-converter/">TCFスコア変換 — スコアからCEFRレベルへ</a><a href="../trapezoid-area-calculator/">台形面積計算機</a><a href="../unit-converter/">単位変換ツール</a><a href="../word-counter/">単語数カウンター</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Pythagorean theorem a² + b² = c²", "d": "Fill in any two sides; leave the one you want blank or 0.", "a": "Leg a", "b": "Leg b", "c": "Hypotenuse c", "need": "Enter exactly two positive sides."}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "畢氏定理 a² + b² = c²", "d": "填任兩邊，要算的那邊留空或填 0。", "a": "股 a", "b": "股 b", "c": "斜邊 c", "need": "請輸入恰好兩邊（正數）。"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Théorème de Pythagore a² + b² = c²", "d": "Remplissez deux côtés quelconques ; laissez celui cherché vide ou à 0.", "a": "Côté a", "b": "Côté b", "c": "Hypoténuse c", "need": "Entrez exactement deux côtés positifs."}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Satz des Pythagoras a² + b² = c²", "d": "Füllen Sie zwei Seiten aus; lassen Sie die gesuchte leer oder 0.", "a": "Kathete a", "b": "Kathete b", "c": "Hypotenuse c", "need": "Geben Sie genau zwei positive Seiten ein."}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Teorema de Pitágoras a² + b² = c²", "d": "Completa dos lados cualesquiera; deja el que buscas en blanco o en 0.", "a": "Cateto a", "b": "Cateto b", "c": "Hipotenusa c", "need": "Introduce exactamente dos lados positivos."}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Teorema de Pitágoras a² + b² = c²", "d": "Preencha quaisquer dois lados; deixe o que procura em branco ou 0.", "a": "Cateto a", "b": "Cateto b", "c": "Hipotenusa c", "need": "Digite exatamente dois lados positivos."}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Teorema di Pitagora a² + b² = c²", "d": "Compila due lati qualsiasi; lascia vuoto o a 0 quello cercato.", "a": "Cateto a", "b": "Cateto b", "c": "Ipotenusa c", "need": "Inserisci esattamente due lati positivi."}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Stelling van Pythagoras a² + b² = c²", "d": "Vul twee zijden in; laat de gezochte leeg of 0.", "a": "Rechthoekszijde a", "b": "Rechthoekszijde b", "c": "Hypotenusa c", "need": "Voer precies twee positieve zijden in."}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "ピタゴラスの定理 a² + b² = c²", "d": "任意の2辺を入力し、求めたい辺は空欄または0にしてください。", "a": "辺 a（脚）", "b": "辺 b（脚）", "c": "斜辺 c", "need": "正の辺をちょうど2つ入力してください。"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "피타고라스 정리 a² + b² = c²", "d": "두 변을 입력하고 구하려는 변은 비워 두거나 0으로 두세요.", "a": "직각변 a", "b": "직각변 b", "c": "빗변 c", "need": "양수인 변을 정확히 두 개 입력하세요."}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "勾股定理 a² + b² = c²", "d": "填入任意两条边；要求的那条留空或填0。", "a": "直角边 a", "b": "直角边 b", "c": "斜边 c", "need": "请恰好输入两条正数边长。"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "نظرية فيثاغورس a² + b² = c²", "d": "املأ ضلعين؛ اترك المطلوب فارغًا أو 0.", "a": "الساق a", "b": "الساق b", "c": "الوتر c", "need": "أدخل ضلعين موجبين بالضبط."}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "पाइथागोरस प्रमेय a² + b² = c²", "d": "कोई दो भुजाएँ भरें; जो चाहिए उसे खाली या 0 छोड़ें।", "a": "भुजा a", "b": "भुजा b", "c": "कर्ण c", "need": "ठीक दो धनात्मक भुजाएँ दर्ज करें।"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Теорема Пифагора a² + b² = c²", "d": "Заполните любые две стороны; искомую оставьте пустой или 0.", "a": "Катет a", "b": "Катет b", "c": "Гипотенуза c", "need": "Введите ровно две положительные стороны."}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Teorema Pythagoras a² + b² = c²", "d": "Isi dua sisi apa pun; biarkan yang ingin dicari kosong atau 0.", "a": "Kaki a", "b": "Kaki b", "c": "Hipotenusa c", "need": "Masukkan tepat dua sisi positif."}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Pisagor teoremi a² + b² = c²", "d": "Herhangi iki kenarı doldurun; bulmak istediğinizi boş bırakın veya 0 yazın.", "a": "a dik kenarı", "b": "b dik kenarı", "c": "c hipotenüsü", "need": "Tam olarak iki pozitif kenar girin."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function render(){let a=num('a'),b=num('b'),c=num('c');a=a>0?a:0;b=b>0?b:0;c=c>0?c:0;
+ const n=(a>0)+(b>0)+(c>0);if(n!==2){setOut('',t('need'));return;}
+ if(!c)c=Math.sqrt(a*a+b*b);else if(!a){if(c<=b){setOut('',t('invalid'));return;}a=Math.sqrt(c*c-b*b);}
+ else{if(c<=a){setOut('',t('invalid'));return;}b=Math.sqrt(c*c-a*a);}
+ setOut('a = '+fmt(a)+' · b = '+fmt(b)+' · c = '+fmt(c),'a² + b² = '+fmt(a*a+b*b)+' = c²');}
+bind(['a','b','c'],render);
+</script>
+<script>(function(){var CODE="ja",SLUG="pythagorean-theorem-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

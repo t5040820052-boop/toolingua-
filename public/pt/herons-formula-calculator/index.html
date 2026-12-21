@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Calculadora da Fórmula de Heron — Área do Triângulo a partir dos Três Lados | Toolingua</title>
+<meta name="description" content="Calcule a área do triângulo a partir dos três lados com a fórmula de Heron: s=(a+b+c)/2, área=√(s(s−a)(s−b)(s−c)). Exemplo 3-4-5 dá área 6." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Calculadora da Fórmula de Heron — Área do Triângulo a partir dos Três Lados | Toolingua" />
+<meta property="og:description" content="Calcule a área do triângulo a partir dos três lados com a fórmula de Heron: s=(a+b+c)/2, área=√(s(s−a)(s−b)(s−c)). Exemplo 3-4-5 dá área 6." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/pt/herons-formula-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/herons-formula-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/herons-formula-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/herons-formula-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/herons-formula-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/herons-formula-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/herons-formula-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/herons-formula-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/herons-formula-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/herons-formula-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/herons-formula-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/herons-formula-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/herons-formula-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/herons-formula-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/herons-formula-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/herons-formula-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/herons-formula-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/herons-formula-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Heron's Formula Calculator — Triangle Area from Three Sides", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/herons-formula-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Calculadora da Fórmula de Heron</h1>
+<p class="sub">Ache a área de um triângulo a partir dos três lados com a fórmula de Heron.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="a"></span><input type="number" id="a" value="3" ></label><label class="f"><span data-i18n="b"></span><input type="number" id="b" value="4" ></label><label class="f"><span data-i18n="c"></span><input type="number" id="c" value="5" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="pt">
+<h2>A fórmula de Heron explicada</h2><p>Quando você conhece os três lados de um triângulo, mas nenhuma altura, a fórmula de Heron dá a área diretamente. Primeiro calcule o semiperímetro s = (a+b+c)/2, depois área = √(s(s−a)(s−b)(s−c)). Para o clássico triângulo 3-4-5, s = 6 e a área é √(6·3·2·1) = 6.</p><h3>Verifique a desigualdade triangular</h3><p>Três comprimentos só formam um triângulo quando cada par soma mais que o terceiro lado. Se a+b ≤ c o “triângulo” desaba achatado, e esta calculadora avisa em vez de devolver uma raiz sem sentido de número negativo.</p><h3>Onde é usada</h3><p>Agrimensores, carpinteiros e medição de terrenos usam a fórmula de Heron porque comprimentos de lados são fáceis de medir com fita, enquanto alturas perpendiculares muitas vezes não são.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Calculadora de Idade</a><a href="../bakers-percentage-calculator/">Calculadora de Porcentagem de Padeiro — Hidratação e Peso da Massa</a><a href="../bmi-calculator/">Calculadora de BMI</a><a href="../case-converter/">Conversor de Maiúsculas e Minúsculas</a><a href="../chinese-age-calculator/">Idade Nominal e Idade Real Chinesas (虛歲/實歲)</a><a href="../chinese-zodiac-calculator/">Qual É Meu Signo do Zodíaco Chinês?</a><a href="../circle-calculator/">Calculadora de Círculo</a><a href="../combination-permutation-calculator/">Calculadora de Combinações e Permutações</a><a href="../compound-interest-calculator/">Calculadora de Juros Compostos com Aportes Mensais</a><a href="../cup-to-grams/">Conversor de Xícaras para Gramas por Ingrediente</a><a href="../dividend-yield-calculator/">Calculadora de Dividend Yield — Rendimento e Renda Anual</a><a href="../fraction-calculator/">Calculadora de Frações</a><a href="../french-date-pronunciation/">Pronúncia de Datas em Francês</a><a href="../french-number-converter/">Conversor de Números em Francês com Pronúncia</a><a href="../french-verb-conjugator/">Conjugador de Verbos em Francês</a><a href="../gcd-lcm-calculator/">Calculadora de MDC e MMC</a><a href="../julian-calendar-converter/">Conversor de Calendário Juliano</a><a href="../kelly-criterion-calculator/">Calculadora do Critério de Kelly — Tamanho Ótimo de Aposta</a><a href="../loan-calculator/">Calculadora de Empréstimo</a><a href="../lunar-calendar-converter/">Conversor de Calendário Lunar (國曆農曆轉換)</a><a href="../number-to-words/">Conversor de Número por Extenso</a><a href="../oven-temperature-converter/">Conversor de Temperatura de Forno — °C, °F e Gas Mark</a><a href="../password-generator/">Gerador de Senhas</a><a href="../percentage-calculator/">Calculadora de Porcentagem</a><a href="../prime-number-checker/">Verificador de Números Primos</a><a href="../pythagorean-theorem-calculator/">Calculadora do Teorema de Pitágoras</a><a href="../quadratic-formula-calculator/">Calculadora da Fórmula Quadrática</a><a href="../recipe-scaler/">Dimensionador de Receitas — Ajuste Porções e Quantidades</a><a href="../roman-numeral-converter/">Conversor de Algarismos Romanos</a><a href="../sequence-calculator/">Calculadora de Progressões</a><a href="../sphere-calculator/">Calculadora de Esfera</a><a href="../standard-deviation-calculator/">Calculadora de Desvio-Padrão</a><a href="../stock-average-down-calculator/">Calculadora de Preço Médio de Ações — Novo Custo Médio</a><a href="../tcf-score-converter/">Conversor de Nota do TCF — Nota para Nível CEFR</a><a href="../trapezoid-area-calculator/">Calculadora de Área do Trapézio</a><a href="../unit-converter/">Conversor de Unidades</a><a href="../word-counter/">Contador de Palavras</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Heron's formula", "d": "Enter the three side lengths a, b and c.", "a": "Side a", "b": "Side b", "c": "Side c", "area": "Area", "semi": "Semi-perimeter s", "ineq": "These sides cannot form a triangle (triangle inequality violated)."}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "海龍公式", "d": "輸入三邊長 a、b、c。", "a": "邊 a", "b": "邊 b", "c": "邊 c", "area": "面積", "semi": "半周長 s", "ineq": "這三邊無法構成三角形（違反三角形不等式）。"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Formule de Héron", "d": "Entrez les trois longueurs de côtés a, b et c.", "a": "Côté a", "b": "Côté b", "c": "Côté c", "area": "Aire", "semi": "Demi-périmètre s", "ineq": "Ces côtés ne peuvent pas former un triangle (inégalité triangulaire violée)."}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Satz des Heron", "d": "Geben Sie die drei Seitenlängen a, b und c ein.", "a": "Seite a", "b": "Seite b", "c": "Seite c", "area": "Fläche", "semi": "Halber Umfang s", "ineq": "Diese Seiten können kein Dreieck bilden (Dreiecksungleichung verletzt)."}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Fórmula de Herón", "d": "Introduce las longitudes de los tres lados a, b y c.", "a": "Lado a", "b": "Lado b", "c": "Lado c", "area": "Área", "semi": "Semiperímetro s", "ineq": "Estos lados no pueden formar un triángulo (se viola la desigualdad triangular)."}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Fórmula de Heron", "d": "Digite os comprimentos dos três lados a, b e c.", "a": "Lado a", "b": "Lado b", "c": "Lado c", "area": "Área", "semi": "Semiperímetro s", "ineq": "Estes lados não formam um triângulo (desigualdade triangular violada)."}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Formula di Erone", "d": "Inserisci le lunghezze dei tre lati a, b e c.", "a": "Lato a", "b": "Lato b", "c": "Lato c", "area": "Area", "semi": "Semiperimetro s", "ineq": "Questi lati non possono formare un triangolo (disuguaglianza triangolare violata)."}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Formule van Heron", "d": "Voer de drie zijden a, b en c in.", "a": "Zijde a", "b": "Zijde b", "c": "Zijde c", "area": "Oppervlakte", "semi": "Halve omtrek s", "ineq": "Deze zijden kunnen geen driehoek vormen (driehoeksongelijkheid geschonden)."}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "ヘロンの公式", "d": "3辺の長さ a、b、c を入力してください。", "a": "辺 a", "b": "辺 b", "c": "辺 c", "area": "面積", "semi": "半周長 s", "ineq": "これらの辺では三角形を作れません（三角形の不等式に違反しています）。"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "헤론의 공식", "d": "세 변의 길이 a, b, c를 입력하세요.", "a": "변 a", "b": "변 b", "c": "변 c", "area": "넓이", "semi": "반둘레 s", "ineq": "이 변들로는 삼각형을 만들 수 없습니다(삼각형 부등식 위반)."}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "海伦公式", "d": "输入三条边长 a、b 和 c。", "a": "边 a", "b": "边 b", "c": "边 c", "area": "面积", "semi": "半周长 s", "ineq": "这些边无法构成三角形（违反三角形不等式）。"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "صيغة هيرون", "d": "أدخل أطوال الأضلاع الثلاثة a وb وc.", "a": "الضلع a", "b": "الضلع b", "c": "الضلع c", "area": "المساحة", "semi": "نصف المحيط s", "ineq": "لا يمكن لهذه الأضلاع تكوين مثلث (انتهاك متباينة المثلث)."}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "हीरोन का सूत्र", "d": "तीनों भुजाओं a, b और c की लंबाई दर्ज करें।", "a": "भुजा a", "b": "भुजा b", "c": "भुजा c", "area": "क्षेत्रफल", "semi": "अर्ध-परिमाप s", "ineq": "ये भुजाएँ त्रिभुज नहीं बना सकतीं (त्रिभुज असमानता का उल्लंघन)।"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Формула Герона", "d": "Введите длины трёх сторон a, b и c.", "a": "Сторона a", "b": "Сторона b", "c": "Сторона c", "area": "Площадь", "semi": "Полупериметр s", "ineq": "Эти стороны не могут образовать треугольник (нарушено неравенство треугольника)."}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Rumus Heron", "d": "Masukkan panjang ketiga sisi a, b, dan c.", "a": "Sisi a", "b": "Sisi b", "c": "Sisi c", "area": "Luas", "semi": "Setengah keliling s", "ineq": "Sisi-sisi ini tidak dapat membentuk segitiga (ketidaksamaan segitiga dilanggar)."}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Heron formülü", "d": "a, b ve c kenar uzunluklarını girin.", "a": "a kenarı", "b": "b kenarı", "c": "c kenarı", "area": "Alan", "semi": "Yarı çevre s", "ineq": "Bu kenarlar üçgen oluşturamaz (üçgen eşitsizliği ihlal ediliyor)."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function render(){const a=num('a'),b=num('b'),c=num('c');
+ if(!(a>0&&b>0&&c>0)){setOut('',t('invalid'));return;}
+ if(a+b<=c||a+c<=b||b+c<=a){setOut('',t('ineq'));return;}
+ const s=(a+b+c)/2,area=Math.sqrt(s*(s-a)*(s-b)*(s-c));
+ setOut(t('area')+' = '+fmt(area),t('semi')+' = '+fmt(s)+' · √(s(s−a)(s−b)(s−c))');}
+bind(['a','b','c'],render);
+</script>
+<script>(function(){var CODE="pt",SLUG="herons-formula-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>İkinci Derece Formülü Hesaplayıcı — ax² + bx + c = 0 Çözün | Toolingua</title>
+<meta name="description" content="İkinci derece denklemleri ikinci derece formülüyle çözün. Diskriminant b²−4ac ve her iki kökü, gerçek veya karmaşık, gösterir. Örnek x²−5x+6=0, x=2 ve x=3 verir." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="İkinci Derece Formülü Hesaplayıcı — ax² + bx + c = 0 Çözün | Toolingua" />
+<meta property="og:description" content="İkinci derece denklemleri ikinci derece formülüyle çözün. Diskriminant b²−4ac ve her iki kökü, gerçek veya karmaşık, gösterir. Örnek x²−5x+6=0, x=2 ve x=3 verir." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/tr/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/quadratic-formula-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/quadratic-formula-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Quadratic Formula Calculator — Solve ax² + bx + c = 0", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/quadratic-formula-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>İkinci Derece Formülü Hesaplayıcı</h1>
+<p class="sub">Karmaşık kökler dahil diskriminantı ve her iki kökü almak için a, b ve c girin.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="a"></span><input type="number" id="a" value="1" ></label><label class="f"><span data-i18n="b"></span><input type="number" id="b" value="-5" ></label><label class="f"><span data-i18n="c"></span><input type="number" id="c" value="6" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="tr">
+<h2>İkinci derece formülü</h2><p>Her ax² + bx + c = 0 denklemi x = (−b ± √(b² − 4ac)) / 2a ile çözülür. x² − 5x + 6 = 0 için diskriminant 25 − 24 = 1'dir; x = (5 ± 1)/2 verir, böylece x = 3 veya x = 2.</p><h3>Diskriminantı okumak</h3><p>Δ = b² − 4ac'nin işareti bitirmeden önce hikâyeyi anlatır: pozitif, iki farklı gerçek kök demektir (parabol x eksenini iki kez keser), sıfır bir tekrarlı kök demektir (yalnızca dokunur) ve negatif bir çift karmaşık eşlenik kök demektir (asla kesmez).</p><h3>Tepe noktası ipucu</h3><p>Tepe noktası x = −b/2a'da, köklerin tam ortasında oturur — mermi ve kâr maksimizasyonu problemleri için kullanışlıdır.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Yaş Hesaplayıcı</a><a href="../bakers-percentage-calculator/">Fırıncı Yüzdesi Hesaplayıcı — Hidrasyon ve Hamur Ağırlığı</a><a href="../bmi-calculator/">BMI Hesaplayıcı</a><a href="../case-converter/">Büyük/Küçük Harf Dönüştürücü</a><a href="../chinese-age-calculator/">Çin Yaşı Hesaplayıcı</a><a href="../chinese-zodiac-calculator/">Çin Burcum Nedir?</a><a href="../circle-calculator/">Daire Hesaplayıcı</a><a href="../combination-permutation-calculator/">Kombinasyon ve Permütasyon Hesaplayıcı</a><a href="../compound-interest-calculator/">Aylık Katkılı Bileşik Faiz Hesaplayıcı</a><a href="../cup-to-grams/">Malzemeye Göre Bardaktan Grama Dönüştürücü</a><a href="../dividend-yield-calculator/">Temettü Verimi Hesaplayıcı — Verim ve Yıllık Gelir</a><a href="../fraction-calculator/">Kesir Hesaplayıcı</a><a href="../french-date-pronunciation/">Fransızca Tarih Telaffuzu</a><a href="../french-number-converter/">Telaffuzlu Fransızca Sayı Dönüştürücü</a><a href="../french-verb-conjugator/">Fransızca Fiil Çekimleyici</a><a href="../gcd-lcm-calculator/">EBOB ve EKOK Hesaplayıcı</a><a href="../herons-formula-calculator/">Heron Formülü Hesaplayıcı</a><a href="../julian-calendar-converter/">Jülyen Takvimi Dönüştürücü</a><a href="../kelly-criterion-calculator/">Kelly Kriteri Hesaplayıcı — Optimal Bahis Büyüklüğü</a><a href="../loan-calculator/">Kredi Hesaplayıcı</a><a href="../lunar-calendar-converter/">Ay Takvimi Dönüştürücü</a><a href="../number-to-words/">Sayıdan Kelimeye Dönüştürücü</a><a href="../oven-temperature-converter/">Fırın Sıcaklığı Dönüştürücü — °C, °F ve Gas Mark</a><a href="../password-generator/">Parola Oluşturucu</a><a href="../percentage-calculator/">Yüzde Hesaplayıcı</a><a href="../prime-number-checker/">Asal Sayı Kontrolü</a><a href="../pythagorean-theorem-calculator/">Pisagor Teoremi Hesaplayıcı</a><a href="../recipe-scaler/">Tarif Ölçekleyici — Porsiyonları ve Malzeme Miktarlarını Ayarlayın</a><a href="../roman-numeral-converter/">Roma Rakamı Dönüştürücü</a><a href="../sequence-calculator/">Dizi Hesaplayıcı</a><a href="../sphere-calculator/">Küre Hesaplayıcı</a><a href="../standard-deviation-calculator/">Standart Sapma Hesaplayıcı</a><a href="../stock-average-down-calculator/">Hisse Ortalama Düşürme Hesaplayıcı — Yeni Ortalama Maliyet</a><a href="../tcf-score-converter/">TCF Puan Dönüştürücü — Puandan CEFR Seviyesine</a><a href="../trapezoid-area-calculator/">Yamuk Alanı Hesaplayıcı</a><a href="../unit-converter/">Birim Dönüştürücü</a><a href="../word-counter/">Kelime Sayacı</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Solve ax² + bx + c = 0", "d": "Enter coefficients a, b and c (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Discriminant Δ = b² − 4ac", "roots": "Roots", "two": "Two distinct real roots.", "one": "One repeated real root.", "complex": "Two complex conjugate roots.", "nota": "a must not be 0 (that is a linear equation)."}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "解 ax² + bx + c = 0", "d": "輸入係數 a、b、c（a ≠ 0）。", "a": "a", "b": "b", "c": "c", "disc": "判別式 Δ = b² − 4ac", "roots": "根", "two": "兩個相異實根。", "one": "一個重根。", "complex": "兩個共軛複數根。", "nota": "a 不能為 0（那是一次方程式）。"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Résoudre ax² + bx + c = 0", "d": "Entrez les coefficients a, b et c (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Discriminant Δ = b² − 4ac", "roots": "Racines", "two": "Deux racines réelles distinctes.", "one": "Une racine réelle répétée.", "complex": "Deux racines complexes conjuguées.", "nota": "a ne doit pas valoir 0 (ce serait une équation linéaire)."}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "ax² + bx + c = 0 lösen", "d": "Geben Sie die Koeffizienten a, b und c ein (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Diskriminante Δ = b² − 4ac", "roots": "Lösungen", "two": "Zwei verschiedene reelle Lösungen.", "one": "Eine doppelte reelle Lösung.", "complex": "Zwei konjugiert komplexe Lösungen.", "nota": "a darf nicht 0 sein (das wäre eine lineare Gleichung)."}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Resolver ax² + bx + c = 0", "d": "Introduce los coeficientes a, b y c (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Discriminante Δ = b² − 4ac", "roots": "Raíces", "two": "Dos raíces reales distintas.", "one": "Una raíz real repetida.", "complex": "Dos raíces complejas conjugadas.", "nota": "a no debe ser 0 (eso es una ecuación lineal)."}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Resolver ax² + bx + c = 0", "d": "Digite os coeficientes a, b e c (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Discriminante Δ = b² − 4ac", "roots": "Raízes", "two": "Duas raízes reais distintas.", "one": "Uma raiz real repetida.", "complex": "Duas raízes complexas conjugadas.", "nota": "a não pode ser 0 (isso é uma equação linear)."}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Risolvi ax² + bx + c = 0", "d": "Inserisci i coefficienti a, b e c (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Discriminante Δ = b² − 4ac", "roots": "Radici", "two": "Due radici reali distinte.", "one": "Una radice reale doppia.", "complex": "Due radici complesse coniugate.", "nota": "a non deve essere 0 (sarebbe un'equazione lineare)."}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Los ax² + bx + c = 0 op", "d": "Voer coëfficiënten a, b en c in (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Discriminant Δ = b² − 4ac", "roots": "Wortels", "two": "Twee verschillende reële wortels.", "one": "Één herhaalde reële wortel.", "complex": "Twee complex geconjugeerde wortels.", "nota": "a mag niet 0 zijn (dat is een lineaire vergelijking)."}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "ax² + bx + c = 0 を解く", "d": "係数 a、b、c を入力してください（a ≠ 0）。", "a": "a", "b": "b", "c": "c", "disc": "判別式 Δ = b² − 4ac", "roots": "解", "two": "異なる2つの実数解があります。", "one": "重解（実数解が1つ）があります。", "complex": "共役な2つの複素数解があります。", "nota": "a は0にできません（それは一次方程式です）。"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "ax² + bx + c = 0 풀기", "d": "계수 a, b, c를 입력하세요(a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "판별식 Δ = b² − 4ac", "roots": "근", "two": "서로 다른 두 실근입니다.", "one": "중복된 하나의 실근입니다.", "complex": "켤레인 두 복소근입니다.", "nota": "a는 0일 수 없습니다(일차방정식이 됩니다)."}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "求解 ax² + bx + c = 0", "d": "输入系数 a、b 和 c（a ≠ 0）。", "a": "a", "b": "b", "c": "c", "disc": "判别式 Δ = b² − 4ac", "roots": "根", "two": "两个不同的实根。", "one": "一个重实根。", "complex": "两个共轭复根。", "nota": "a 不能为0（那是一次方程）。"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "حل ax² + bx + c = 0", "d": "أدخل المعاملات a وb وc (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "المميز Δ = b² − 4ac", "roots": "الجذور", "two": "جذران حقيقيان مختلفان.", "one": "جذر حقيقي مكرر واحد.", "complex": "جذران مركبان مترافقان.", "nota": "يجب ألا يكون a صفرًا (تلك معادلة خطية)."}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "ax² + bx + c = 0 हल करें", "d": "गुणांक a, b और c दर्ज करें (a ≠ 0)।", "a": "a", "b": "b", "c": "c", "disc": "विविक्तकर Δ = b² − 4ac", "roots": "मूल", "two": "दो भिन्न वास्तविक मूल।", "one": "एक दोहरा वास्तविक मूल।", "complex": "दो सम्मिश्र संयुग्मी मूल।", "nota": "a 0 नहीं होना चाहिए (वह रैखिक समीकरण है)।"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Решить ax² + bx + c = 0", "d": "Введите коэффициенты a, b и c (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Дискриминант Δ = b² − 4ac", "roots": "Корни", "two": "Два различных действительных корня.", "one": "Один кратный действительный корень.", "complex": "Два комплексно сопряжённых корня.", "nota": "a не должно равняться 0 (это линейное уравнение)."}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Selesaikan ax² + bx + c = 0", "d": "Masukkan koefisien a, b, dan c (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Diskriminan Δ = b² − 4ac", "roots": "Akar", "two": "Dua akar real berbeda.", "one": "Satu akar real berulang.", "complex": "Dua akar konjugat kompleks.", "nota": "a tidak boleh 0 (itu persamaan linear)."}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "ax² + bx + c = 0 denklemini çözün", "d": "a, b ve c katsayılarını girin (a ≠ 0).", "a": "a", "b": "b", "c": "c", "disc": "Diskriminant Δ = b² − 4ac", "roots": "Kökler", "two": "İki farklı gerçek kök.", "one": "Bir tekrarlı gerçek kök.", "complex": "İki karmaşık eşlenik kök.", "nota": "a 0 olmamalıdır (o, doğrusal bir denklemdir)."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function render(){const a=num('a'),b=num('b'),c=num('c');
+ if([a,b,c].some(isNaN)){setOut('',t('invalid'));return;}
+ if(a===0){setOut('',t('nota'));return;}
+ const D=b*b-4*a*c;let r,msg;
+ if(D>0){const s=Math.sqrt(D);r='x₁ = '+fmt((-b+s)/(2*a))+' · x₂ = '+fmt((-b-s)/(2*a));msg=t('two');}
+ else if(D===0){r='x = '+fmt(-b/(2*a));msg=t('one');}
+ else{const re=-b/(2*a),im=Math.sqrt(-D)/Math.abs(2*a);r='x = '+fmt(re)+' ± '+fmt(im)+'i';msg=t('complex');}
+ setOut(r,t('disc')+' = '+fmt(D)+' · '+msg);}
+bind(['a','b','c'],render);
+</script>
+<script>(function(){var CODE="tr",SLUG="quadratic-formula-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

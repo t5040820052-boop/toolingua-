@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Проверка простых чисел — простое ли число? С разложением на множители | Toolingua</title>
+<meta name="description" content="Проверка простых чисел: определите, простое ли число, и посмотрите его полное разложение на простые множители. 97 — простое; 91 = 7 × 13." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Проверка простых чисел — простое ли число? С разложением на множители | Toolingua" />
+<meta property="og:description" content="Проверка простых чисел: определите, простое ли число, и посмотрите его полное разложение на простые множители. 97 — простое; 91 = 7 × 13." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ru/prime-number-checker/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/prime-number-checker/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/prime-number-checker/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/prime-number-checker/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/prime-number-checker/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/prime-number-checker/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/prime-number-checker/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/prime-number-checker/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/prime-number-checker/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/prime-number-checker/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/prime-number-checker/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/prime-number-checker/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/prime-number-checker/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/prime-number-checker/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/prime-number-checker/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/prime-number-checker/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/prime-number-checker/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/prime-number-checker/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Prime Number Checker — Is It Prime? With Factorisation", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/prime-number-checker/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Проверка простых чисел</h1>
+<p class="sub">Введите целое число, чтобы проверить простоту и увидеть простые множители.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="n"></span><input type="number" id="n" value="97" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="ru">
+<h2>Что такое простое число?</h2><p>У простого числа ровно два делителя: 1 и оно само. 97 — простое, а 91 — нет: оно равно 7 × 13, классическая ловушка. Каждое целое число больше 1 единственным образом раскладывается на простые множители — это основная теорема арифметики.</p><h3>Проверка простоты</h3><p>Достаточно проверять делители до √n, потому что множители идут парами. Этот инструмент также показывает полное разложение и соседние простые числа. Большие простые числа лежат в основе шифрования RSA, где перемножить два простых числа легко, а разложить результат обратно практически невозможно.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Калькулятор возраста</a><a href="../bakers-percentage-calculator/">Калькулятор пекарских процентов — гидратация и вес теста</a><a href="../bmi-calculator/">Калькулятор BMI</a><a href="../case-converter/">Конвертер регистра текста</a><a href="../chinese-age-calculator/">Калькулятор китайского возраста: 虛歲 и фактический возраст</a><a href="../chinese-zodiac-calculator/">Какой у меня китайский знак зодиака?</a><a href="../circle-calculator/">Калькулятор круга</a><a href="../combination-permutation-calculator/">Калькулятор сочетаний и размещений</a><a href="../compound-interest-calculator/">Калькулятор сложных процентов с ежемесячными взносами</a><a href="../cup-to-grams/">Конвертер чашек в граммы по ингредиентам</a><a href="../dividend-yield-calculator/">Калькулятор дивидендной доходности — доходность и годовой доход</a><a href="../fraction-calculator/">Калькулятор дробей</a><a href="../french-date-pronunciation/">Произношение дат по-французски</a><a href="../french-number-converter/">Конвертер французских чисел с произношением</a><a href="../french-verb-conjugator/">Спряжение французских глаголов</a><a href="../gcd-lcm-calculator/">Калькулятор НОД и НОК</a><a href="../herons-formula-calculator/">Калькулятор формулы Герона</a><a href="../julian-calendar-converter/">Конвертер юлианского календаря: старый стиль ⇄ новый стиль</a><a href="../kelly-criterion-calculator/">Калькулятор критерия Келли — оптимальный размер ставки</a><a href="../loan-calculator/">Кредитный калькулятор</a><a href="../lunar-calendar-converter/">Конвертер лунного календаря: григорианский ⇄ лунный</a><a href="../number-to-words/">Конвертер чисел в слова</a><a href="../oven-temperature-converter/">Конвертер температуры духовки — °C, °F и Gas Mark</a><a href="../password-generator/">Генератор паролей</a><a href="../percentage-calculator/">Калькулятор процентов</a><a href="../pythagorean-theorem-calculator/">Калькулятор теоремы Пифагора</a><a href="../quadratic-formula-calculator/">Калькулятор квадратных уравнений</a><a href="../recipe-scaler/">Масштаб рецепта — пересчёт порций и количеств ингредиентов</a><a href="../roman-numeral-converter/">Конвертер римских чисел</a><a href="../sequence-calculator/">Калькулятор прогрессий</a><a href="../sphere-calculator/">Калькулятор шара</a><a href="../standard-deviation-calculator/">Калькулятор стандартного отклонения</a><a href="../stock-average-down-calculator/">Калькулятор усреднения акций — новая средняя стоимость</a><a href="../tcf-score-converter/">Конвертер баллов TCF — балл в уровень CEFR</a><a href="../trapezoid-area-calculator/">Калькулятор площади трапеции</a><a href="../unit-converter/">Конвертер единиц</a><a href="../word-counter/">Счётчик слов</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Is it prime?", "d": "Enter a whole number greater than 1.", "n": "Number", "prime": "is prime.", "notprime": "is not prime.", "factors": "Prime factorisation", "next": "Next prime", "prev": "Previous prime"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "是質數嗎？", "d": "輸入大於 1 的整數。", "n": "數字", "prime": "是質數。", "notprime": "不是質數。", "factors": "質因數分解", "next": "下一個質數", "prev": "上一個質數"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Est-il premier ?", "d": "Entrez un nombre entier supérieur à 1.", "n": "Nombre", "prime": "est premier.", "notprime": "n'est pas premier.", "factors": "Factorisation en nombres premiers", "next": "Nombre premier suivant", "prev": "Nombre premier précédent"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Ist es eine Primzahl?", "d": "Geben Sie eine ganze Zahl größer als 1 ein.", "n": "Zahl", "prime": "ist eine Primzahl.", "notprime": "ist keine Primzahl.", "factors": "Primfaktorzerlegung", "next": "Nächste Primzahl", "prev": "Vorherige Primzahl"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "¿Es primo?", "d": "Introduce un número entero mayor que 1.", "n": "Número", "prime": "es primo.", "notprime": "no es primo.", "factors": "Factorización en primos", "next": "Primo siguiente", "prev": "Primo anterior"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "É primo?", "d": "Digite um número inteiro maior que 1.", "n": "Número", "prime": "é primo.", "notprime": "não é primo.", "factors": "Fatoração em primos", "next": "Próximo primo", "prev": "Primo anterior"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "È primo?", "d": "Inserisci un numero intero maggiore di 1.", "n": "Numero", "prime": "è primo.", "notprime": "non è primo.", "factors": "Fattorizzazione in numeri primi", "next": "Primo successivo", "prev": "Primo precedente"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Is het een priemgetal?", "d": "Voer een geheel getal groter dan 1 in.", "n": "Getal", "prime": "is priem.", "notprime": "is geen priemgetal.", "factors": "Priemfactorisatie", "next": "Volgende priemgetal", "prev": "Vorige priemgetal"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "素数ですか？", "d": "1より大きい整数を入力してください。", "n": "数値", "prime": "は素数です。", "notprime": "は素数ではありません。", "factors": "素因数分解", "next": "次の素数", "prev": "前の素数"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "소수인가요?", "d": "1보다 큰 정수를 입력하세요.", "n": "숫자", "prime": "소수입니다.", "notprime": "소수가 아닙니다.", "factors": "소인수분해", "next": "다음 소수", "prev": "이전 소수"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "是质数吗？", "d": "输入一个大于1的整数。", "n": "数字", "prime": "是质数。", "notprime": "不是质数。", "factors": "质因数分解", "next": "下一个质数", "prev": "上一个质数"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "هل هو أولي؟", "d": "أدخل عددًا صحيحًا أكبر من 1.", "n": "الرقم", "prime": "عدد أولي.", "notprime": "ليس عددًا أوليًا.", "factors": "التحليل إلى عوامل أولية", "next": "العدد الأولي التالي", "prev": "العدد الأولي السابق"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "क्या यह अभाज्य है?", "d": "1 से बड़ी पूर्ण संख्या दर्ज करें।", "n": "संख्या", "prime": "अभाज्य है।", "notprime": "अभाज्य नहीं है।", "factors": "अभाज्य गुणनखंडन", "next": "अगली अभाज्य संख्या", "prev": "पिछली अभाज्य संख्या"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Простое ли это число?", "d": "Введите целое число больше 1.", "n": "Число", "prime": "— простое число.", "notprime": "— не простое число.", "factors": "Разложение на простые множители", "next": "Следующее простое число", "prev": "Предыдущее простое число"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Apakah bilangan prima?", "d": "Masukkan bilangan bulat lebih besar dari 1.", "n": "Angka", "prime": "adalah bilangan prima.", "notprime": "bukan bilangan prima.", "factors": "Faktorisasi prima", "next": "Bilangan prima berikutnya", "prev": "Bilangan prima sebelumnya"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Asal mı?", "d": "1'den büyük bir tam sayı girin.", "n": "Sayı", "prime": "asaldır.", "notprime": "asal değildir.", "factors": "Asal çarpanlara ayırma", "next": "Sonraki asal", "prev": "Önceki asal"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function isPrime(n){if(n<2)return false;if(n%2===0)return n===2;for(let i=3;i*i<=n;i+=2)if(n%i===0)return false;return true;}
+function factorise(n){const f=[];let x=n;for(let p=2;p*p<=x;p+=p===2?1:2){while(x%p===0){f.push(p);x/=p;}}if(x>1)f.push(x);return f;}
+function render(){const n=num('n');
+ if(!(n>1)||n!==Math.floor(n)||n>1e12){setOut('',t('invalid'));return;}
+ const p=isPrime(n);let nx=n+1;while(!isPrime(nx))nx++;
+ let pv=n-1;while(pv>1&&!isPrime(pv))pv--;
+ setOut(n+' '+(p?t('prime'):t('notprime')),t('factors')+': '+n+' = '+factorise(n).join(' × ')+' · '+t('prev')+' '+pv+' · '+t('next')+' '+nx);}
+bind(['n'],render);
+</script>
+<script>(function(){var CODE="ru",SLUG="prime-number-checker",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>حاسبة القرض — الدفعة الشهرية وإجمالي الفائدة والإطفاء | Toolingua</title>
+<meta name="description" content="حاسبة قرض: الدفعة الشهرية من المبلغ وسعر الفائدة السنوي والمدة بالسنوات، مع إجمالي الفائدة وملخص الإطفاء. ‏1,000,000 عند 2% لمدة 20 سنة نحو 5,059 شهريًا." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="حاسبة القرض — الدفعة الشهرية وإجمالي الفائدة والإطفاء | Toolingua" />
+<meta property="og:description" content="حاسبة قرض: الدفعة الشهرية من المبلغ وسعر الفائدة السنوي والمدة بالسنوات، مع إجمالي الفائدة وملخص الإطفاء. ‏1,000,000 عند 2% لمدة 20 سنة نحو 5,059 شهريًا." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ar/loan-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/loan-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/loan-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/loan-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/loan-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/loan-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/loan-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/loan-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/loan-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/loan-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/loan-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/loan-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/loan-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/loan-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/loan-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/loan-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/loan-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/loan-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Loan Calculator — Monthly Payment, Total Interest and Amortisation", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/loan-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>حاسبة القرض</h1>
+<p class="sub">مبلغ القرض وسعر الفائدة السنوي والمدة: الدفعة الشهرية والتكلفة الإجمالية.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="amount"></span><input type="number" id="amount" value="1000000" ></label><label class="f"><span data-i18n="rate"></span><input type="number" id="rate" value="2" ></label><label class="f"><span data-i18n="years"></span><input type="number" id="years" value="20" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="ar">
+<h2>كيف تُحسب دفعات القرض</h2><p>لقرض إطفاء بسعر ثابت، الدفعة الشهرية هي P·i/(1−(1+i)⁻ⁿ)، حيث P المبلغ وi سعر الفائدة الشهري وn عدد الدفعات الشهرية. اقتراض 1,000,000 بفائدة سنوية 2% على 20 سنة يعطي دفعة نحو 5,059 شهريًا ونحو 214,000 إجمالي فائدة.</p><h3>قراءة الإطفاء</h3><p>الدفعات المبكرة معظمها فائدة لأن الرصيد كبير؛ والدفعات اللاحقة معظمها أصل. لهذا توفّر دفعات الأصل الإضافية مبكرًا في المدة أكبر فائدة، ولماذا عادة تكلّف مدة أقصر — رغم أنها أغلى شهريًا — أقل بكثير إجمالًا. الرسوم والتأمين والأسعار المتغيرة غير مشمولة هنا.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">حاسبة العمر</a><a href="../bakers-percentage-calculator/">حاسبة نسبة الخباز — الترطيب ووزن العجين</a><a href="../bmi-calculator/">حاسبة BMI</a><a href="../case-converter/">محوّل حالة الأحرف</a><a href="../chinese-age-calculator/">حاسبة العمر الاسمي والفعلي الصيني</a><a href="../chinese-zodiac-calculator/">ما برجي الصيني؟</a><a href="../circle-calculator/">حاسبة الدائرة</a><a href="../combination-permutation-calculator/">حاسبة التوافيق والتباديل</a><a href="../compound-interest-calculator/">حاسبة الفائدة المركبة مع مساهمات شهرية</a><a href="../cup-to-grams/">محوّل الأكواب إلى غرامات حسب المكوّن</a><a href="../dividend-yield-calculator/">حاسبة عائد الأرباح — العائد والدخل السنوي</a><a href="../fraction-calculator/">حاسبة الكسور</a><a href="../french-date-pronunciation/">نطق التاريخ بالفرنسية</a><a href="../french-number-converter/">محوّل الأرقام الفرنسية مع النطق</a><a href="../french-verb-conjugator/">مصرّف الأفعال الفرنسية</a><a href="../gcd-lcm-calculator/">حاسبة GCD وLCM</a><a href="../herons-formula-calculator/">حاسبة صيغة هيرون</a><a href="../julian-calendar-converter/">محوّل التقويم اليولياني</a><a href="../kelly-criterion-calculator/">حاسبة معيار كيلي — حجم الرهان الأمثل</a><a href="../lunar-calendar-converter/">تحويل الغريغوري والقمري</a><a href="../number-to-words/">محوّل الرقم إلى كلمات</a><a href="../oven-temperature-converter/">محوّل درجة حرارة الفرن — °C و°F وGas Mark</a><a href="../password-generator/">مولّد كلمات المرور</a><a href="../percentage-calculator/">حاسبة النسبة المئوية</a><a href="../prime-number-checker/">مدقق الأعداد الأولية</a><a href="../pythagorean-theorem-calculator/">حاسبة نظرية فيثاغورس</a><a href="../quadratic-formula-calculator/">حاسبة الصيغة التربيعية</a><a href="../recipe-scaler/">مكبّر الوصفات — عدّل الحصص وكميات المكونات</a><a href="../roman-numeral-converter/">محوّل الأرقام الرومانية</a><a href="../sequence-calculator/">حاسبة المتتاليات</a><a href="../sphere-calculator/">حاسبة الكرة</a><a href="../standard-deviation-calculator/">حاسبة الانحراف المعياري</a><a href="../stock-average-down-calculator/">حاسبة متوسط خفض السهم — متوسط التكلفة الجديد</a><a href="../tcf-score-converter/">محوّل درجة TCF — الدرجة إلى مستوى CEFR</a><a href="../trapezoid-area-calculator/">حاسبة مساحة شبه المنحرف</a><a href="../unit-converter/">محوّل الوحدات</a><a href="../word-counter/">عدّاد الكلمات</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Loan monthly payment", "d": "Enter amount, annual interest rate and term.", "amount": "Loan amount", "rate": "Annual interest rate (%)", "years": "Term (years)", "monthly": "Monthly payment", "total": "Total repaid", "interest": "Total interest", "firstYear": "First year: principal / interest", "lastYear": "Last year: principal / interest", "balanceMid": "Balance halfway"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "貸款月付計算", "d": "輸入貸款金額、年利率與期數。", "amount": "貸款金額", "rate": "年利率（%）", "years": "期數（年）", "monthly": "每月還款", "total": "總還款", "interest": "總利息", "firstYear": "第一年：本金／利息", "lastYear": "最後一年：本金／利息", "balanceMid": "期中餘額"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Mensualité de prêt", "d": "Entrez montant, taux d'intérêt annuel et durée.", "amount": "Montant du prêt", "rate": "Taux d'intérêt annuel (%)", "years": "Durée (années)", "monthly": "Mensualité", "total": "Total remboursé", "interest": "Intérêts totaux", "firstYear": "Première année : capital / intérêts", "lastYear": "Dernière année : capital / intérêts", "balanceMid": "Solde à mi-parcours"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Monatliche Kreditrate", "d": "Betrag, Jahreszinssatz und Laufzeit eingeben.", "amount": "Kreditbetrag", "rate": "Jahreszinssatz (%)", "years": "Laufzeit (Jahre)", "monthly": "Monatliche Rate", "total": "Insgesamt zurückgezahlt", "interest": "Zinsen gesamt", "firstYear": "Erstes Jahr: Tilgung / Zinsen", "lastYear": "Letztes Jahr: Tilgung / Zinsen", "balanceMid": "Restschuld zur Halbzeit"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Cuota mensual del préstamo", "d": "Introduce el importe, el tipo de interés anual y el plazo.", "amount": "Importe del préstamo", "rate": "Tipo de interés anual (%)", "years": "Plazo (años)", "monthly": "Cuota mensual", "total": "Total reembolsado", "interest": "Interés total", "firstYear": "Primer año: capital / intereses", "lastYear": "Último año: capital / intereses", "balanceMid": "Saldo a mitad de plazo"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Parcela mensal do empréstimo", "d": "Digite o valor, a taxa de juros anual e o prazo.", "amount": "Valor do empréstimo", "rate": "Taxa de juros anual (%)", "years": "Prazo (anos)", "monthly": "Parcela mensal", "total": "Total pago", "interest": "Total de juros", "firstYear": "Primeiro ano: principal / juros", "lastYear": "Último ano: principal / juros", "balanceMid": "Saldo na metade"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Rata mensile del prestito", "d": "Inserisci importo, tasso di interesse annuo e durata.", "amount": "Importo del prestito", "rate": "Tasso di interesse annuo (%)", "years": "Durata (anni)", "monthly": "Rata mensile", "total": "Totale rimborsato", "interest": "Interessi totali", "firstYear": "Primo anno: capitale / interessi", "lastYear": "Ultimo anno: capitale / interessi", "balanceMid": "Saldo a metà periodo"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Maandelijkse leningbetaling", "d": "Voer bedrag, jaarlijkse rente en looptijd in.", "amount": "Leenbedrag", "rate": "Jaarlijkse rente (%)", "years": "Looptijd (jaar)", "monthly": "Maandbetaling", "total": "Totaal terugbetaald", "interest": "Totale rente", "firstYear": "Eerste jaar: aflossing / rente", "lastYear": "Laatste jaar: aflossing / rente", "balanceMid": "Saldo halverwege"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "ローンの毎月返済額", "d": "金額、年利率、期間を入力してください。", "amount": "ローン金額", "rate": "年利率（%）", "years": "期間（年）", "monthly": "毎月の返済額", "total": "返済総額", "interest": "利息総額", "firstYear": "初年度：元金／利息", "lastYear": "最終年度：元金／利息", "balanceMid": "中間時点の残高"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "대출 월 상환액", "d": "금액, 연이율, 기간을 입력하세요.", "amount": "대출 금액", "rate": "연이율(%)", "years": "기간(년)", "monthly": "월 상환액", "total": "총 상환액", "interest": "총 이자", "firstYear": "첫해: 원금 / 이자", "lastYear": "마지막 해: 원금 / 이자", "balanceMid": "중간 시점 잔액"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "贷款月供", "d": "输入金额、年利率和期限。", "amount": "贷款金额", "rate": "年利率（%）", "years": "期限（年）", "monthly": "月供", "total": "还款总额", "interest": "利息总额", "firstYear": "第一年：本金 / 利息", "lastYear": "最后一年：本金 / 利息", "balanceMid": "中期余额"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "الدفعة الشهرية للقرض", "d": "أدخل المبلغ وسعر الفائدة السنوي والمدة.", "amount": "مبلغ القرض", "rate": "سعر الفائدة السنوي (%)", "years": "المدة (بالسنوات)", "monthly": "الدفعة الشهرية", "total": "إجمالي السداد", "interest": "إجمالي الفائدة", "firstYear": "السنة الأولى: الأصل / الفائدة", "lastYear": "السنة الأخيرة: الأصل / الفائدة", "balanceMid": "الرصيد في المنتصف"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "ऋण की मासिक किस्त", "d": "राशि, वार्षिक ब्याज दर और अवधि दर्ज करें।", "amount": "ऋण राशि", "rate": "वार्षिक ब्याज दर (%)", "years": "अवधि (वर्ष)", "monthly": "मासिक किस्त", "total": "कुल चुकाया गया", "interest": "कुल ब्याज", "firstYear": "पहला वर्ष: मूलधन / ब्याज", "lastYear": "अंतिम वर्ष: मूलधन / ब्याज", "balanceMid": "बीच में शेष राशि"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Ежемесячный платёж по кредиту", "d": "Введите сумму, годовую процентную ставку и срок.", "amount": "Сумма кредита", "rate": "Годовая процентная ставка (%)", "years": "Срок (лет)", "monthly": "Ежемесячный платёж", "total": "Всего к возврату", "interest": "Всего процентов", "firstYear": "Первый год: основной долг / проценты", "lastYear": "Последний год: основной долг / проценты", "balanceMid": "Остаток на середине срока"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Cicilan pinjaman bulanan", "d": "Masukkan jumlah, suku bunga tahunan, dan jangka waktu.", "amount": "Jumlah pinjaman", "rate": "Suku bunga tahunan (%)", "years": "Jangka waktu (tahun)", "monthly": "Cicilan bulanan", "total": "Total dibayar kembali", "interest": "Total bunga", "firstYear": "Tahun pertama: pokok / bunga", "lastYear": "Tahun terakhir: pokok / bunga", "balanceMid": "Saldo di tengah jalan"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Kredi aylık ödemesi", "d": "Tutarı, yıllık faiz oranını ve vadeyi girin.", "amount": "Kredi tutarı", "rate": "Yıllık faiz oranı (%)", "years": "Vade (yıl)", "monthly": "Aylık ödeme", "total": "Toplam geri ödeme", "interest": "Toplam faiz", "firstYear": "İlk yıl: anapara / faiz", "lastYear": "Son yıl: anapara / faiz", "balanceMid": "Yarıdaki bakiye"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function money(x){return Math.round(x).toLocaleString('en-US');}
+function render(){const P=num('amount'),rate=num('rate'),years=num('years');
+ if(!(P>0&&rate>=0&&years>0)){setOut('',t('invalid'));return;}
+ const n=Math.round(years*12),i=rate/100/12;
+ const pay=i===0?P/n:P*i/(1-Math.pow(1+i,-n));
+ let bal=P,fyP=0,fyI=0,lyP=0,lyI=0,mid=0;
+ for(let m=1;m<=n;m++){const int=bal*i,prin=pay-int;bal-=prin;
+  if(m<=12){fyP+=prin;fyI+=int;} if(m>n-12){lyP+=prin;lyI+=int;}
+  if(m===Math.floor(n/2))mid=bal;}
+ setOut(t('monthly')+' = '+money(pay)+' · '+t('interest')+' = '+money(pay*n-P)+' · '+t('total')+' = '+money(pay*n),
+ t('firstYear')+': '+money(fyP)+' / '+money(fyI)+' · '+t('lastYear')+': '+money(lyP)+' / '+money(lyI)+' · '+t('balanceMid')+': '+money(mid));}
+bind(['amount','rate','years'],render);
+</script>
+<script>(function(){var CODE="ar",SLUG="loan-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

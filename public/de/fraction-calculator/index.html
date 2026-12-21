@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Bruchrechner — Brüche addieren, subtrahieren, multiplizieren und dividieren | Toolingua</title>
+<meta name="description" content="Bruchrechner: Brüche addieren, subtrahieren, multiplizieren und dividieren mit automatischem Kürzen und gemischter Zahl." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Bruchrechner — Brüche addieren, subtrahieren, multiplizieren und dividieren | Toolingua" />
+<meta property="og:description" content="Bruchrechner: Brüche addieren, subtrahieren, multiplizieren und dividieren mit automatischem Kürzen und gemischter Zahl." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/de/fraction-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/fraction-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/fraction-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/fraction-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/fraction-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/fraction-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/fraction-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/fraction-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/fraction-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/fraction-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/fraction-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/fraction-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/fraction-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/fraction-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/fraction-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/fraction-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/fraction-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/fraction-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Fraction Calculator — Add, Subtract, Multiply and Divide Fractions", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/fraction-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Bruchrechner</h1>
+<p class="sub">Zwei Brüche, vier Operationen, immer gekürzt.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="n1"></span><input type="number" id="n1" value="3" ></label><label class="f"><span data-i18n="d1"></span><input type="number" id="d1" value="4" ></label><label class="f"><span data-i18n="n2"></span><input type="number" id="n2" value="2" ></label><label class="f"><span data-i18n="d2"></span><input type="number" id="d2" value="5" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="de">
+<h2>Mit Brüchen rechnen</h2><p>Zum Addieren oder Subtrahieren finden Sie zuerst einen gemeinsamen Nenner: 3/4 + 2/5 = 15/20 + 8/20 = 23/20, als gemischte Zahl 1 3/20. Multiplikation geht geradeaus (Zähler mit Zähler, Nenner mit Nenner), und bei der Division wird der zweite Bruch umgekehrt und multipliziert.</p><h3>Kürzen</h3><p>Ergebnisse werden durch Teilen von Zähler und Nenner durch ihren größten gemeinsamen Teiler gekürzt, und unechte Brüche zeigen auch ihre gemischte Form. In der Küche ist Rezepte skalieren Bruchrechnen — die Hälfte von 3/4 Cup ist 3/8 Cup.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Altersrechner</a><a href="../bakers-percentage-calculator/">Bäckerprozent-Rechner — Hydration &amp; Teiggewicht</a><a href="../bmi-calculator/">BMI-Rechner</a><a href="../case-converter/">Schreibweisen-Umrechner</a><a href="../chinese-age-calculator/">Chinesisches Alter berechnen</a><a href="../chinese-zodiac-calculator/">Was ist mein chinesisches Sternzeichen?</a><a href="../circle-calculator/">Kreisrechner</a><a href="../combination-permutation-calculator/">Kombinationen &amp; Permutationen Rechner</a><a href="../compound-interest-calculator/">Zinseszins-Rechner mit monatlichen Beiträgen</a><a href="../cup-to-grams/">Cup in Gramm Umrechner nach Zutat</a><a href="../dividend-yield-calculator/">Dividendenrendite-Rechner — Rendite &amp; Jahreseinkommen</a><a href="../french-date-pronunciation/">Französisches Datum aussprechen</a><a href="../french-number-converter/">Französische Zahlen Umrechner mit Aussprache</a><a href="../french-verb-conjugator/">Französische Verben konjugieren</a><a href="../gcd-lcm-calculator/">ggT &amp; kgV Rechner</a><a href="../herons-formula-calculator/">Satz des Heron Rechner</a><a href="../julian-calendar-converter/">Julianischer Kalender Umrechner</a><a href="../kelly-criterion-calculator/">Kelly-Kriterium Rechner — Optimale Einsatzgröße</a><a href="../loan-calculator/">Kreditrechner</a><a href="../lunar-calendar-converter/">Mondkalender Umrechner</a><a href="../number-to-words/">Zahl in Worte Umrechner</a><a href="../oven-temperature-converter/">Backofentemperatur Umrechner — °C, °F &amp; Gas Mark</a><a href="../password-generator/">Passwort-Generator</a><a href="../percentage-calculator/">Prozentrechner</a><a href="../prime-number-checker/">Primzahlprüfer</a><a href="../pythagorean-theorem-calculator/">Satz des Pythagoras Rechner</a><a href="../quadratic-formula-calculator/">Quadratische Formel Rechner</a><a href="../recipe-scaler/">Rezept-Skalierer — Portionen &amp; Zutatenmengen anpassen</a><a href="../roman-numeral-converter/">Römische Zahlen Umrechner</a><a href="../sequence-calculator/">Folgen-Rechner</a><a href="../sphere-calculator/">Kugelrechner</a><a href="../standard-deviation-calculator/">Standardabweichung Rechner</a><a href="../stock-average-down-calculator/">Aktien-Nachkauf Rechner — Neuer Durchschnittskurs</a><a href="../tcf-score-converter/">TCF-Punkte Umrechner — Punktzahl zu CEFR-Niveau</a><a href="../trapezoid-area-calculator/">Trapezfläche Rechner</a><a href="../unit-converter/">Einheiten-Umrechner</a><a href="../word-counter/">Wortzähler</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Fraction arithmetic", "d": "Enter two fractions; all four results update instantly.", "n1": "Numerator 1", "d1": "Denominator 1", "n2": "Numerator 2", "d2": "Denominator 2", "add": "Add", "sub": "Subtract", "mul": "Multiply", "div": "Divide", "mixed": "mixed"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "分數運算", "d": "輸入兩個分數，四種運算即時更新。", "n1": "分子 1", "d1": "分母 1", "n2": "分子 2", "d2": "分母 2", "add": "加", "sub": "減", "mul": "乘", "div": "除", "mixed": "帶分數"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Arithmétique des fractions", "d": "Entrez deux fractions ; les quatre résultats se mettent à jour instantanément.", "n1": "Numérateur 1", "d1": "Dénominateur 1", "n2": "Numérateur 2", "d2": "Dénominateur 2", "add": "Additionner", "sub": "Soustraire", "mul": "Multiplier", "div": "Diviser", "mixed": "mixte"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Bruchrechnen", "d": "Geben Sie zwei Brüche ein; alle vier Ergebnisse werden sofort aktualisiert.", "n1": "Zähler 1", "d1": "Nenner 1", "n2": "Zähler 2", "d2": "Nenner 2", "add": "Addieren", "sub": "Subtrahieren", "mul": "Multiplizieren", "div": "Dividieren", "mixed": "gemischt"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Aritmética de fracciones", "d": "Introduce dos fracciones; los cuatro resultados se actualizan al instante.", "n1": "Numerador 1", "d1": "Denominador 1", "n2": "Numerador 2", "d2": "Denominador 2", "add": "Sumar", "sub": "Restar", "mul": "Multiplicar", "div": "Dividir", "mixed": "mixta"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Aritmética de frações", "d": "Digite duas frações; os quatro resultados atualizam na hora.", "n1": "Numerador 1", "d1": "Denominador 1", "n2": "Numerador 2", "d2": "Denominador 2", "add": "Somar", "sub": "Subtrair", "mul": "Multiplicar", "div": "Dividir", "mixed": "misto"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Aritmetica delle frazioni", "d": "Inserisci due frazioni; tutti e quattro i risultati si aggiornano subito.", "n1": "Numeratore 1", "d1": "Denominatore 1", "n2": "Numeratore 2", "d2": "Denominatore 2", "add": "Somma", "sub": "Sottrai", "mul": "Moltiplica", "div": "Dividi", "mixed": "misto"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Rekenen met breuken", "d": "Voer twee breuken in; alle vier resultaten worden direct bijgewerkt.", "n1": "Teller 1", "d1": "Noemer 1", "n2": "Teller 2", "d2": "Noemer 2", "add": "Optellen", "sub": "Aftrekken", "mul": "Vermenigvuldigen", "div": "Delen", "mixed": "gemengd"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "分数の計算", "d": "2つの分数を入力すると、4つの結果がすべてすぐに更新されます。", "n1": "分子 1", "d1": "分母 1", "n2": "分子 2", "d2": "分母 2", "add": "足し算", "sub": "引き算", "mul": "掛け算", "div": "割り算", "mixed": "帯分数"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "분수 연산", "d": "분수 두 개를 입력하면 네 가지 결과가 즉시 업데이트됩니다.", "n1": "분자 1", "d1": "분모 1", "n2": "분자 2", "d2": "분모 2", "add": "덧셈", "sub": "뺄셈", "mul": "곱셈", "div": "나눗셈", "mixed": "대분수"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "分数运算", "d": "输入两个分数；四种运算结果即时更新。", "n1": "分子 1", "d1": "分母 1", "n2": "分子 2", "d2": "分母 2", "add": "加法", "sub": "减法", "mul": "乘法", "div": "除法", "mixed": "带分数"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "حساب الكسور", "d": "أدخل كسرين؛ تتحدث النتائج الأربعة فورًا.", "n1": "البسط 1", "d1": "المقام 1", "n2": "البسط 2", "d2": "المقام 2", "add": "جمع", "sub": "طرح", "mul": "ضرب", "div": "قسمة", "mixed": "عدد كسري"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "भिन्न अंकगणित", "d": "दो भिन्न दर्ज करें; चारों परिणाम तुरंत अपडेट होते हैं।", "n1": "अंश 1", "d1": "हर 1", "n2": "अंश 2", "d2": "हर 2", "add": "जोड़ें", "sub": "घटाएँ", "mul": "गुणा करें", "div": "भाग दें", "mixed": "मिश्रित"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Арифметика дробей", "d": "Введите две дроби; все четыре результата обновятся мгновенно.", "n1": "Числитель 1", "d1": "Знаменатель 1", "n2": "Числитель 2", "d2": "Знаменатель 2", "add": "Сложить", "sub": "Вычесть", "mul": "Умножить", "div": "Разделить", "mixed": "смешанная"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Aritmetika pecahan", "d": "Masukkan dua pecahan; keempat hasil diperbarui seketika.", "n1": "Pembilang 1", "d1": "Penyebut 1", "n2": "Pembilang 2", "d2": "Penyebut 2", "add": "Tambah", "sub": "Kurang", "mul": "Kali", "div": "Bagi", "mixed": "campuran"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Kesir işlemleri", "d": "İki kesir girin; dört sonuç da anında güncellenir.", "n1": "Pay 1", "d1": "Payda 1", "n2": "Pay 2", "d2": "Payda 2", "add": "Toplama", "sub": "Çıkarma", "mul": "Çarpma", "div": "Bölme", "mixed": "tam sayılı"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function gcd2(a,b){a=Math.abs(a);b=Math.abs(b);while(b){const t2=a%b;a=b;b=t2;}return a||1;}
+function simp(n,d){if(d<0){n=-n;d=-d;}const g=gcd2(n,d);n/=g;d/=g;
+ let s=(d===1)?''+n:n+'/'+d;
+ if(Math.abs(n)>d&&d!==1){const w=Math.trunc(n/d),rem=Math.abs(n%d);s+=' ('+w+' '+rem+'/'+d+')';}
+ return s;}
+function render(){const n1=num('n1'),d1=num('d1'),n2=num('n2'),d2=num('d2');
+ if([n1,d1,n2,d2].some(v=>isNaN(v)||v!==Math.floor(v))||d1===0||d2===0){setOut('',t('invalid'));return;}
+ const parts=[t('add')+': '+simp(n1*d2+n2*d1,d1*d2),t('sub')+': '+simp(n1*d2-n2*d1,d1*d2),t('mul')+': '+simp(n1*n2,d1*d2)];
+ if(n2!==0)parts.push(t('div')+': '+simp(n1*d2,d1*n2));
+ setOut(parts.join(' · '),n1+'/'+d1+' = '+fmt(n1/d1)+' · '+n2+'/'+d2+' = '+fmt(n2/d2));}
+bind(['n1','d1','n2','d2'],render);
+</script>
+<script>(function(){var CODE="de",SLUG="fraction-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

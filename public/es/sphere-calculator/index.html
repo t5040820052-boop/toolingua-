@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Calculadora de esfera — Volumen y superficie a partir del radio | Toolingua</title>
+<meta name="description" content="Calculadora de esfera: volumen V=4/3πr³ y área de superficie A=4πr² a partir del radio, con el diámetro mostrado." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Calculadora de esfera — Volumen y superficie a partir del radio | Toolingua" />
+<meta property="og:description" content="Calculadora de esfera: volumen V=4/3πr³ y área de superficie A=4πr² a partir del radio, con el diámetro mostrado." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/es/sphere-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/sphere-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/sphere-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/sphere-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/sphere-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/sphere-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/sphere-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/sphere-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/sphere-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/sphere-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/sphere-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/sphere-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/sphere-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/sphere-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/sphere-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/sphere-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/sphere-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/sphere-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Sphere Calculator — Volume and Surface Area from Radius", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/sphere-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Calculadora de esfera</h1>
+<p class="sub">Introduce el radio para obtener el volumen y el área de superficie.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="r"></span><input type="number" id="r" value="1" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="es">
+<h2>Fórmulas de la esfera</h2><p>Para una esfera de radio r, el volumen V = 4/3πr³ y el área de superficie A = 4πr². Una esfera unidad (r = 1) tiene un volumen de unos 4.19 y un área de superficie de unos 12.57. Observa que el área de superficie es igual al área curva de su cilindro circunscrito: Arquímedes estaba tan orgulloso de esto que lo pidió para su tumba.</p><h3>Escala</h3><p>Duplicar el radio multiplica el área de superficie por 4 y el volumen por 8. Por eso las frutas, depósitos y planetas grandes contienen mucho más por unidad de piel o cáscara que los pequeños.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Calculadora de edad</a><a href="../bakers-percentage-calculator/">Calculadora de porcentaje panadero — Hidratación y peso de la masa</a><a href="../bmi-calculator/">Calculadora de BMI</a><a href="../case-converter/">Conversor de mayúsculas y minúsculas</a><a href="../chinese-age-calculator/">Calculadora de edad china (虛歲 y edad real)</a><a href="../chinese-zodiac-calculator/">¿Cuál es mi signo del zodíaco chino?</a><a href="../circle-calculator/">Calculadora de círculo</a><a href="../combination-permutation-calculator/">Calculadora de combinaciones y permutaciones</a><a href="../compound-interest-calculator/">Calculadora de interés compuesto con aportaciones mensuales</a><a href="../cup-to-grams/">Conversor de tazas a gramos por ingrediente</a><a href="../dividend-yield-calculator/">Calculadora de rentabilidad por dividendo — Rendimiento e ingresos anuales</a><a href="../fraction-calculator/">Calculadora de fracciones</a><a href="../french-date-pronunciation/">Pronunciación de fechas en francés</a><a href="../french-number-converter/">Conversor de números en francés con pronunciación</a><a href="../french-verb-conjugator/">Conjugador de verbos en francés</a><a href="../gcd-lcm-calculator/">Calculadora de MCD y mcm</a><a href="../herons-formula-calculator/">Calculadora de la fórmula de Herón</a><a href="../julian-calendar-converter/">Conversor de calendario juliano</a><a href="../kelly-criterion-calculator/">Calculadora del criterio de Kelly — Tamaño óptimo de apuesta</a><a href="../loan-calculator/">Calculadora de préstamos</a><a href="../lunar-calendar-converter/">Conversor de calendario lunar chino</a><a href="../number-to-words/">Conversor de números a palabras</a><a href="../oven-temperature-converter/">Conversor de temperatura del horno — °C, °F y Gas Mark</a><a href="../password-generator/">Generador de contraseñas</a><a href="../percentage-calculator/">Calculadora de porcentajes</a><a href="../prime-number-checker/">Comprobador de números primos</a><a href="../pythagorean-theorem-calculator/">Calculadora del teorema de Pitágoras</a><a href="../quadratic-formula-calculator/">Calculadora de la fórmula cuadrática</a><a href="../recipe-scaler/">Escalador de recetas — Ajusta raciones y cantidades de ingredientes</a><a href="../roman-numeral-converter/">Conversor de números romanos</a><a href="../sequence-calculator/">Calculadora de sucesiones</a><a href="../standard-deviation-calculator/">Calculadora de desviación estándar</a><a href="../stock-average-down-calculator/">Calculadora de promediar a la baja — Nuevo coste medio</a><a href="../tcf-score-converter/">Conversor de puntuación TCF — Puntuación a nivel CEFR</a><a href="../trapezoid-area-calculator/">Calculadora de área del trapecio</a><a href="../unit-converter/">Conversor de unidades</a><a href="../word-counter/">Contador de palabras</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Sphere volume and surface area", "d": "Enter the radius r.", "r": "Radius r", "vol": "Volume", "surf": "Surface area", "dia": "Diameter"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "球體積與表面積", "d": "輸入半徑 r。", "r": "半徑 r", "vol": "體積", "surf": "表面積", "dia": "直徑"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Volume et surface de la sphère", "d": "Entrez le rayon r.", "r": "Rayon r", "vol": "Volume", "surf": "Surface", "dia": "Diamètre"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Kugelvolumen und -oberfläche", "d": "Geben Sie den Radius r ein.", "r": "Radius r", "vol": "Volumen", "surf": "Oberfläche", "dia": "Durchmesser"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Volumen y superficie de la esfera", "d": "Introduce el radio r.", "r": "Radio r", "vol": "Volumen", "surf": "Área de superficie", "dia": "Diámetro"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Volume e área da superfície da esfera", "d": "Digite o raio r.", "r": "Raio r", "vol": "Volume", "surf": "Área da superfície", "dia": "Diâmetro"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Volume e superficie della sfera", "d": "Inserisci il raggio r.", "r": "Raggio r", "vol": "Volume", "surf": "Superficie", "dia": "Diametro"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Volume en oppervlakte van een bol", "d": "Voer de straal r in.", "r": "Straal r", "vol": "Volume", "surf": "Oppervlakte", "dia": "Diameter"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "球の体積と表面積", "d": "半径 r を入力してください。", "r": "半径 r", "vol": "体積", "surf": "表面積", "dia": "直径"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "구의 부피와 겉넓이", "d": "반지름 r을 입력하세요.", "r": "반지름 r", "vol": "부피", "surf": "겉넓이", "dia": "지름"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "球体体积与表面积", "d": "输入半径 r。", "r": "半径 r", "vol": "体积", "surf": "表面积", "dia": "直径"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "حجم الكرة ومساحة سطحها", "d": "أدخل نصف القطر r.", "r": "نصف القطر r", "vol": "الحجم", "surf": "مساحة السطح", "dia": "القطر"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "गोले का आयतन और पृष्ठ क्षेत्रफल", "d": "त्रिज्या r दर्ज करें।", "r": "त्रिज्या r", "vol": "आयतन", "surf": "पृष्ठ क्षेत्रफल", "dia": "व्यास"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Объём и площадь поверхности шара", "d": "Введите радиус r.", "r": "Радиус r", "vol": "Объём", "surf": "Площадь поверхности", "dia": "Диаметр"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Volume dan luas permukaan bola", "d": "Masukkan jari-jari r.", "r": "Jari-jari r", "vol": "Volume", "surf": "Luas permukaan", "dia": "Diameter"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Küre hacmi ve yüzey alanı", "d": "r yarıçapını girin.", "r": "Yarıçap r", "vol": "Hacim", "surf": "Yüzey alanı", "dia": "Çap"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function render(){const r=num('r');if(!(r>0)){setOut('',t('invalid'));return;}
+ setOut(t('vol')+' = '+fmt(4/3*Math.PI*r*r*r)+' · '+t('surf')+' = '+fmt(4*Math.PI*r*r),t('dia')+' = '+fmt(2*r)+' · V = 4/3πr³ · A = 4πr²');}
+bind(['r'],render);
+</script>
+<script>(function(){var CODE="es",SLUG="sphere-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

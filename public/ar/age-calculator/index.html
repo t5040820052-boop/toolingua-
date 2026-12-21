@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>حاسبة العمر — العمر الدقيق وإجمالي الأيام وعيد الميلاد القادم | Toolingua</title>
+<meta name="description" content="أدخل تاريخ ميلادك للحصول على عمرك الدقيق بالسنوات والشهور والأيام، وإجمالي أيام حياتك، والعد التنازلي لعيد ميلادك القادم." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="حاسبة العمر — العمر الدقيق وإجمالي الأيام وعيد الميلاد القادم | Toolingua" />
+<meta property="og:description" content="أدخل تاريخ ميلادك للحصول على عمرك الدقيق بالسنوات والشهور والأيام، وإجمالي أيام حياتك، والعد التنازلي لعيد ميلادك القادم." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ar/age-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/age-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/age-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/age-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/age-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/age-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/age-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/age-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/age-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/age-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/age-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/age-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/age-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/age-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/age-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/age-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/age-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/age-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Age Calculator — Exact Age, Total Days and Next Birthday", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/age-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>حاسبة العمر</h1>
+<p class="sub">العمر الدقيق وإجمالي أيام الحياة والعد التنازلي لعيد الميلاد القادم.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+ <label class="f"><span data-i18n="birth"></span><input type="date" id="ageBirth" value="1990-06-15"></label>
+ <div class="result"><b id="ageOut"></b><div class="muted" id="ageDetail"></div></div></section>
+<section class="calc" lang="ar">
+<h2>كيف يُحسب العمر الدقيق</h2><p>لا يزيد عمرك بالسنوات إلا في عيد ميلادك. تُحسب الشهور والأيام المعروضة هنا من آخر عيد ميلاد لك: فمن وُلد في 15 يونيو 1990 يكون عمره 36 سنة و6 شهور و6 أيام في 21 ديسمبر 2026. ويحسب إجمالي أيام الحياة كل يوم تقويمي منذ الولادة، بما فيه أيام السنوات الكبيسة.</p><h3>أعياد ميلاد اليوم الكبيس</h3><p>إذا وُلدت في 29 فبراير، تعتبر معظم الأنظمة القانونية 28 فبراير أو 1 مارس عيد ميلادك في السنوات غير الكبيسة، حسب البلد. وتقدّم هذه الحاسبة التاريخ بالطريقة التقويمية المعتادة.</p><h3>أنظمة عمر أخرى</h3><p>يبدأ العد الصيني التقليدي للعمر (虛歲) من 1 عند الولادة ويضيف سنة في رأس السنة القمرية، لذا قد يكون أكبر بسنة أو سنتين. استخدم حاسبة العمر الصيني المرتبطة أدناه لمقارنة النظامين ومعرفة برجك الصيني.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../bakers-percentage-calculator/">حاسبة نسبة الخباز — الترطيب ووزن العجين</a><a href="../bmi-calculator/">حاسبة BMI</a><a href="../case-converter/">محوّل حالة الأحرف</a><a href="../chinese-age-calculator/">حاسبة العمر الاسمي والفعلي الصيني</a><a href="../chinese-zodiac-calculator/">ما برجي الصيني؟</a><a href="../circle-calculator/">حاسبة الدائرة</a><a href="../combination-permutation-calculator/">حاسبة التوافيق والتباديل</a><a href="../compound-interest-calculator/">حاسبة الفائدة المركبة مع مساهمات شهرية</a><a href="../cup-to-grams/">محوّل الأكواب إلى غرامات حسب المكوّن</a><a href="../dividend-yield-calculator/">حاسبة عائد الأرباح — العائد والدخل السنوي</a><a href="../fraction-calculator/">حاسبة الكسور</a><a href="../french-date-pronunciation/">نطق التاريخ بالفرنسية</a><a href="../french-number-converter/">محوّل الأرقام الفرنسية مع النطق</a><a href="../french-verb-conjugator/">مصرّف الأفعال الفرنسية</a><a href="../gcd-lcm-calculator/">حاسبة GCD وLCM</a><a href="../herons-formula-calculator/">حاسبة صيغة هيرون</a><a href="../julian-calendar-converter/">محوّل التقويم اليولياني</a><a href="../kelly-criterion-calculator/">حاسبة معيار كيلي — حجم الرهان الأمثل</a><a href="../loan-calculator/">حاسبة القرض</a><a href="../lunar-calendar-converter/">تحويل الغريغوري والقمري</a><a href="../number-to-words/">محوّل الرقم إلى كلمات</a><a href="../oven-temperature-converter/">محوّل درجة حرارة الفرن — °C و°F وGas Mark</a><a href="../password-generator/">مولّد كلمات المرور</a><a href="../percentage-calculator/">حاسبة النسبة المئوية</a><a href="../prime-number-checker/">مدقق الأعداد الأولية</a><a href="../pythagorean-theorem-calculator/">حاسبة نظرية فيثاغورس</a><a href="../quadratic-formula-calculator/">حاسبة الصيغة التربيعية</a><a href="../recipe-scaler/">مكبّر الوصفات — عدّل الحصص وكميات المكونات</a><a href="../roman-numeral-converter/">محوّل الأرقام الرومانية</a><a href="../sequence-calculator/">حاسبة المتتاليات</a><a href="../sphere-calculator/">حاسبة الكرة</a><a href="../standard-deviation-calculator/">حاسبة الانحراف المعياري</a><a href="../stock-average-down-calculator/">حاسبة متوسط خفض السهم — متوسط التكلفة الجديد</a><a href="../tcf-score-converter/">محوّل درجة TCF — الدرجة إلى مستوى CEFR</a><a href="../trapezoid-area-calculator/">حاسبة مساحة شبه المنحرف</a><a href="../unit-converter/">محوّل الوحدات</a><a href="../word-counter/">عدّاد الكلمات</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"h": "How old are you exactly?", "d": "Age in years, months and days, total days lived, and days until your next birthday.", "birth": "Date of birth", "years": "years", "months": "months", "days": "days", "totalDays": "Total days lived", "nextBirthday": "Next birthday in", "backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool."}, "zh-Hant": {"h": "精確年齡計算", "d": "實歲年、月、日，出生至今總天數，下個生日倒數。", "birth": "出生日期", "years": "歲", "months": "個月", "days": "天", "totalDays": "出生至今總天數", "nextBirthday": "下個生日還有", "backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。"}, "fr": {"h": "Quel est votre âge exact ?", "d": "Âge en années, mois et jours, nombre total de jours vécus et jours jusqu'au prochain anniversaire.", "birth": "Date de naissance", "years": "ans", "months": "mois", "days": "jours", "totalDays": "Nombre total de jours vécus", "nextBirthday": "Prochain anniversaire dans", "backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil."}, "de": {"h": "Wie alt sind Sie genau?", "d": "Alter in Jahren, Monaten und Tagen, insgesamt gelebte Tage und Tage bis zum nächsten Geburtstag.", "birth": "Geburtsdatum", "years": "Jahre", "months": "Monate", "days": "Tage", "totalDays": "Insgesamt gelebte Tage", "nextBirthday": "Nächster Geburtstag in", "backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt."}, "es": {"h": "¿Cuántos años tienes exactamente?", "d": "Edad en años, meses y días, total de días vividos y días hasta tu próximo cumpleaños.", "birth": "Fecha de nacimiento", "years": "años", "months": "meses", "days": "días", "totalDays": "Total de días vividos", "nextBirthday": "Próximo cumpleaños en", "backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta."}, "pt": {"h": "Qual é a sua idade exata?", "d": "Idade em anos, meses e dias, total de dias vividos e dias até o próximo aniversário.", "birth": "Data de nascimento", "years": "anos", "months": "meses", "days": "dias", "totalDays": "Total de dias vividos", "nextBirthday": "Próximo aniversário em", "backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta."}, "it": {"h": "Quanti anni hai esattamente?", "d": "Età in anni, mesi e giorni, giorni totali vissuti e giorni al prossimo compleanno.", "birth": "Data di nascita", "years": "anni", "months": "mesi", "days": "giorni", "totalDays": "Giorni totali vissuti", "nextBirthday": "Prossimo compleanno tra", "backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese."}, "nl": {"h": "Hoe oud ben je precies?", "d": "Leeftijd in jaren, maanden en dagen, totaal geleefde dagen en dagen tot je volgende verjaardag.", "birth": "Geboortedatum", "years": "jaar", "months": "maanden", "days": "dagen", "totalDays": "Totaal geleefde dagen", "nextBirthday": "Volgende verjaardag over", "backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels."}, "ja": {"h": "あなたの正確な年齢は？", "d": "年・月・日での年齢、生きてきた総日数、次の誕生日までの日数。", "birth": "生年月日", "years": "年", "months": "か月", "days": "日", "totalDays": "生きてきた総日数", "nextBirthday": "次の誕生日まで", "backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。"}, "ko": {"h": "정확한 나이는 몇 살인가요?", "d": "년·월·일 단위의 나이, 살아온 총 일수, 다음 생일까지 남은 일수입니다.", "birth": "생년월일", "years": "년", "months": "개월", "days": "일", "totalDays": "살아온 총 일수", "nextBirthday": "다음 생일까지", "backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다."}, "zh-Hans": {"h": "你到底多少岁？", "d": "以年、月、日计的年龄、已活总天数，以及距下个生日的天数。", "birth": "出生日期", "years": "年", "months": "个月", "days": "天", "totalDays": "已活总天数", "nextBirthday": "距下个生日还有", "backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。"}, "ar": {"h": "كم عمرك بالضبط؟", "d": "العمر بالسنوات والشهور والأيام، وإجمالي أيام الحياة، والأيام حتى عيد ميلادك القادم.", "birth": "تاريخ الميلاد", "years": "سنوات", "months": "شهور", "days": "أيام", "totalDays": "إجمالي أيام الحياة", "nextBirthday": "عيد الميلاد القادم بعد", "backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة."}, "hi": {"h": "आपकी सटीक आयु कितनी है?", "d": "वर्षों, महीनों और दिनों में आयु, जीए गए कुल दिन, और अगले जन्मदिन तक के दिन।", "birth": "जन्म तिथि", "years": "वर्ष", "months": "महीने", "days": "दिन", "totalDays": "जीए गए कुल दिन", "nextBirthday": "अगले जन्मदिन में", "backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।"}, "ru": {"h": "Сколько вам лет — точно?", "d": "Возраст в годах, месяцах и днях, общее число прожитых дней и дни до следующего дня рождения.", "birth": "Дата рождения", "years": "лет", "months": "месяцев", "days": "дней", "totalDays": "Всего прожито дней", "nextBirthday": "Следующий день рождения через", "backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском."}, "id": {"h": "Berapa usia Anda sebenarnya?", "d": "Usia dalam tahun, bulan, dan hari, total hari hidup, dan hari hingga ulang tahun berikutnya.", "birth": "Tanggal lahir", "years": "tahun", "months": "bulan", "days": "hari", "totalDays": "Total hari hidup", "nextBirthday": "Ulang tahun berikutnya dalam", "backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini."}, "tr": {"h": "Tam olarak kaç yaşındasınız?", "d": "Yıl, ay ve gün olarak yaş, yaşanan toplam gün ve bir sonraki doğum gününüze kalan gün.", "birth": "Doğum tarihi", "years": "yıl", "months": "ay", "days": "gün", "totalDays": "Yaşanan toplam gün", "nextBirthday": "Bir sonraki doğum gününe", "backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function ageCalc(birth,today){let y=today.getFullYear()-birth.getFullYear(),m=today.getMonth()-birth.getMonth(),d=today.getDate()-birth.getDate();
+ if(d<0){m--;d+=new Date(today.getFullYear(),today.getMonth(),0).getDate();}
+ if(m<0){y--;m+=12;}
+ const totalDays=Math.floor((Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())-Date.UTC(birth.getFullYear(),birth.getMonth(),birth.getDate()))/864e5);
+ let next=new Date(today.getFullYear(),birth.getMonth(),birth.getDate());
+ if(next<=new Date(today.getFullYear(),today.getMonth(),today.getDate()))next=new Date(today.getFullYear()+1,birth.getMonth(),birth.getDate());
+ const toNext=Math.round((next-new Date(today.getFullYear(),today.getMonth(),today.getDate()))/864e5);
+ return{years:y,months:m,days:d,totalDays:totalDays,toNext:toNext,nextAge:y+1};}
+function renderAge(){const v=ageBirth.value;if(!v)return;const[y,m,d]=v.split('-').map(Number);
+ const r=ageCalc(new Date(y,m-1,d),new Date());
+ ageOut.textContent=r.years+' '+t('years')+' '+r.months+' '+t('months')+' '+r.days+' '+t('days');
+ ageDetail.textContent=t('totalDays')+': '+r.totalDays.toLocaleString()+' · '+t('nextBirthday')+': '+r.toNext+' '+t('days')+' ('+r.nextAge+')';}
+ageBirth.addEventListener('input',renderAge);window.__onLang=renderAge;renderAge();
+</script>
+<script>(function(){var CODE="ar",SLUG="age-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>대소문자 변환기 — UPPER, lower, Title, camelCase, snake_case | Toolingua</title>
+<meta name="description" content="텍스트를 UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, kebab-case 사이에서 즉시 변환하세요." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="대소문자 변환기 — UPPER, lower, Title, camelCase, snake_case | Toolingua" />
+<meta property="og:description" content="텍스트를 UPPERCASE, lowercase, Title Case, Sentence case, camelCase, PascalCase, snake_case, kebab-case 사이에서 즉시 변환하세요." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ko/case-converter/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/case-converter/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/case-converter/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/case-converter/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/case-converter/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/case-converter/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/case-converter/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/case-converter/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/case-converter/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/case-converter/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/case-converter/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/case-converter/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/case-converter/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/case-converter/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/case-converter/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/case-converter/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/case-converter/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/case-converter/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Case Converter — UPPER, lower, Title, camelCase and snake_case", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/case-converter/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>대소문자 변환기</h1>
+<p class="sub">camelCase와 snake_case를 포함해 한 번의 클릭으로 텍스트 대소문자를 바꾸세요.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+ <textarea id="ccText" data-i18n-ph="ph">hello world example</textarea>
+ <div class="btnrow" id="ccBtns"></div>
+ <div class="result mono" id="ccOut"></div>
+ <div class="btnrow"><button class="ghost" id="ccCopy" data-i18n="copy"></button></div></section>
+<section class="calc" lang="ko">
+<h2>어떤 대소문자 형식을 써야 하나요?</h2><p>UPPERCASE는 제목과 경고에 적합하지만 문단에서는 소리치는 것처럼 읽힙니다. Title Case는 영어 제목의 표준입니다. Sentence case는 많은 스타일 가이드에서 제목과 버튼에 선호됩니다. 프로그래머는 JavaScript 변수에 camelCase, 클래스에 PascalCase, Python과 데이터베이스 열에 snake_case, URL과 CSS 클래스에 kebab-case를 사용합니다.</p><h3>변환 방식</h3><p>이 도구는 기존 camelCase의 굴곡을 포함해 텍스트를 단어로 나눈 뒤 선택한 스타일로 다시 연결합니다. é, ü 같은 악센트 문자는 보존됩니다. 변환은 전적으로 브라우저에서 이루어집니다.</p><h3>예시</h3><p>“hello world example”은 누르는 버튼에 따라 Hello World Example, helloWorldExample, HelloWorldExample, hello_world_example, hello-world-example이 됩니다.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">나이 계산기</a><a href="../bakers-percentage-calculator/">베이커스 퍼센트 계산기 — 수분율 및 반죽 무게</a><a href="../bmi-calculator/">BMI 계산기</a><a href="../chinese-age-calculator/">虛歲實歲 계산</a><a href="../chinese-zodiac-calculator/">내 중국 띠는 무엇인가요?</a><a href="../circle-calculator/">원 계산기</a><a href="../combination-permutation-calculator/">조합 및 순열 계산기</a><a href="../compound-interest-calculator/">월 납입을 포함한 복리 계산기</a><a href="../cup-to-grams/">재료별 컵을 그램으로 변환</a><a href="../dividend-yield-calculator/">배당수익률 계산기 — 수익률 및 연간 수입</a><a href="../fraction-calculator/">분수 계산기</a><a href="../french-date-pronunciation/">프랑스어 날짜 발음</a><a href="../french-number-converter/">발음을 포함한 프랑스어 숫자 변환기</a><a href="../french-verb-conjugator/">프랑스어 동사 활용기</a><a href="../gcd-lcm-calculator/">GCD 및 LCM 계산기</a><a href="../herons-formula-calculator/">헤론의 공식 계산기</a><a href="../julian-calendar-converter/">율리우스력 변환기</a><a href="../kelly-criterion-calculator/">켈리 기준 계산기 — 최적 베팅 크기</a><a href="../loan-calculator/">대출 계산기</a><a href="../lunar-calendar-converter/">國曆農曆轉換</a><a href="../number-to-words/">숫자를 단어로 변환</a><a href="../oven-temperature-converter/">오븐 온도 변환기 — °C, °F 및 Gas Mark</a><a href="../password-generator/">비밀번호 생성기</a><a href="../percentage-calculator/">백분율 계산기</a><a href="../prime-number-checker/">소수 검사기</a><a href="../pythagorean-theorem-calculator/">피타고라스 정리 계산기</a><a href="../quadratic-formula-calculator/">근의 공식 계산기</a><a href="../recipe-scaler/">레시피 조정기 — 인분 및 재료 양 조정</a><a href="../roman-numeral-converter/">로마 숫자 변환기</a><a href="../sequence-calculator/">수열 계산기</a><a href="../sphere-calculator/">구 계산기</a><a href="../standard-deviation-calculator/">표준편차 계산기</a><a href="../stock-average-down-calculator/">주식 물타기 계산기 — 새 평균 원가</a><a href="../tcf-score-converter/">TCF 점수 변환기 — 점수를 CEFR 수준으로</a><a href="../trapezoid-area-calculator/">사다리꼴 넓이 계산기</a><a href="../unit-converter/">단위 변환기</a><a href="../word-counter/">단어 수 세기</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"h": "Convert text case", "d": "Type text, choose a case, copy the result.", "ph": "Type text here…", "copy": "Copy result", "backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool."}, "zh-Hant": {"h": "大小寫轉換", "d": "輸入文字、選格式、複製結果。", "ph": "在此輸入文字…", "copy": "複製結果", "backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。"}, "fr": {"h": "Convertir la casse du texte", "d": "Tapez un texte, choisissez une casse, copiez le résultat.", "ph": "Tapez le texte ici…", "copy": "Copier le résultat", "backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil."}, "de": {"h": "Textschreibweise umwandeln", "d": "Text eingeben, Schreibweise wählen, Ergebnis kopieren.", "ph": "Text hier eingeben…", "copy": "Ergebnis kopieren", "backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt."}, "es": {"h": "Convertir mayúsculas y minúsculas", "d": "Escribe el texto, elige un formato y copia el resultado.", "ph": "Escribe el texto aquí…", "copy": "Copiar resultado", "backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta."}, "pt": {"h": "Converter maiúsculas e minúsculas", "d": "Digite o texto, escolha o formato e copie o resultado.", "ph": "Digite o texto aqui…", "copy": "Copiar resultado", "backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta."}, "it": {"h": "Converti maiuscole/minuscole", "d": "Scrivi il testo, scegli il formato, copia il risultato.", "ph": "Scrivi il testo qui…", "copy": "Copia risultato", "backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese."}, "nl": {"h": "Tekst omzetten (hoofd-/kleine letters)", "d": "Typ tekst, kies een vorm en kopieer het resultaat.", "ph": "Typ hier tekst…", "copy": "Resultaat kopiëren", "backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels."}, "ja": {"h": "テキストの大文字・小文字を変換", "d": "テキストを入力し、形式を選んで結果をコピーしてください。", "ph": "ここにテキストを入力…", "copy": "結果をコピー", "backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。"}, "ko": {"h": "텍스트 대소문자 변환", "d": "텍스트를 입력하고 대소문자 형식을 선택한 뒤 결과를 복사하세요.", "ph": "여기에 텍스트를 입력하세요…", "copy": "결과 복사", "backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다."}, "zh-Hans": {"h": "转换文本大小写", "d": "输入文本、选择大小写格式、复制结果。", "ph": "在此输入文本…", "copy": "复制结果", "backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。"}, "ar": {"h": "تحويل حالة الأحرف", "d": "اكتب النص، اختر الحالة، وانسخ النتيجة.", "ph": "اكتب النص هنا…", "copy": "نسخ النتيجة", "backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة."}, "hi": {"h": "टेक्स्ट का केस बदलें", "d": "टेक्स्ट लिखें, केस चुनें, परिणाम कॉपी करें।", "ph": "यहाँ टेक्स्ट लिखें…", "copy": "परिणाम कॉपी करें", "backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।"}, "ru": {"h": "Преобразование регистра текста", "d": "Введите текст, выберите регистр и скопируйте результат.", "ph": "Введите текст здесь…", "copy": "Скопировать результат", "backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском."}, "id": {"h": "Ubah huruf teks", "d": "Ketik teks, pilih gaya huruf, salin hasilnya.", "ph": "Ketik teks di sini…", "copy": "Salin hasil", "backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini."}, "tr": {"h": "Metnin büyük/küçük harfini dönüştür", "d": "Metni yazın, bir yazım biçimi seçin, sonucu kopyalayın.", "ph": "Metni buraya yazın…", "copy": "Sonucu kopyala", "backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function splitWords(s){return s.replace(/([a-z0-9])([A-Z])/g,'$1 $2').split(/[^A-Za-zÀ-ÖØ-öø-ÿ0-9]+/).filter(Boolean);}
+const CASES={
+ 'UPPERCASE':s=>s.toUpperCase(),
+ 'lowercase':s=>s.toLowerCase(),
+ 'Title Case':s=>s.toLowerCase().replace(/(^|\s)(\S)/g,(m,a,b)=>a+b.toUpperCase()),
+ 'Sentence case':s=>s.toLowerCase().replace(/(^\s*\S|[.!?]\s+\S)/g,c=>c.toUpperCase()),
+ 'camelCase':s=>splitWords(s).map((w,i)=>i===0?w.toLowerCase():w[0].toUpperCase()+w.slice(1).toLowerCase()).join(''),
+ 'PascalCase':s=>splitWords(s).map(w=>w[0].toUpperCase()+w.slice(1).toLowerCase()).join(''),
+ 'snake_case':s=>splitWords(s).map(w=>w.toLowerCase()).join('_'),
+ 'kebab-case':s=>splitWords(s).map(w=>w.toLowerCase()).join('-')};
+let curCase='Title Case';
+function renderCC(){document.getElementById('ccOut').textContent=CASES[curCase](document.getElementById('ccText').value);}
+(function(){const box=document.getElementById('ccBtns');Object.keys(CASES).forEach(name=>{const b=document.createElement('button');b.className='ghost';b.textContent=name;
+ b.addEventListener('click',()=>{curCase=name;renderCC();});box.appendChild(b);});})();
+document.getElementById('ccText').addEventListener('input',renderCC);renderCC();
+document.getElementById('ccCopy').addEventListener('click',()=>{if(navigator.clipboard)navigator.clipboard.writeText(document.getElementById('ccOut').textContent);});
+</script>
+<script>(function(){var CODE="ko",SLUG="case-converter",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

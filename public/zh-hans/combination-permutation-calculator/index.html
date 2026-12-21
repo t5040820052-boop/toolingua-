@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>组合与排列计算器 — nCr、nPr 与阶乘 | Toolingua</title>
+<meta name="description" content="组合与排列计算器：nCr = n!/(r!(n−r)!)，nPr = n!/(n−r)!，并提供阶乘。例如 C(10,3)=120。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="组合与排列计算器 — nCr、nPr 与阶乘 | Toolingua" />
+<meta property="og:description" content="组合与排列计算器：nCr = n!/(r!(n−r)!)，nPr = n!/(n−r)!，并提供阶乘。例如 C(10,3)=120。" />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/zh-hans/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/combination-permutation-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/combination-permutation-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Combination & Permutation Calculator — nCr, nPr and Factorial", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/combination-permutation-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>组合与排列计算器</h1>
+<p class="sub">输入 n 和 r，得到组合数、排列数与阶乘。</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="n"></span><input type="number" id="n" value="10" ></label><label class="f"><span data-i18n="r"></span><input type="number" id="r" value="3" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="zh-Hans">
+<h2>组合与排列的区别</h2><p>当顺序不重要时使用组合 C(n,r) = n!/(r!(n−r)!)——从10人中选3人组成委员会，C(10,3) = 120。当顺序重要时使用排列 P(n,r) = n!/(n−r)!，例如从10名跑者中分出金、银、铜牌：P(10,3) = 720。</p><h3>阶乘</h3><p>n! 是1到 n 所有整数的乘积，所以5! = 120。阶乘增长极快——20! 已超过2.4×10¹⁸——这正是暴力破解密码和路线搜索会爆炸式增长的原因。</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">年龄计算器</a><a href="../bakers-percentage-calculator/">烘焙百分比计算器 — 含水量与面团重量</a><a href="../bmi-calculator/">BMI 计算器</a><a href="../case-converter/">大小写转换器</a><a href="../chinese-age-calculator/">虚岁周岁计算</a><a href="../chinese-zodiac-calculator/">我的生肖是什么？</a><a href="../circle-calculator/">圆计算器</a><a href="../compound-interest-calculator/">带每月定投的复利计算器</a><a href="../cup-to-grams/">按原料将杯换算为克</a><a href="../dividend-yield-calculator/">股息率计算器 — 股息率与年收入</a><a href="../fraction-calculator/">分数计算器</a><a href="../french-date-pronunciation/">法语日期发音</a><a href="../french-number-converter/">带发音的法语数字转换器</a><a href="../french-verb-conjugator/">法语动词变位器</a><a href="../gcd-lcm-calculator/">最大公约数与最小公倍数计算器</a><a href="../herons-formula-calculator/">海伦公式计算器</a><a href="../julian-calendar-converter/">儒略历转换器</a><a href="../kelly-criterion-calculator/">凯利公式计算器 — 最优下注大小</a><a href="../loan-calculator/">贷款计算器</a><a href="../lunar-calendar-converter/">公历农历转换</a><a href="../number-to-words/">数字转英文单词转换器</a><a href="../oven-temperature-converter/">烤箱温度转换器 — °C、°F 与 Gas Mark</a><a href="../password-generator/">密码生成器</a><a href="../percentage-calculator/">百分比计算器</a><a href="../prime-number-checker/">质数检验器</a><a href="../pythagorean-theorem-calculator/">勾股定理计算器</a><a href="../quadratic-formula-calculator/">一元二次方程求根公式计算器</a><a href="../recipe-scaler/">食谱缩放器 — 调整份量与原料用量</a><a href="../roman-numeral-converter/">罗马数字转换器</a><a href="../sequence-calculator/">数列计算器</a><a href="../sphere-calculator/">球体计算器</a><a href="../standard-deviation-calculator/">标准差计算器</a><a href="../stock-average-down-calculator/">股票摊低成本计算器 — 新平均成本</a><a href="../tcf-score-converter/">TCF 分数转换器 — 分数转 CEFR 等级</a><a href="../trapezoid-area-calculator/">梯形面积计算器</a><a href="../unit-converter/">单位换算器</a><a href="../word-counter/">字数统计器</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Combinations nCr and permutations nPr", "d": "Enter n items and choose r.", "n": "n (total items)", "r": "r (chosen)", "comb": "Combinations C(n,r)", "perm": "Permutations P(n,r)", "fact": "Factorial"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "組合 nCr 與排列 nPr", "d": "輸入總數 n 與選取數 r。", "n": "n（總數）", "r": "r（選取數）", "comb": "組合 C(n,r)", "perm": "排列 P(n,r)", "fact": "階乘"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Combinaisons nCr et permutations nPr", "d": "Entrez n éléments et choisissez r.", "n": "n (éléments au total)", "r": "r (choisis)", "comb": "Combinaisons C(n,r)", "perm": "Permutations P(n,r)", "fact": "Factorielle"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Kombinationen nCr und Permutationen nPr", "d": "Geben Sie n Elemente ein und wählen Sie r.", "n": "n (Elemente gesamt)", "r": "r (ausgewählt)", "comb": "Kombinationen C(n,r)", "perm": "Permutationen P(n,r)", "fact": "Fakultät"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Combinaciones nCr y permutaciones nPr", "d": "Introduce n elementos y elige r.", "n": "n (total de elementos)", "r": "r (elegidos)", "comb": "Combinaciones C(n,r)", "perm": "Permutaciones P(n,r)", "fact": "Factorial"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Combinações nCr e permutações nPr", "d": "Digite n itens e escolha r.", "n": "n (total de itens)", "r": "r (escolhidos)", "comb": "Combinações C(n,r)", "perm": "Permutações P(n,r)", "fact": "Fatorial"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Combinazioni nCr e permutazioni nPr", "d": "Inserisci n elementi e scegli r.", "n": "n (elementi totali)", "r": "r (scelti)", "comb": "Combinazioni C(n,r)", "perm": "Permutazioni P(n,r)", "fact": "Fattoriale"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Combinaties nCr en permutaties nPr", "d": "Voer n items in en kies r.", "n": "n (totaal items)", "r": "r (gekozen)", "comb": "Combinaties C(n,r)", "perm": "Permutaties P(n,r)", "fact": "Faculteit"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "組み合わせ nCr と順列 nPr", "d": "n 個の項目と選ぶ r を入力してください。", "n": "n（項目の総数）", "r": "r（選ぶ数）", "comb": "組み合わせ C(n,r)", "perm": "順列 P(n,r)", "fact": "階乗"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "조합 nCr과 순열 nPr", "d": "전체 n개와 선택할 r개를 입력하세요.", "n": "n(전체 개수)", "r": "r(선택 개수)", "comb": "조합 C(n,r)", "perm": "순열 P(n,r)", "fact": "계승"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "组合 nCr 与排列 nPr", "d": "输入总项数 n 和选取数 r。", "n": "n（总项数）", "r": "r（选取数）", "comb": "组合 C(n,r)", "perm": "排列 P(n,r)", "fact": "阶乘"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "التوافيق nCr والتباديل nPr", "d": "أدخل n من العناصر واختر r.", "n": "n (إجمالي العناصر)", "r": "r (المختار)", "comb": "التوافيق C(n,r)", "perm": "التباديل P(n,r)", "fact": "المضروب"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "संचय nCr और क्रमचय nPr", "d": "n वस्तुएँ दर्ज करें और r चुनें।", "n": "n (कुल वस्तुएँ)", "r": "r (चुनी गई)", "comb": "संचय C(n,r)", "perm": "क्रमचय P(n,r)", "fact": "क्रमगुणित (Factorial)"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Сочетания nCr и размещения nPr", "d": "Введите n элементов и выберите r.", "n": "n (всего элементов)", "r": "r (выбрано)", "comb": "Сочетания C(n,r)", "perm": "Размещения P(n,r)", "fact": "Факториал"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Kombinasi nCr dan permutasi nPr", "d": "Masukkan n item dan pilih r.", "n": "n (total item)", "r": "r (yang dipilih)", "comb": "Kombinasi C(n,r)", "perm": "Permutasi P(n,r)", "fact": "Faktorial"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Kombinasyonlar nCr ve permütasyonlar nPr", "d": "n öğe girin ve r tanesini seçin.", "n": "n (toplam öğe)", "r": "r (seçilen)", "comb": "Kombinasyonlar C(n,r)", "perm": "Permütasyonlar P(n,r)", "fact": "Faktöriyel"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function fact(n){let f=1;for(let i=2;i<=n;i++)f*=i;return f;}
+function render(){const n=num('n'),r=num('r');
+ if(!(n>=0&&r>=0&&r<=n)||n!==Math.floor(n)||r!==Math.floor(r)||n>170){setOut('',t('invalid'));return;}
+ const C=fact(n)/(fact(r)*fact(n-r)),P=fact(n)/fact(n-r);
+ setOut(t('comb')+' = '+fmt(C,0)+' · '+t('perm')+' = '+fmt(P,0),t('fact')+': '+n+'! = '+fmt(fact(n),0)+' · '+r+'! = '+fmt(fact(r),0));}
+bind(['n','r'],render);
+</script>
+<script>(function(){var CODE="zh-Hans",SLUG="combination-permutation-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

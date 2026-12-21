@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Calculateur d&#x27;aire de trapèze et de parallélogramme | Toolingua</title>
+<meta name="description" content="Calculateur d&#x27;aire de trapèze avec A=(a+b)/2×h, plus l&#x27;aire du parallélogramme base×hauteur, avec des exemples résolus." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Calculateur d&#x27;aire de trapèze et de parallélogramme | Toolingua" />
+<meta property="og:description" content="Calculateur d&#x27;aire de trapèze avec A=(a+b)/2×h, plus l&#x27;aire du parallélogramme base×hauteur, avec des exemples résolus." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/fr/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/trapezoid-area-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/trapezoid-area-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Trapezoid & Parallelogram Area Calculator", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/trapezoid-area-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Calculateur d&#x27;aire de trapèze</h1>
+<p class="sub">Aire à partir des deux côtés parallèles et de la hauteur, plus l&#x27;aire du parallélogramme.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="a"></span><input type="number" id="a" value="6" ></label><label class="f"><span data-i18n="b"></span><input type="number" id="b" value="10" ></label><label class="f"><span data-i18n="h"></span><input type="number" id="h" value="4" ></label><label class="f"><span data-i18n="base"></span><input type="number" id="base" value="7" ></label><label class="f"><span data-i18n="ph"></span><input type="number" id="ph" value="5" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div></section>
+<section class="calc" lang="fr">
+<h2>Aire du trapèze</h2><p>L'aire d'un trapèze est la moyenne de ses deux côtés parallèles multipliée par la hauteur : A = (a+b)/2 × h. Avec des côtés de 6 et 10 et une hauteur de 4, cela donne 8 × 4 = 32. La hauteur doit être la distance perpendiculaire entre les côtés parallèles, pas le côté incliné.</p><h3>Aire du parallélogramme</h3><p>Un parallélogramme est un rectangle incliné : A = base × hauteur, toujours avec la hauteur perpendiculaire. Si a = b, la formule du trapèze se réduit à la même chose, ce qui est un bon contrôle de cohérence.</p><h3>Utilisations</h3><p>Parcelles de terrain, sections de toit, canaux de drainage et plateaux de table sont souvent des trapèzes ; moyenner les deux côtés parallèles les traite en une étape.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Calculateur d&#x27;âge</a><a href="../bakers-percentage-calculator/">Calculateur du pourcentage du boulanger — hydratation et poids de pâte</a><a href="../bmi-calculator/">Calculateur d&#x27;IMC</a><a href="../case-converter/">Convertisseur de casse</a><a href="../chinese-age-calculator/">Âge chinois : 虛歲 et 實歲</a><a href="../chinese-zodiac-calculator/">Quel est mon signe astrologique chinois ?</a><a href="../circle-calculator/">Calculateur de cercle</a><a href="../combination-permutation-calculator/">Calculateur de combinaisons et permutations</a><a href="../compound-interest-calculator/">Calculateur d&#x27;intérêts composés avec versements mensuels</a><a href="../cup-to-grams/">Convertisseur tasses en grammes par ingrédient</a><a href="../dividend-yield-calculator/">Calculateur de rendement du dividende — rendement et revenu annuel</a><a href="../fraction-calculator/">Calculateur de fractions</a><a href="../french-date-pronunciation/">Prononciation des dates en français</a><a href="../french-number-converter/">Convertisseur de nombres en français avec prononciation</a><a href="../french-verb-conjugator/">Conjugueur de verbes français</a><a href="../gcd-lcm-calculator/">Calculateur PGCD et PPCM</a><a href="../herons-formula-calculator/">Calculateur de la formule de Héron</a><a href="../julian-calendar-converter/">Convertisseur de calendrier julien</a><a href="../kelly-criterion-calculator/">Calculateur du critère de Kelly — taille de mise optimale</a><a href="../loan-calculator/">Calculateur de prêt</a><a href="../lunar-calendar-converter/">Calendrier lunaire chinois 國曆農曆轉換</a><a href="../number-to-words/">Convertisseur de nombres en lettres (anglais)</a><a href="../oven-temperature-converter/">Convertisseur de température de four — °C, °F et Gas Mark</a><a href="../password-generator/">Générateur de mots de passe</a><a href="../percentage-calculator/">Calculateur de pourcentages</a><a href="../prime-number-checker/">Vérificateur de nombres premiers</a><a href="../pythagorean-theorem-calculator/">Calculateur du théorème de Pythagore</a><a href="../quadratic-formula-calculator/">Calculateur d&#x27;équation quadratique</a><a href="../recipe-scaler/">Ajusteur de recette — portions et quantités d&#x27;ingrédients</a><a href="../roman-numeral-converter/">Convertisseur de chiffres romains</a><a href="../sequence-calculator/">Calculateur de suites</a><a href="../sphere-calculator/">Calculateur de sphère</a><a href="../standard-deviation-calculator/">Calculateur d&#x27;écart type</a><a href="../stock-average-down-calculator/">Calculateur de prix moyen d&#x27;action — nouveau coût moyen</a><a href="../tcf-score-converter/">Convertisseur de score TCF — du score au niveau CEFR</a><a href="../unit-converter/">Convertisseur d&#x27;unités</a><a href="../word-counter/">Compteur de mots</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Height h", "d": "Trapezoid: parallel sides a and b, height h. Parallelogram: base and height below.", "a": "Parallel side a", "b": "Parallel side b", "base": "Parallelogram base", "ph": "Parallelogram height", "trap": "Trapezoid area", "para": "Parallelogram area"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "高 h", "d": "梯形：兩平行邊 a、b 與高 h。平行四邊形：底與高在下方。", "a": "平行邊 a", "b": "平行邊 b", "base": "平行四邊形底", "ph": "平行四邊形高", "trap": "梯形面積", "para": "平行四邊形面積"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Hauteur h", "d": "Trapèze : côtés parallèles a et b, hauteur h. Parallélogramme : base et hauteur ci-dessous.", "a": "Côté parallèle a", "b": "Côté parallèle b", "base": "Base du parallélogramme", "ph": "Hauteur du parallélogramme", "trap": "Aire du trapèze", "para": "Aire du parallélogramme"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Höhe h", "d": "Trapez: parallele Seiten a und b, Höhe h. Parallelogramm: Grundseite und Höhe unten.", "a": "Parallele Seite a", "b": "Parallele Seite b", "base": "Grundseite Parallelogramm", "ph": "Höhe Parallelogramm", "trap": "Trapezfläche", "para": "Parallelogrammfläche"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Altura h", "d": "Trapecio: lados paralelos a y b, altura h. Paralelogramo: base y altura abajo.", "a": "Lado paralelo a", "b": "Lado paralelo b", "base": "Base del paralelogramo", "ph": "Altura del paralelogramo", "trap": "Área del trapecio", "para": "Área del paralelogramo"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Altura h", "d": "Trapézio: lados paralelos a e b, altura h. Paralelogramo: base e altura abaixo.", "a": "Lado paralelo a", "b": "Lado paralelo b", "base": "Base do paralelogramo", "ph": "Altura do paralelogramo", "trap": "Área do trapézio", "para": "Área do paralelogramo"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Altezza h", "d": "Trapezio: lati paralleli a e b, altezza h. Parallelogramma: base e altezza sotto.", "a": "Lato parallelo a", "b": "Lato parallelo b", "base": "Base del parallelogramma", "ph": "Altezza del parallelogramma", "trap": "Area del trapezio", "para": "Area del parallelogramma"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Hoogte h", "d": "Trapezium: evenwijdige zijden a en b, hoogte h. Parallellogram: basis en hoogte hieronder.", "a": "Evenwijdige zijde a", "b": "Evenwijdige zijde b", "base": "Basis parallellogram", "ph": "Hoogte parallellogram", "trap": "Oppervlakte trapezium", "para": "Oppervlakte parallellogram"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "高さ h", "d": "台形：平行な2辺 a と b、高さ h。平行四辺形：下の底辺と高さ。", "a": "平行な辺 a", "b": "平行な辺 b", "base": "平行四辺形の底辺", "ph": "平行四辺形の高さ", "trap": "台形の面積", "para": "平行四辺形の面積"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "높이 h", "d": "사다리꼴: 평행한 두 변 a와 b, 높이 h. 평행사변형: 아래의 밑변과 높이.", "a": "평행한 변 a", "b": "평행한 변 b", "base": "평행사변형 밑변", "ph": "평행사변형 높이", "trap": "사다리꼴 넓이", "para": "평행사변형 넓이"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "高 h", "d": "梯形：平行边 a 和 b、高 h。平行四边形：见下方底和高。", "a": "平行边 a", "b": "平行边 b", "base": "平行四边形底", "ph": "平行四边形高", "trap": "梯形面积", "para": "平行四边形面积"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "الارتفاع h", "d": "شبه المنحرف: الضلعان المتوازيان a وb، الارتفاع h. متوازي الأضلاع: القاعدة والارتفاع بالأسفل.", "a": "الضلع الموازي a", "b": "الضلع الموازي b", "base": "قاعدة متوازي الأضلاع", "ph": "ارتفاع متوازي الأضلاع", "trap": "مساحة شبه المنحرف", "para": "مساحة متوازي الأضلاع"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "ऊँचाई h", "d": "समलंब: समांतर भुजाएँ a और b, ऊँचाई h। समांतर चतुर्भुज: नीचे आधार और ऊँचाई।", "a": "समांतर भुजा a", "b": "समांतर भुजा b", "base": "समांतर चतुर्भुज का आधार", "ph": "समांतर चतुर्भुज की ऊँचाई", "trap": "समलंब का क्षेत्रफल", "para": "समांतर चतुर्भुज का क्षेत्रफल"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Высота h", "d": "Трапеция: параллельные стороны a и b, высота h. Параллелограмм: основание и высота ниже.", "a": "Параллельная сторона a", "b": "Параллельная сторона b", "base": "Основание параллелограмма", "ph": "Высота параллелограмма", "trap": "Площадь трапеции", "para": "Площадь параллелограмма"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Tinggi h", "d": "Trapesium: sisi sejajar a dan b, tinggi h. Jajar genjang: alas dan tinggi di bawah.", "a": "Sisi sejajar a", "b": "Sisi sejajar b", "base": "Alas jajar genjang", "ph": "Tinggi jajar genjang", "trap": "Luas trapesium", "para": "Luas jajar genjang"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Yükseklik h", "d": "Yamuk: paralel kenarlar a ve b, yükseklik h. Paralelkenar: aşağıda taban ve yükseklik.", "a": "Paralel kenar a", "b": "Paralel kenar b", "base": "Paralelkenar tabanı", "ph": "Paralelkenar yüksekliği", "trap": "Yamuk alanı", "para": "Paralelkenar alanı"}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function render(){const a=num('a'),b=num('b'),h=num('h'),base=num('base'),ph=num('ph');
+ if([a,b,h,base,ph].some(v=>!(v>0))){setOut('',t('invalid'));return;}
+ setOut(t('trap')+' = '+fmt((a+b)/2*h)+' · '+t('para')+' = '+fmt(base*ph),'A = (a+b)/2 × h · A = base × height');}
+bind(['a','b','h','base','ph'],render);
+</script>
+<script>(function(){var CODE="fr",SLUG="trapezoid-area-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

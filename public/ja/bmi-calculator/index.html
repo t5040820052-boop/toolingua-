@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>BMI計算機 — WHO分類付き体格指数 | Toolingua</title>
+<meta name="description" content="メートル法またはヤード・ポンド法のBMI計算機。WHOの体重分類と健康体重の範囲付き。例：170 cm、65 kgでBMI 22.5。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="BMI計算機 — WHO分類付き体格指数 | Toolingua" />
+<meta property="og:description" content="メートル法またはヤード・ポンド法のBMI計算機。WHOの体重分類と健康体重の範囲付き。例：170 cm、65 kgでBMI 22.5。" />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ja/bmi-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/bmi-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/bmi-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/bmi-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/bmi-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/bmi-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/bmi-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/bmi-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/bmi-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/bmi-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/bmi-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/bmi-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/bmi-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/bmi-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/bmi-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/bmi-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/bmi-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/bmi-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BMI Calculator — Body Mass Index with WHO Categories", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["zh-Hant", "en", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/bmi-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>BMI計算機</h1>
+<p class="sub">メートル法またはヤード・ポンド法で身長と体重を入力し、BMI・分類・健康範囲を取得。</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+
+</header>
+<section class="calc"><h2 data-i18n="h"></h2><p class="desc" data-i18n="d"></p>
+<div class="grid"><label class="f"><span data-i18n="units"></span><select id="units"><option value="metric" data-i18n="metric"></option><option value="imperial" data-i18n="imperial"></option></select></label>
+<label class="f"><span data-i18n="height"></span><input type="number" id="height" value="170" ></label><label class="f"><span data-i18n="weight"></span><input type="number" id="weight" value="65" ></label></div><div class="result"><b id="out"></b><div class="muted" id="note"></div></div><p class="warn" data-i18n="disclaimer"></p></section>
+<section class="calc" lang="ja">
+<h2>BMIの計算方法</h2><p>体格指数（BMI）は、体重（kg）を身長（m）の2乗で割ります：BMI = kg/m²。170 cm、65 kgでは 65 / 1.70² ≈ 22.5 です。世界保健機関（WHO）は18.5未満を低体重、18.5〜24.9を普通、25〜29.9を過体重、30以上を肥満と分類します。</p><h3>BMIの限界</h3><p>BMIは筋肉と脂肪を区別できないため、アスリートは「過体重」と判定されることが多く、脂肪がどこに蓄積しているかも分かりません。診断ではなく最初のスクリーニングとして扱い、個人的な状況については医療専門家に相談してください。</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">年齢計算機</a><a href="../bakers-percentage-calculator/">ベーカーズパーセント計算機 — 加水率と生地重量</a><a href="../case-converter/">大文字・小文字変換ツール</a><a href="../chinese-age-calculator/">数え年・満年齢計算</a><a href="../chinese-zodiac-calculator/">私の中国の干支は？</a><a href="../circle-calculator/">円計算機</a><a href="../combination-permutation-calculator/">組み合わせ・順列計算機</a><a href="../compound-interest-calculator/">毎月の積立付き複利計算機</a><a href="../cup-to-grams/">材料別カップからグラムへの変換</a><a href="../dividend-yield-calculator/">配当利回り計算機 — 利回りと年間収入</a><a href="../fraction-calculator/">分数計算機</a><a href="../french-date-pronunciation/">フランス語の日付の発音</a><a href="../french-number-converter/">発音付きフランス語数字変換</a><a href="../french-verb-conjugator/">フランス語動詞活用ツール</a><a href="../gcd-lcm-calculator/">最大公約数・最小公倍数計算機</a><a href="../herons-formula-calculator/">ヘロンの公式計算機</a><a href="../julian-calendar-converter/">ユリウス暦変換ツール</a><a href="../kelly-criterion-calculator/">ケリー基準計算機 — 最適な賭け金サイズ</a><a href="../loan-calculator/">ローン計算機</a><a href="../lunar-calendar-converter/">グレゴリオ暦・旧暦変換</a><a href="../number-to-words/">数字を単語に変換するツール</a><a href="../oven-temperature-converter/">オーブン温度変換 — °C、°F、Gas Mark</a><a href="../password-generator/">パスワード生成ツール</a><a href="../percentage-calculator/">パーセント計算機</a><a href="../prime-number-checker/">素数チェッカー</a><a href="../pythagorean-theorem-calculator/">ピタゴラスの定理計算機</a><a href="../quadratic-formula-calculator/">二次方程式の解の公式計算機</a><a href="../recipe-scaler/">レシピスケーラー — 人数と材料量を調整</a><a href="../roman-numeral-converter/">ローマ数字変換ツール</a><a href="../sequence-calculator/">数列計算機</a><a href="../sphere-calculator/">球計算機</a><a href="../standard-deviation-calculator/">標準偏差計算機</a><a href="../stock-average-down-calculator/">株式ナンピン計算機 — 新しい平均取得コスト</a><a href="../tcf-score-converter/">TCFスコア変換 — スコアからCEFRレベルへ</a><a href="../trapezoid-area-calculator/">台形面積計算機</a><a href="../unit-converter/">単位変換ツール</a><a href="../word-counter/">単語数カウンター</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "fallbackNote": "Interface available in English and Traditional Chinese; other languages fall back to English for this tool.", "invalid": "Please enter valid numbers.", "h": "Body Mass Index (BMI)", "d": "Choose units, then enter height and weight.", "units": "Units", "metric": "Metric (cm, kg)", "imperial": "Imperial (in, lb)", "height": "Height", "weight": "Weight", "under": "Underweight", "normal": "Normal weight", "over": "Overweight", "obese": "Obesity", "healthy": "Healthy weight range for your height", "disclaimer": "BMI is a rough screening measure and does not account for muscle mass, age or body composition. It is not medical advice; consult a healthcare professional for personal guidance."}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "fallbackNote": "此工具介面提供英文與繁體中文；其他語言暫以英文顯示。", "invalid": "請輸入有效數字。", "h": "身體質量指數（BMI）", "d": "選擇單位後輸入身高體重。", "units": "單位", "metric": "公制（cm、kg）", "imperial": "英制（in、lb）", "height": "身高", "weight": "體重", "under": "體重過輕", "normal": "正常範圍", "over": "過重", "obese": "肥胖", "healthy": "此身高的健康體重範圍", "disclaimer": "BMI 只是粗略篩檢指標，未考慮肌肉量、年齡與體組成，不能取代醫療建議；個人健康問題請諮詢醫療專業人員。"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d'outils gratuits", "fallbackNote": "Interface disponible en anglais et en chinois traditionnel ; les autres langues utilisent l'anglais pour cet outil.", "invalid": "Veuillez entrer des nombres valides.", "h": "Indice de masse corporelle (BMI)", "d": "Choisissez les unités, puis entrez taille et poids.", "units": "Unités", "metric": "Métrique (cm, kg)", "imperial": "Impérial (in, lb)", "height": "Taille", "weight": "Poids", "under": "Insuffisance pondérale", "normal": "Poids normal", "over": "Surpoids", "obese": "Obésité", "healthy": "Fourchette de poids sain pour votre taille", "disclaimer": "L'IMC (BMI) est une mesure de dépistage approximative qui ne tient pas compte de la masse musculaire, de l'âge ni de la composition corporelle. Ce n'est pas un avis médical ; consultez un professionnel de santé pour un conseil personnel."}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Mehr kostenlose Tools", "fallbackNote": "Oberfläche auf Englisch und traditionellem Chinesisch verfügbar; für dieses Tool wird in anderen Sprachen Englisch angezeigt.", "invalid": "Bitte geben Sie gültige Zahlen ein.", "h": "Body Mass Index (BMI)", "d": "Wählen Sie die Einheiten und geben Sie dann Größe und Gewicht ein.", "units": "Einheiten", "metric": "Metrisch (cm, kg)", "imperial": "Imperial (in, lb)", "height": "Größe", "weight": "Gewicht", "under": "Untergewicht", "normal": "Normalgewicht", "over": "Übergewicht", "obese": "Adipositas", "healthy": "Gesunder Gewichtsbereich für Ihre Größe", "disclaimer": "Der BMI ist ein grobes Screening-Maß und berücksichtigt weder Muskelmasse noch Alter oder Körperzusammensetzung. Er ist keine medizinische Beratung; wenden Sie sich für eine persönliche Beratung an medizinisches Fachpersonal."}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "fallbackNote": "Interfaz disponible en inglés y chino tradicional; otros idiomas usan inglés en esta herramienta.", "invalid": "Introduce números válidos.", "h": "Índice de masa corporal (BMI)", "d": "Elige las unidades e introduce tu altura y peso.", "units": "Unidades", "metric": "Métrico (cm, kg)", "imperial": "Imperial (in, lb)", "height": "Altura", "weight": "Peso", "under": "Bajo peso", "normal": "Peso normal", "over": "Sobrepeso", "obese": "Obesidad", "healthy": "Rango de peso saludable para tu altura", "disclaimer": "El BMI es una medida aproximada de cribado y no tiene en cuenta la masa muscular, la edad ni la composición corporal. No es consejo médico; consulta a un profesional sanitario para recibir orientación personal."}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "fallbackNote": "Interface disponível em inglês e chinês tradicional; outros idiomas usam inglês nesta ferramenta.", "invalid": "Digite números válidos.", "h": "Índice de Massa Corporal (BMI)", "d": "Escolha as unidades e digite altura e peso.", "units": "Unidades", "metric": "Métrico (cm, kg)", "imperial": "Imperial (in, lb)", "height": "Altura", "weight": "Peso", "under": "Abaixo do peso", "normal": "Peso normal", "over": "Sobrepeso", "obese": "Obesidade", "healthy": "Faixa de peso saudável para a sua altura", "disclaimer": "O BMI é uma medida de triagem aproximada e não considera massa muscular, idade ou composição corporal. Não é orientação médica; consulte um profissional de saúde para orientação pessoal."}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "fallbackNote": "Interfaccia disponibile in inglese e cinese tradizionale; per questo strumento le altre lingue usano l'inglese.", "invalid": "Inserisci numeri validi.", "h": "Indice di massa corporea (BMI)", "d": "Scegli le unità, poi inserisci altezza e peso.", "units": "Unità", "metric": "Metrico (cm, kg)", "imperial": "Imperiale (in, lb)", "height": "Altezza", "weight": "Peso", "under": "Sottopeso", "normal": "Peso normale", "over": "Sovrappeso", "obese": "Obesità", "healthy": "Intervallo di peso sano per la tua altezza", "disclaimer": "Il BMI è una misura approssimativa di screening e non tiene conto di massa muscolare, età o composizione corporea. Non è un consiglio medico; consulta un professionista sanitario per indicazioni personali."}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "fallbackNote": "Interface beschikbaar in het Engels en Traditioneel Chinees; andere talen vallen voor deze tool terug op Engels.", "invalid": "Voer geldige getallen in.", "h": "Body Mass Index (BMI)", "d": "Kies eenheden en voer lengte en gewicht in.", "units": "Eenheden", "metric": "Metrisch (cm, kg)", "imperial": "Imperiaal (in, lb)", "height": "Lengte", "weight": "Gewicht", "under": "Ondergewicht", "normal": "Normaal gewicht", "over": "Overgewicht", "obese": "Obesitas", "healthy": "Gezond gewichtsbereik voor je lengte", "disclaimer": "BMI is een ruwe screening en houdt geen rekening met spiermassa, leeftijd of lichaamssamenstelling. Het is geen medisch advies; raadpleeg een zorgprofessional voor persoonlijk advies."}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "fallbackNote": "このツールのインターフェースは英語と繁体字中国語で利用できます。その他の言語では英語で表示されます。", "invalid": "有効な数値を入力してください。", "h": "体格指数（BMI）", "d": "単位を選んで、身長と体重を入力してください。", "units": "単位", "metric": "メートル法（cm、kg）", "imperial": "ヤード・ポンド法（in、lb）", "height": "身長", "weight": "体重", "under": "低体重", "normal": "普通体重", "over": "過体重", "obese": "肥満", "healthy": "あなたの身長に対する健康体重の範囲", "disclaimer": "BMIは大まかなスクリーニング指標であり、筋肉量・年齢・体組成は考慮されません。医学的助言ではありません。個人的な指導については医療専門家にご相談ください。"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "fallbackNote": "인터페이스는 영어와 번체 중국어로 제공됩니다. 이 도구에서는 다른 언어가 영어로 대체됩니다.", "invalid": "올바른 숫자를 입력하세요.", "h": "체질량지수(BMI)", "d": "단위를 선택한 뒤 키와 체중을 입력하세요.", "units": "단위", "metric": "미터법(cm, kg)", "imperial": "야드파운드법(in, lb)", "height": "키", "weight": "체중", "under": "저체중", "normal": "정상 체중", "over": "과체중", "obese": "비만", "healthy": "키에 맞는 건강 체중 범위", "disclaimer": "BMI는 대략적인 선별 지표로 근육량, 나이, 체성분을 반영하지 않습니다. 의학적 조언이 아니므로 개인적인 안내는 의료 전문가와 상담하세요."}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "fallbackNote": "界面提供英文和繁体中文；其他语言下此工具将回退为英文。", "invalid": "请输入有效数字。", "h": "身体质量指数（BMI）", "d": "先选择单位，再输入身高和体重。", "units": "单位", "metric": "公制（cm、kg）", "imperial": "英制（in、lb）", "height": "身高", "weight": "体重", "under": "体重过轻", "normal": "体重正常", "over": "超重", "obese": "肥胖", "healthy": "你身高对应的健康体重范围", "disclaimer": "BMI 只是一种粗略筛查指标，未考虑肌肉量、年龄或身体成分。它不构成医疗建议；如需个人化指导，请咨询医疗专业人员。"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "fallbackNote": "الواجهة متاحة بالإنجليزية والصينية التقليدية؛ تعود اللغات الأخرى إلى الإنجليزية لهذه الأداة.", "invalid": "يرجى إدخال أرقام صالحة.", "h": "مؤشر كتلة الجسم (BMI)", "d": "اختر الوحدات، ثم أدخل الطول والوزن.", "units": "الوحدات", "metric": "متري (سم، كجم)", "imperial": "إمبراطوري (بوصة، رطل)", "height": "الطول", "weight": "الوزن", "under": "نقص الوزن", "normal": "وزن طبيعي", "over": "زيادة الوزن", "obese": "سمنة", "healthy": "نطاق الوزن الصحي لطولك", "disclaimer": "BMI مقياس فحص تقريبي لا يراعي كتلة العضلات أو العمر أو تكوين الجسم. ليس نصيحة طبية؛ استشر مختصًا صحيًا للإرشاد الشخصي."}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "fallbackNote": "इंटरफ़ेस अंग्रेज़ी और पारंपरिक चीनी में उपलब्ध है; इस उपकरण के लिए अन्य भाषाएँ अंग्रेज़ी पर वापस जाती हैं।", "invalid": "कृपया मान्य संख्याएँ दर्ज करें।", "h": "बॉडी मास इंडेक्स (BMI)", "d": "इकाइयाँ चुनें, फिर ऊँचाई और वज़न दर्ज करें।", "units": "इकाइयाँ", "metric": "मीट्रिक (cm, kg)", "imperial": "इंपीरियल (in, lb)", "height": "ऊँचाई", "weight": "वज़न", "under": "कम वज़न", "normal": "सामान्य वज़न", "over": "अधिक वज़न", "obese": "मोटापा", "healthy": "आपकी ऊँचाई के लिए स्वस्थ वज़न सीमा", "disclaimer": "BMI एक मोटा अनुमान है और मांसपेशियों, आयु या शरीर संरचना को ध्यान में नहीं रखता। यह चिकित्सा सलाह नहीं है; व्यक्तिगत मार्गदर्शन के लिए स्वास्थ्य पेशेवर से सलाह लें।"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "fallbackNote": "Интерфейс доступен на английском и традиционном китайском; для других языков этот инструмент отображается на английском.", "invalid": "Введите корректные числа.", "h": "Индекс массы тела (BMI)", "d": "Выберите единицы, затем введите рост и вес.", "units": "Единицы", "metric": "Метрические (см, кг)", "imperial": "Имперские (дюймы, фунты)", "height": "Рост", "weight": "Вес", "under": "Недостаточный вес", "normal": "Нормальный вес", "over": "Избыточный вес", "obese": "Ожирение", "healthy": "Диапазон здорового веса для вашего роста", "disclaimer": "BMI — приблизительный скрининговый показатель, не учитывающий мышечную массу, возраст и состав тела. Это не медицинская рекомендация; за личной консультацией обратитесь к врачу."}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "fallbackNote": "Antarmuka tersedia dalam bahasa Inggris dan Tionghoa Tradisional; bahasa lain menggunakan bahasa Inggris untuk alat ini.", "invalid": "Silakan masukkan angka yang valid.", "h": "Indeks Massa Tubuh (BMI)", "d": "Pilih satuan, lalu masukkan tinggi dan berat badan.", "units": "Satuan", "metric": "Metrik (cm, kg)", "imperial": "Imperial (in, lb)", "height": "Tinggi badan", "weight": "Berat badan", "under": "Berat badan kurang", "normal": "Berat badan normal", "over": "Berat badan berlebih", "obese": "Obesitas", "healthy": "Rentang berat badan sehat untuk tinggi Anda", "disclaimer": "BMI adalah ukuran skrining kasar dan tidak memperhitungkan massa otot, usia, atau komposisi tubuh. Ini bukan nasihat medis; konsultasikan dengan tenaga kesehatan untuk panduan pribadi."}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "fallbackNote": "Arayüz İngilizce ve Geleneksel Çince mevcuttur; bu araçta diğer diller İngilizceye döner.", "invalid": "Lütfen geçerli sayılar girin.", "h": "Vücut Kitle İndeksi (BMI)", "d": "Birimi seçin, ardından boy ve kiloyu girin.", "units": "Birimler", "metric": "Metrik (cm, kg)", "imperial": "İngiliz ölçü birimleri (in, lb)", "height": "Boy", "weight": "Kilo", "under": "Zayıf", "normal": "Normal kilo", "over": "Fazla kilolu", "obese": "Obezite", "healthy": "Boyunuz için sağlıklı kilo aralığı", "disclaimer": "BMI kaba bir tarama ölçüsüdür; kas kütlesini, yaşı veya vücut bileşimini hesaba katmaz. Tıbbi tavsiye değildir; kişisel yönlendirme için bir sağlık uzmanına danışın."}};
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+function fmt(x,d){if(!isFinite(x))return '—';d=(d===undefined?6:d);let s=Number(x.toFixed(d)).toString();return s;} function num(id){return parseFloat(document.getElementById(id).value);} function setOut(a,b){document.getElementById('out').textContent=a;document.getElementById('note').textContent=b||'';} function bind(ids,fn){ids.forEach(i=>{const e=document.getElementById(i);e.addEventListener('input',fn);e.addEventListener('change',fn);});fn();window.__onLang=fn;}
+function render(){const u=document.getElementById('units').value;let h=num('height'),w=num('weight');
+ if(!(h>0&&w>0)){setOut('',t('invalid'));return;}
+ let hm,kg,unit;
+ if(u==='metric'){hm=h/100;kg=w;unit='kg';}else{hm=h*0.0254;kg=w*0.45359237;unit='lb';}
+ const bmi=kg/(hm*hm);
+ const cat=bmi<18.5?t('under'):bmi<25?t('normal'):bmi<30?t('over'):t('obese');
+ let lo=18.5*hm*hm,hi=24.9*hm*hm;
+ if(u==='imperial'){lo/=0.45359237;hi/=0.45359237;}
+ setOut('BMI = '+fmt(bmi,1)+' · '+cat,t('healthy')+': '+fmt(lo,1)+'–'+fmt(hi,1)+' '+unit);}
+bind(['units','height','weight'],render);
+</script>
+<script>(function(){var CODE="ja",SLUG="bmi-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>
