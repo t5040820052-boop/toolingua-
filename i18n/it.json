@@ -569,6 +569,13 @@
    "h1": "Calcolatore costo elettricità",
    "sub": "Calcolatore costo elettricità gratuito online, risultato immediato, senza registrazione.",
    "seo_html": "<h2>Come funziona</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Gratuito, senza registrazione. Il calcolo avviene interamente nel tuo browser.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Calcolatore IVA, tasse e mancia per paese | Toolingua",
+   "meta": "Scegli un paese per caricare IVA standard e mancia tipica, inserisci il prezzo, indica se la tassa è inclusa e vedi tassa, mancia e totale. Mancia sul subtotale senza tassa. Aliquote verificate il 2026-12-23 (PwC; Stati USA: Tax Foundation, 2026-07-01). Possono cambiare; tasse locali a parte. Stima,",
+   "h1": "Calcolatore IVA, tasse e mancia per paese",
+   "sub": "Scegli un paese per caricare IVA standard e mancia tipica, inserisci il prezzo, indica se la tassa è inclusa e vedi tassa, mancia e totale.",
+   "seo_html": "<h2>Come funziona</h2><p>Scegli un paese per caricare IVA standard e mancia tipica, inserisci il prezzo, indica se la tassa è inclusa e vedi tassa, mancia e totale. Mancia sul subtotale senza tassa.</p><p>Negli USA niente IVA nazionale: Stati e città fissano le aliquote; al ristorante 15 %, 18 % o 20 % sono d’uso. In Giappone niente mancia; in Francia servizio incluso.</p><p>Vendi all’estero? Il dazio dipende dal prodotto: inserisci la tua aliquota; si applica su prezzo + spedizione, poi IVA di destinazione. Verifica codice HS, soglie e registrazione.</p>"
   }
  }
 }

@@ -569,6 +569,13 @@
    "h1": "Calculadora de custo de eletricidade",
    "sub": "Calculadora de custo de eletricidade grátis online, resultado instantâneo, sem cadastro.",
    "seo_html": "<h2>Como funciona</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Calculadora de IVA, impostos e gorjeta por país | Toolingua",
+   "meta": "Escolha um país para carregar o IVA padrão e a gorjeta típica, digite o preço, diga se o imposto está incluído e veja imposto, gorjeta e total. Gorjeta sobre o subtotal sem imposto. Taxas verificadas em 2026-12-23 (PwC; estados dos EUA: Tax Foundation, 2026-07-01). Podem mudar; impostos locais à par",
+   "h1": "Calculadora de IVA, impostos e gorjeta por país",
+   "sub": "Escolha um país para carregar o IVA padrão e a gorjeta típica, digite o preço, diga se o imposto está incluído e veja imposto, gorjeta e total.",
+   "seo_html": "<h2>Como funciona</h2><p>Escolha um país para carregar o IVA padrão e a gorjeta típica, digite o preço, diga se o imposto está incluído e veja imposto, gorjeta e total. Gorjeta sobre o subtotal sem imposto.</p><p>Nos EUA não há IVA nacional: estados e cidades definem suas taxas; em restaurantes, 15 %, 18 % ou 20 % são costume. No Japão não há gorjeta; na França o serviço está incluído.</p><p>Vendendo para fora? O direito depende do produto: informe sua taxa; aplica-se sobre preço + frete e depois o IVA de destino. Confirme HS, limites e registro.</p>"
   }
  }
 }

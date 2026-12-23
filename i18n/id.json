@@ -569,6 +569,13 @@
    "h1": "Kalkulator biaya listrik",
    "sub": "Kalkulator biaya listrik: gratis online, hasil instan, tanpa daftar.",
    "seo_html": "<h2>Cara kerja</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Kalkulator PPN, Pajak & Tip per Negara | Toolingua",
+   "meta": "Pilih negara untuk memuat tarif PPN/GST standar dan tip umum, masukkan harga, pilih sebelum/termasuk pajak, lalu lihat pajak, tip, dan total. Tip dihitung dari subtotal sebelum pajak. Tarif diperiksa 2026-12-23 (PwC; negara bagian AS: Tax Foundation 2026-07-01). Tarif bisa berubah, pajak lokal terpi",
+   "h1": "Kalkulator PPN, Pajak & Tip per Negara",
+   "sub": "Pilih negara untuk memuat tarif PPN/GST standar dan tip umum, masukkan harga, pilih sebelum/termasuk pajak, lalu lihat pajak, tip, dan total.",
+   "seo_html": "<h2>Cara kerja</h2><p>Pilih negara untuk memuat tarif PPN/GST standar dan tip umum, masukkan harga, pilih sebelum/termasuk pajak, lalu lihat pajak, tip, dan total. Tip dihitung dari subtotal sebelum pajak.</p><p>AS tidak punya PPN nasional: tiap negara bagian dan kota menetapkan tarif, total gabungan yang biasanya dibayar. Tip restoran 15%, 18%, atau 20% adalah kebiasaan. Di Jepang tidak ada tip, di Prancis layanan sudah termasuk.</p><p>Menjual ke luar negeri? Bea tergantung kategori produk: masukkan tarif Anda; bea atas harga + ongkir, lalu PPN/GST tujuan. Periksa kode HS, batas bebas bea, dan pendaftaran.</p>"
   }
  }
 }

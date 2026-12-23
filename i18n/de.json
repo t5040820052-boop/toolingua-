@@ -569,6 +569,13 @@
    "h1": "Stromkostenrechner",
    "sub": "Stromkostenrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
    "seo_html": "<h2>So funktioniert es</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Mehrwertsteuer-, Verkaufssteuer- & Trinkgeld-Rechner nach Land | Toolingua",
+   "meta": "Land wählen, Standardsatz und übliches Trinkgeld laden, Preis eingeben, mit/ohne Steuer wählen und Steuer, Trinkgeld und Gesamt sehen. Trinkgeld auf die Nettosumme. Sätze geprüft am 2026-12-23 (PwC; US-Staaten: Tax Foundation, 2026-07-01). Sätze ändern sich, lokale Steuern extra. Nur Schätzung, kein",
+   "h1": "Mehrwertsteuer-, Verkaufssteuer- & Trinkgeld-Rechner nach Land",
+   "sub": "Land wählen, Standardsatz und übliches Trinkgeld laden, Preis eingeben, mit/ohne Steuer wählen und Steuer, Trinkgeld und Gesamt sehen.",
+   "seo_html": "<h2>So funktioniert es</h2><p>Land wählen, Standardsatz und übliches Trinkgeld laden, Preis eingeben, mit/ohne Steuer wählen und Steuer, Trinkgeld und Gesamt sehen. Trinkgeld auf die Nettosumme.</p><p>In den USA gibt es keine nationale MwSt.: Staaten und Städte setzen eigene Sätze; im Restaurant sind 15 %, 18 % oder 20 % üblich. In Japan kein Trinkgeld, in Frankreich Service inklusive.</p><p>Verkauf ins Ausland? Zoll hängt von der Ware ab: Satz eingeben; Schätzung: Zoll auf Preis + Versand, dann MwSt. des Ziellands. HS-Code, Freigrenzen und Registrierung prüfen.</p>"
   }
  }
 }

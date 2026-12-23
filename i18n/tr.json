@@ -569,6 +569,13 @@
    "h1": "Elektrik maliyeti hesaplayıcı",
    "sub": "Elektrik maliyeti hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
    "seo_html": "<h2>Nasıl çalışır</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Ülkeye Göre KDV, Vergi ve Bahşiş Hesaplayıcı | Toolingua",
+   "meta": "Ülke seçin, standart KDV oranı ve yaygın bahşiş yüklensin; fiyatı girin, vergi dahil/hariç seçin, vergi, bahşiş ve toplamı anında görün. Bahşiş vergi öncesi ara toplamdan hesaplanır. Oranlar 2026-12-23 tarihinde kontrol edildi (PwC; ABD eyaletleri: Tax Foundation 2026-07-01). Oranlar değişebilir, ye",
+   "h1": "Ülkeye Göre KDV, Vergi ve Bahşiş Hesaplayıcı",
+   "sub": "Ülke seçin, standart KDV oranı ve yaygın bahşiş yüklensin; fiyatı girin, vergi dahil/hariç seçin, vergi, bahşiş ve toplamı anında görün.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>Ülke seçin, standart KDV oranı ve yaygın bahşiş yüklensin; fiyatı girin, vergi dahil/hariç seçin, vergi, bahşiş ve toplamı anında görün. Bahşiş vergi öncesi ara toplamdan hesaplanır.</p><p>ABD’de ulusal KDV yoktur: her eyalet ve şehir kendi oranını belirler, genellikle birleşik oran ödenir. Restoran bahşişi %15, %18 veya %20 âdettir. Japonya’da bahşiş yok, Fransa’da servis dahildir.</p><p>Yurt dışına mı satıyorsunuz? Gümrük ürün kategorisine bağlıdır: oranınızı girin; fiyat + kargoya gümrük, sonra varış KDV’si eklenir. HS kodu, muafiyet sınırları ve kaydı kontrol edin.</p>"
   }
  }
 }

@@ -569,6 +569,13 @@
    "h1": "Elektriciteitskosten calculator",
    "sub": "Elektriciteitskosten calculator gratis online, direct resultaat, zonder registratie.",
    "seo_html": "<h2>Hoe het werkt</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Btw-, belasting- en fooicalculator per land | Toolingua",
+   "meta": "Kies een land voor het standaard btw-tarief en gebruikelijke fooi, voer de prijs in, kies incl./excl. belasting en zie belasting, fooi en totaal. Fooi over subtotaal excl. belasting. Tarieven gecontroleerd op 2026-12-23 (PwC; VS-staten: Tax Foundation, 2026-07-01). Tarieven wijzigen; lokale belastin",
+   "h1": "Btw-, belasting- en fooicalculator per land",
+   "sub": "Kies een land voor het standaard btw-tarief en gebruikelijke fooi, voer de prijs in, kies incl.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>Kies een land voor het standaard btw-tarief en gebruikelijke fooi, voer de prijs in, kies incl./excl. belasting en zie belasting, fooi en totaal. Fooi over subtotaal excl. belasting.</p><p>In de VS geen nationale btw: staten en steden bepalen tarieven; in restaurants is 15 %, 18 % of 20 % gebruikelijk. In Japan geen fooi; in Frankrijk service inbegrepen.</p><p>Verkoop je naar het buitenland? Recht hangt van product af: voer je tarief in; eerst recht over prijs + verzending, dan btw van bestemming. Controleer HS-code, drempels en registratie.</p>"
   }
  }
 }

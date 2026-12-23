@@ -349,6 +349,13 @@
    "h1": "Electricity Cost Calculator",
    "sub": "How much an appliance costs to run per day, month and year.",
    "seo_html": "<h2>How appliance electricity cost works</h2><p>Energy in kilowatt-hours = watts × hours ÷ 1000. A 1,000 W heater running 5 hours uses 5 kWh; at 0.30 per kWh that is 1.50 per day, about 45 per month. Heating and cooling dominate most bills: a 2,000 W air conditioner for 8 hours uses 16 kWh, while an LED bulb at 9 W for 5 hours uses only 0.045 kWh.</p><h3>Finding the watts</h3><p>Check the label on the appliance or its power adapter. For fridges and air conditioners the rated watts are the maximum; average use is lower because the compressor cycles on and off.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Sales Tax, VAT & Tip Calculator by Country | Toolingua",
+   "meta": "Pick a country to load its standard VAT, GST or consumption tax rate and a typical restaurant tip. Enter the price, choose whether tax is already included, and see the tax, tip and total instantly. Tip is calculated on the pre-tax subtotal. Rates checked 2026-12-23 (PwC Worldwide Tax Summaries; US s",
+   "h1": "Sales Tax, VAT & Tip Calculator by Country",
+   "sub": "Pick a country to load its standard VAT, GST or consumption tax rate and a typical restaurant tip.",
+   "seo_html": "<h2>How it works</h2><p>Pick a country to load its standard VAT, GST or consumption tax rate and a typical restaurant tip. Enter the price, choose whether tax is already included, and see the tax, tip and total instantly. Tip is calculated on the pre-tax subtotal.</p><p>In the US there is no national VAT: each state sets its own sales tax and cities add local tax, so the combined rate is what you usually pay. Restaurant tips of 15%, 18% or 20% are customary. In Japan tipping is not customary, and in France service is included in menu prices.</p><p>Selling abroad? Customs duty depends on the product category, so enter your duty rate; the estimate adds duty on price + shipping, then destination VAT/GST on top. Always confirm HS code, de minimis thresholds and registration rules before shipping.</p>"
   }
  },
  "ui_strings": [

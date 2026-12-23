@@ -569,6 +569,13 @@
    "h1": "Calculadora de coste de electricidad",
    "sub": "Calculadora de coste de electricidad gratis en línea, resultado instantáneo, sin registro.",
    "seo_html": "<h2>Cómo funciona</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Gratis, sin registro. El cálculo se realiza por completo en tu navegador.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Calculadora de IVA, impuestos y propina por país | Toolingua",
+   "meta": "Elige un país para cargar su IVA estándar y propina típica, introduce el precio, indica si el impuesto está incluido y ve impuesto, propina y total. La propina va sobre el subtotal sin impuesto. Tipos comprobados el 2026-12-23 (PwC; estados de EE. UU.: Tax Foundation, 2026-07-01). Pueden cambiar; im",
+   "h1": "Calculadora de IVA, impuestos y propina por país",
+   "sub": "Elige un país para cargar su IVA estándar y propina típica, introduce el precio, indica si el impuesto está incluido y ve impuesto, propina y total.",
+   "seo_html": "<h2>Cómo funciona</h2><p>Elige un país para cargar su IVA estándar y propina típica, introduce el precio, indica si el impuesto está incluido y ve impuesto, propina y total. La propina va sobre el subtotal sin impuesto.</p><p>En EE. UU. no hay IVA nacional: cada estado y ciudad pone el suyo; en restaurantes se acostumbra 15 %, 18 % o 20 %. En Japón no se deja propina; en Francia el servicio está incluido.</p><p>¿Vendes al extranjero? El arancel depende del producto: introduce tu tipo; se aplica sobre precio + envío y luego el IVA de destino. Confirma código HS, umbrales y registro.</p>"
   }
  }
 }

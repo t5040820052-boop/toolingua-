@@ -569,6 +569,13 @@
    "h1": "Calculateur de coût d’électricité",
    "sub": "Calculateur de coût d’électricité gratuit en ligne, résultat instantané, sans inscription.",
    "seo_html": "<h2>Comment ça marche</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "sales-tax-tip-calculator": {
+   "title": "Calculateur TVA, taxes et pourboire par pays | Toolingua",
+   "meta": "Choisissez un pays pour charger son taux standard de TVA/TPS et un pourboire typique, saisissez le prix, indiquez si la taxe est incluse, et voyez taxe, pourboire et total. Le pourboire se calcule sur le sous-total hors taxe. Taux vérifiés le 2026-12-23 (PwC ; États américains : Tax Foundation, 2026",
+   "h1": "Calculateur TVA, taxes et pourboire par pays",
+   "sub": "Choisissez un pays pour charger son taux standard de TVA/TPS et un pourboire typique, saisissez le prix, indiquez si la taxe est incluse, et voyez taxe, pourboire et total.",
+   "seo_html": "<h2>Comment ça marche</h2><p>Choisissez un pays pour charger son taux standard de TVA/TPS et un pourboire typique, saisissez le prix, indiquez si la taxe est incluse, et voyez taxe, pourboire et total. Le pourboire se calcule sur le sous-total hors taxe.</p><p>Aux États-Unis, pas de TVA nationale : chaque État fixe sa taxe et les villes ajoutent la leur ; au restaurant, 15 %, 18 % ou 20 % sont d’usage. Au Japon, pas de pourboire ; en France, le service est inclus.</p><p>Vente à l’étranger ? Les droits dépendent du produit : saisissez votre taux ; l’estimation applique la douane sur prix + livraison, puis la TVA de destination. Vérifiez code HS, seuils et immatriculation.</p>"
   }
  }
 }
