@@ -681,6 +681,13 @@
    "h1": "Convertisseur d’éclairement",
    "sub": "Convertisseur d’éclairement gratuit en ligne, résultat instantané, sans inscription.",
    "seo_html": "<h2>Comment ça marche</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "plant-care-guide": {
+   "title": "Guide des plantes d’intérieur et calculateur d’arrosage | Toolingua",
+   "meta": "Choisissez votre ville (ou zone climatique), le lieu et l’ensoleillement, puis une plante. Le guide note l’adaptation ce mois-ci, la meilleure plantation et l’eau en ml selon votre pot. Sous les tropiques comme à Bora Bora, basilic, piment, gingembre et taro prospèrent, mais pucerons, aleurodes et p",
+   "h1": "Guide des plantes d’intérieur et calculateur d’arrosage",
+   "sub": "Choisissez votre ville (ou zone climatique), le lieu et l’ensoleillement, puis une plante.",
+   "seo_html": "<h2>Comment ça marche</h2><p>Choisissez votre ville (ou zone climatique), le lieu et l’ensoleillement, puis une plante. Le guide note l’adaptation ce mois-ci, la meilleure plantation et l’eau en ml selon votre pot.</p><p>Sous les tropiques comme à Bora Bora, basilic, piment, gingembre et taro prospèrent, mais pucerons, aleurodes et pourriture des racines sont fréquents : espacez pour l’air et évitez les feuilles mouillées la nuit. En hiver froid, tomate et basilic attendent ou rentrent.</p><p>Règle d’arrosage : la plupart des plantes préfèrent un sol légèrement sec entre deux arrosages ; trop d’eau tue plus que pas assez. Pot toujours percé.</p>"
   }
  }
 }

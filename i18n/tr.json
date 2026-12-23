@@ -681,6 +681,13 @@
    "h1": "Aydınlatma çevirici",
    "sub": "Aydınlatma çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
    "seo_html": "<h2>Nasıl çalışır</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "plant-care-guide": {
+   "title": "Ev Bitkisi Bakım Rehberi ve Sulama Hesaplayıcı | Toolingua",
+   "meta": "Şehrinizi (veya iklim kuşağını), yeri ve güneşi seçin, sonra bitkiyi. Rehber bu ay uygunluğu, dikim yolunu ve saksınıza göre ml suyu puanlar. Bora Bora gibi tropiklerde fesleğen, biber, zencefil, taro iyi olur ama yaprak biti, beyaz sinek, kök çürümesi yaygındır — hava için aralık bırakın, yapraklar",
+   "h1": "Ev Bitkisi Bakım Rehberi ve Sulama Hesaplayıcı",
+   "sub": "Şehrinizi (veya iklim kuşağını), yeri ve güneşi seçin, sonra bitkiyi.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>Şehrinizi (veya iklim kuşağını), yeri ve güneşi seçin, sonra bitkiyi. Rehber bu ay uygunluğu, dikim yolunu ve saksınıza göre ml suyu puanlar.</p><p>Bora Bora gibi tropiklerde fesleğen, biber, zencefil, taro iyi olur ama yaprak biti, beyaz sinek, kök çürümesi yaygındır — hava için aralık bırakın, yapraklar gece kuru olsun. Soğuk kışta domates ve fesleğen bekler veya içeri girer.</p><p>Sulama kuralı: çoğu arada hafif kuru toprak sever; fazla su azdan daha çok öldürür. Saksı her zaman drenajlı olsun.</p>"
   }
  }
 }

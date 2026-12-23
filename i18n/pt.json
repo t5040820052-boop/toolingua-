@@ -681,6 +681,13 @@
    "h1": "Conversor de iluminância",
    "sub": "Conversor de iluminância grátis online, resultado instantâneo, sem cadastro.",
    "seo_html": "<h2>Como funciona</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "plant-care-guide": {
+   "title": "Guia de plantas em casa e calculadora de rega | Toolingua",
+   "meta": "Escolha cidade (ou zona climática), local e sol, depois a planta. O guia pontua a adequação neste mês, como plantar e quanta água em ml pelo vaso. Nos trópicos como Bora Bora, manjericão, pimenta, gengibre e taro vão bem, mas pulgões, mosca-branca e podridão de raiz são comuns: espaçe para ventilar ",
+   "h1": "Guia de plantas em casa e calculadora de rega",
+   "sub": "Escolha cidade (ou zona climática), local e sol, depois a planta.",
+   "seo_html": "<h2>Como funciona</h2><p>Escolha cidade (ou zona climática), local e sol, depois a planta. O guia pontua a adequação neste mês, como plantar e quanta água em ml pelo vaso.</p><p>Nos trópicos como Bora Bora, manjericão, pimenta, gengibre e taro vão bem, mas pulgões, mosca-branca e podridão de raiz são comuns: espaçe para ventilar e folhas secas à noite. No inverno frio, tomate e manjericão esperam ou entram.</p><p>Regra de rega: a maioria prefere terra levemente seca entre regas; excesso de água mata mais que falta. Vaso sempre com drenagem.</p>"
   }
  }
 }

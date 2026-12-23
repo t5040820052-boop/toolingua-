@@ -461,6 +461,13 @@
    "h1": "Illuminance Converter",
    "sub": "Convert lux and foot-candles for lighting design.",
    "seo_html": "<h2>How much light do you need?</h2><p>Typical targets: 100–200 lux for living rooms, 300–500 lux for offices and kitchens, 750–1000 lux for detailed work, and full daylight outdoors is 10,000–100,000 lux. One foot-candle (the US unit) equals 10.7639 lux, so a 50 fc office standard is about 538 lux.</p>"
+  },
+  "plant-care-guide": {
+   "title": "Home Plant Care Guide & Watering Calculator | Toolingua",
+   "meta": "Pick your city (or climate zone), growing place and sunlight, then choose a plant. The guide scores how suitable it is this month, how to plant it, and how much water to give in ml for your pot size. In hot tropical places like Bora Bora, basil, chili, ginger and taro thrive, but aphids, whitefly an",
+   "h1": "Home Plant Care Guide & Watering Calculator",
+   "sub": "Pick your city (or climate zone), growing place and sunlight, then choose a plant.",
+   "seo_html": "<h2>How it works</h2><p>Pick your city (or climate zone), growing place and sunlight, then choose a plant. The guide scores how suitable it is this month, how to plant it, and how much water to give in ml for your pot size.</p><p>In hot tropical places like Bora Bora, basil, chili, ginger and taro thrive, but aphids, whitefly and root rot are common — space plants for airflow and avoid wet leaves at night. In cold winters, tomatoes and basil need to wait or move indoors.</p><p>Watering rule of thumb: most houseplants want the soil to dry slightly between waterings; overwatering kills more plants than underwatering. Always use pots with drainage holes.</p>"
   }
  },
  "ui_strings": [
