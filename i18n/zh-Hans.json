@@ -576,6 +576,111 @@
    "h1": "各国税率＋小费总价计算器",
    "sub": "选国家自动带入标准 VAT、GST 或消费税率与常见餐厅小费比例，输入价格并选未税或含税，立刻算出税金、小费与总价。小费以未税小计计算。.",
    "seo_html": "<h2>计算方式</h2><p>选国家自动带入标准 VAT、GST 或消费税率与常见餐厅小费比例，输入价格并选未税或含税，立刻算出税金、小费与总价。小费以未税小计计算。</p><p>美国没有全国 VAT，各州自订销售税，城市再加地方税，实际多付合计税率；餐厅小费习惯 15%、18% 或 20%。日本没有小费习惯，法国菜单价已含服务费。</p><p>卖东西到国外？关税依商品类别不同，请自行输入关税率；估算先对商品价＋运费课关税，再加目的地 VAT/GST。出货前请确认 HS 编码、免税门槛与税务登记规定。</p>"
+  },
+  "shoe-size-converter": {
+   "title": "鞋码换算 | Toolingua",
+   "meta": "鞋码换算（免费在线）。27 cm ≈ US 9.6 (men) ≈ EU 42.8 即时出结果，免注册。",
+   "h1": "鞋码换算",
+   "sub": "鞋码换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>EU ≈ 1.5 × (foot cm + 1.5). 27 cm ≈ US 9.6 (men) ≈ EU 42.8.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "ring-size-converter": {
+   "title": "戒指尺寸换算 | Toolingua",
+   "meta": "戒指尺寸换算（免费在线）。54 mm = EU 54 ≈ US 7 ≈ UK N 即时出结果，免注册。",
+   "h1": "戒指尺寸换算",
+   "sub": "戒指尺寸换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>EU size = inner circumference in mm. 54 mm = EU 54 ≈ US 7 ≈ UK N.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "screen-ppi-calculator": {
+   "title": "屏幕 PPI 计算 | Toolingua",
+   "meta": "屏幕 PPI 计算（免费在线）。27\" 2560×1440 ≈ 109 PPI 即时出结果，免注册。",
+   "h1": "屏幕 PPI 计算",
+   "sub": "屏幕 PPI 计算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>PPI = √(w² + h²) ÷ diagonal. 27&quot; 2560×1440 ≈ 109 PPI.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "aspect-ratio-calculator": {
+   "title": "长宽比计算 | Toolingua",
+   "meta": "长宽比计算（免费在线）。1920×1080 = 16:9 即时出结果，免注册。",
+   "h1": "长宽比计算",
+   "sub": "长宽比计算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>ratio = width : height (simplified). 1920×1080 = 16:9.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "speed-distance-time-calculator": {
+   "title": "速度距离时间计算 | Toolingua",
+   "meta": "速度距离时间计算（免费在线）。300 km ÷ 60 km/h = 5 h 即时出结果，免注册。",
+   "h1": "速度距离时间计算",
+   "sub": "速度距离时间计算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>distance = speed × time. 300 km ÷ 60 km/h = 5 h.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "horsepower-to-kw-converter": {
+   "title": "马力千瓦换算 | Toolingua",
+   "meta": "马力千瓦换算（免费在线）。150 hp = 111.9 kW 即时出结果，免注册。",
+   "h1": "马力千瓦换算",
+   "sub": "马力千瓦换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>1 hp = 0.7457 kW · 1 PS = 0.7355 kW. 150 hp = 111.9 kW.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "pressure-converter": {
+   "title": "压力单位换算 | Toolingua",
+   "meta": "压力单位换算（免费在线）。32 psi = 2.21 bar 即时出结果，免注册。",
+   "h1": "压力单位换算",
+   "sub": "压力单位换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>1 bar = 14.5038 psi = 100 kPa. 32 psi = 2.21 bar.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "energy-converter": {
+   "title": "能量换算 | Toolingua",
+   "meta": "能量换算（免费在线）。1 kWh = 860 kcal 即时出结果，免注册。",
+   "h1": "能量换算",
+   "sub": "能量换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>1 kcal = 4184 J · 1 kWh = 3.6 MJ. 1 kWh = 860 kcal.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "data-storage-converter": {
+   "title": "数据存储换算 | Toolingua",
+   "meta": "数据存储换算（免费在线）。1 TB = 931 GiB 即时出结果，免注册。",
+   "h1": "数据存储换算",
+   "sub": "数据存储换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>1 GB = 1000 MB · 1 GiB = 1073.7 MB. 1 TB = 931 GiB.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "angle-converter": {
+   "title": "角度弧度换算 | Toolingua",
+   "meta": "角度弧度换算（免费在线）。180° = 3.14159 rad 即时出结果，免注册。",
+   "h1": "角度弧度换算",
+   "sub": "角度弧度换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>radians = degrees × π ÷ 180. 180° = 3.14159 rad.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "dog-age-calculator": {
+   "title": "狗年龄换算 | Toolingua",
+   "meta": "狗年龄换算（免费在线）。6 dog years ≈ 44 human years 即时出结果，免注册。",
+   "h1": "狗年龄换算",
+   "sub": "狗年龄换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>year 1 = 15, year 2 = +9, then +5/year. 6 dog years ≈ 44 human years.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "due-date-calculator": {
+   "title": "怀孕预产期计算 | Toolingua",
+   "meta": "怀孕预产期计算（免费在线）。40 weeks from last period 即时出结果，免注册。",
+   "h1": "怀孕预产期计算",
+   "sub": "怀孕预产期计算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>due date = LMP + 280 days. 40 weeks from last period.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "golden-ratio-calculator": {
+   "title": "黄金比例计算 | Toolingua",
+   "meta": "黄金比例计算（免费在线）。100 → 61.8 + 38.2 即时出结果，免注册。",
+   "h1": "黄金比例计算",
+   "sub": "黄金比例计算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>a = total ÷ φ · b = total − a. 100 → 61.8 + 38.2.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "heat-index-calculator": {
+   "title": "热指数与风寒指数计算 | Toolingua",
+   "meta": "热指数与风寒指数计算（免费在线）。33°C + 70% RH ≈ 43°C feels-like 即时出结果，免注册。",
+   "h1": "热指数与风寒指数计算",
+   "sub": "热指数与风寒指数计算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>heat index: Rothfusz regression (NWS). 33°C + 70% RH ≈ 43°C feels-like.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
+  },
+  "illuminance-converter": {
+   "title": "照度换算 | Toolingua",
+   "meta": "照度换算（免费在线）。500 lux = 46.5 fc 即时出结果，免注册。",
+   "h1": "照度换算",
+   "sub": "照度换算：免费在线计算，即时出结果，免注册。",
+   "seo_html": "<h2>计算方法</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>免费使用、免注册，计算完全在你的浏览器内完成。</p>"
   }
  }
 }

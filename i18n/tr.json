@@ -576,6 +576,111 @@
    "h1": "Ülkeye Göre KDV, Vergi ve Bahşiş Hesaplayıcı",
    "sub": "Ülke seçin, standart KDV oranı ve yaygın bahşiş yüklensin; fiyatı girin, vergi dahil/hariç seçin, vergi, bahşiş ve toplamı anında görün.",
    "seo_html": "<h2>Nasıl çalışır</h2><p>Ülke seçin, standart KDV oranı ve yaygın bahşiş yüklensin; fiyatı girin, vergi dahil/hariç seçin, vergi, bahşiş ve toplamı anında görün. Bahşiş vergi öncesi ara toplamdan hesaplanır.</p><p>ABD’de ulusal KDV yoktur: her eyalet ve şehir kendi oranını belirler, genellikle birleşik oran ödenir. Restoran bahşişi %15, %18 veya %20 âdettir. Japonya’da bahşiş yok, Fransa’da servis dahildir.</p><p>Yurt dışına mı satıyorsunuz? Gümrük ürün kategorisine bağlıdır: oranınızı girin; fiyat + kargoya gümrük, sonra varış KDV’si eklenir. HS kodu, muafiyet sınırları ve kaydı kontrol edin.</p>"
+  },
+  "shoe-size-converter": {
+   "title": "Ayakkabı numarası çevirici | Toolingua",
+   "meta": "Ayakkabı numarası çevirici ücretsiz çevrimiçi. 27 cm ≈ US 9.6 (men) ≈ EU 42.8 Anında sonuç, kayıt gerekmez.",
+   "h1": "Ayakkabı numarası çevirici",
+   "sub": "Ayakkabı numarası çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>EU ≈ 1.5 × (foot cm + 1.5). 27 cm ≈ US 9.6 (men) ≈ EU 42.8.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "ring-size-converter": {
+   "title": "Yüzük ölçüsü çevirici | Toolingua",
+   "meta": "Yüzük ölçüsü çevirici ücretsiz çevrimiçi. 54 mm = EU 54 ≈ US 7 ≈ UK N Anında sonuç, kayıt gerekmez.",
+   "h1": "Yüzük ölçüsü çevirici",
+   "sub": "Yüzük ölçüsü çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>EU size = inner circumference in mm. 54 mm = EU 54 ≈ US 7 ≈ UK N.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "screen-ppi-calculator": {
+   "title": "Ekran PPI hesaplayıcı | Toolingua",
+   "meta": "Ekran PPI hesaplayıcı ücretsiz çevrimiçi. 27\" 2560×1440 ≈ 109 PPI Anında sonuç, kayıt gerekmez.",
+   "h1": "Ekran PPI hesaplayıcı",
+   "sub": "Ekran PPI hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>PPI = √(w² + h²) ÷ diagonal. 27&quot; 2560×1440 ≈ 109 PPI.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "aspect-ratio-calculator": {
+   "title": "En-boy oranı hesaplayıcı | Toolingua",
+   "meta": "En-boy oranı hesaplayıcı ücretsiz çevrimiçi. 1920×1080 = 16:9 Anında sonuç, kayıt gerekmez.",
+   "h1": "En-boy oranı hesaplayıcı",
+   "sub": "En-boy oranı hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>ratio = width : height (simplified). 1920×1080 = 16:9.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "speed-distance-time-calculator": {
+   "title": "Hız mesafe süre hesaplayıcı | Toolingua",
+   "meta": "Hız mesafe süre hesaplayıcı ücretsiz çevrimiçi. 300 km ÷ 60 km/h = 5 h Anında sonuç, kayıt gerekmez.",
+   "h1": "Hız mesafe süre hesaplayıcı",
+   "sub": "Hız mesafe süre hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>distance = speed × time. 300 km ÷ 60 km/h = 5 h.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "horsepower-to-kw-converter": {
+   "title": "Beygir gücü kW çevirici | Toolingua",
+   "meta": "Beygir gücü kW çevirici ücretsiz çevrimiçi. 150 hp = 111.9 kW Anında sonuç, kayıt gerekmez.",
+   "h1": "Beygir gücü kW çevirici",
+   "sub": "Beygir gücü kW çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>1 hp = 0.7457 kW · 1 PS = 0.7355 kW. 150 hp = 111.9 kW.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "pressure-converter": {
+   "title": "Basınç çevirici | Toolingua",
+   "meta": "Basınç çevirici ücretsiz çevrimiçi. 32 psi = 2.21 bar Anında sonuç, kayıt gerekmez.",
+   "h1": "Basınç çevirici",
+   "sub": "Basınç çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>1 bar = 14.5038 psi = 100 kPa. 32 psi = 2.21 bar.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "energy-converter": {
+   "title": "Enerji çevirici | Toolingua",
+   "meta": "Enerji çevirici ücretsiz çevrimiçi. 1 kWh = 860 kcal Anında sonuç, kayıt gerekmez.",
+   "h1": "Enerji çevirici",
+   "sub": "Enerji çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>1 kcal = 4184 J · 1 kWh = 3.6 MJ. 1 kWh = 860 kcal.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "data-storage-converter": {
+   "title": "Veri depolama çevirici | Toolingua",
+   "meta": "Veri depolama çevirici ücretsiz çevrimiçi. 1 TB = 931 GiB Anında sonuç, kayıt gerekmez.",
+   "h1": "Veri depolama çevirici",
+   "sub": "Veri depolama çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>1 GB = 1000 MB · 1 GiB = 1073.7 MB. 1 TB = 931 GiB.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "angle-converter": {
+   "title": "Açı çevirici | Toolingua",
+   "meta": "Açı çevirici ücretsiz çevrimiçi. 180° = 3.14159 rad Anında sonuç, kayıt gerekmez.",
+   "h1": "Açı çevirici",
+   "sub": "Açı çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>radians = degrees × π ÷ 180. 180° = 3.14159 rad.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "dog-age-calculator": {
+   "title": "Köpek yaşı hesaplayıcı | Toolingua",
+   "meta": "Köpek yaşı hesaplayıcı ücretsiz çevrimiçi. 6 dog years ≈ 44 human years Anında sonuç, kayıt gerekmez.",
+   "h1": "Köpek yaşı hesaplayıcı",
+   "sub": "Köpek yaşı hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>year 1 = 15, year 2 = +9, then +5/year. 6 dog years ≈ 44 human years.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "due-date-calculator": {
+   "title": "Doğum tarihi hesaplayıcı | Toolingua",
+   "meta": "Doğum tarihi hesaplayıcı ücretsiz çevrimiçi. 40 weeks from last period Anında sonuç, kayıt gerekmez.",
+   "h1": "Doğum tarihi hesaplayıcı",
+   "sub": "Doğum tarihi hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>due date = LMP + 280 days. 40 weeks from last period.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "golden-ratio-calculator": {
+   "title": "Altın oran hesaplayıcı | Toolingua",
+   "meta": "Altın oran hesaplayıcı ücretsiz çevrimiçi. 100 → 61.8 + 38.2 Anında sonuç, kayıt gerekmez.",
+   "h1": "Altın oran hesaplayıcı",
+   "sub": "Altın oran hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>a = total ÷ φ · b = total − a. 100 → 61.8 + 38.2.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "heat-index-calculator": {
+   "title": "Isı indeksi ve rüzgar soğukluğu hesaplayıcı | Toolingua",
+   "meta": "Isı indeksi ve rüzgar soğukluğu hesaplayıcı ücretsiz çevrimiçi. 33°C + 70% RH ≈ 43°C feels-like Anında sonuç, kayıt gerekmez.",
+   "h1": "Isı indeksi ve rüzgar soğukluğu hesaplayıcı",
+   "sub": "Isı indeksi ve rüzgar soğukluğu hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>heat index: Rothfusz regression (NWS). 33°C + 70% RH ≈ 43°C feels-like.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "illuminance-converter": {
+   "title": "Aydınlatma çevirici | Toolingua",
+   "meta": "Aydınlatma çevirici ücretsiz çevrimiçi. 500 lux = 46.5 fc Anında sonuç, kayıt gerekmez.",
+   "h1": "Aydınlatma çevirici",
+   "sub": "Aydınlatma çevirici: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
   }
  }
 }

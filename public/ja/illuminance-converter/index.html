@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>照度変換 | Toolingua</title>
+<meta name="description" content="照度変換（無料オンライン）。500 lux = 46.5 fc 即時結果、登録不要。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="照度変換 | Toolingua" />
+<meta property="og:description" content="照度変換（無料オンライン）。500 lux = 46.5 fc 即時結果、登録不要。" />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/ja/illuminance-converter/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/illuminance-converter/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/illuminance-converter/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/illuminance-converter/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/illuminance-converter/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/illuminance-converter/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/illuminance-converter/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/illuminance-converter/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/illuminance-converter/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/illuminance-converter/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/illuminance-converter/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/illuminance-converter/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/illuminance-converter/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/illuminance-converter/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/illuminance-converter/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/illuminance-converter/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/illuminance-converter/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/illuminance-converter/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "照度変換", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "zh-Hant", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/ja/illuminance-converter/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>照度変換</h1>
+<p class="sub">照度変換：無料オンライン、即時結果、登録不要。</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+</header>
+<section class="calc"><div class="grid"><label class="f"><span>Lux (lx)</span><input type="number" id="lux" value="500" step="any"></label><label class="f"><span>Foot-candles (fc)</span><input type="number" id="fc" value="46.45" step="any"></label></div><div class="result"><b id="out"></b></div></section>
+<section class="calc" lang="ja">
+<h2>計算方法</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>無料・登録不要。計算はすべてブラウザ内で行われます。</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">年齢計算機</a><a href="../angle-converter/">角度変換</a><a href="../angle-converter/">角度変換</a><a href="../aspect-ratio-calculator/">アスペクト比計算機</a><a href="../aspect-ratio-calculator/">アスペクト比計算機</a><a href="../bakers-percentage-calculator/">ベーカーズパーセント計算機 — 加水率と生地重量</a><a href="../bmi-calculator/">BMI計算機</a><a href="../calorie-calculator/">カロリー計算機（BMR・TDEE）</a><a href="../case-converter/">大文字・小文字変換ツール</a><a href="../celsius-to-fahrenheit-converter/">摂氏から華氏への変換</a><a href="../chinese-age-calculator/">数え年・満年齢計算</a><a href="../chinese-zodiac-calculator/">私の中国の干支は？</a><a href="../circle-calculator/">円計算機</a><a href="../cm-to-inches-converter/">cmからインチへの変換</a><a href="../combination-permutation-calculator/">組み合わせ・順列計算機</a><a href="../compound-interest-calculator/">毎月の積立付き複利計算機</a><a href="../cup-to-grams/">材料別カップからグラムへの変換</a><a href="../data-storage-converter/">データ容量変換</a><a href="../data-storage-converter/">データ容量変換</a><a href="../date-difference-calculator/">日付差計算機</a><a href="../discount-calculator/">割引計算機</a><a href="../dividend-yield-calculator/">配当利回り計算機 — 利回りと年間収入</a><a href="../dog-age-calculator/">犬の年齢計算機</a><a href="../dog-age-calculator/">犬の年齢計算機</a><a href="../due-date-calculator/">出産予定日計算機</a><a href="../due-date-calculator/">出産予定日計算機</a><a href="../electricity-cost-calculator/">電気代計算機</a><a href="../energy-converter/">エネルギー変換</a><a href="../energy-converter/">エネルギー変換</a><a href="../fraction-calculator/">分数計算機</a><a href="../french-date-pronunciation/">フランス語の日付の発音</a><a href="../french-number-converter/">発音付きフランス語数字変換</a><a href="../french-verb-conjugator/">フランス語動詞活用ツール</a><a href="../fuel-cost-calculator/">燃料費計算機</a><a href="../gcd-lcm-calculator/">最大公約数・最小公倍数計算機</a><a href="../golden-ratio-calculator/">黄金比計算機</a><a href="../golden-ratio-calculator/">黄金比計算機</a><a href="../heat-index-calculator/">熱指数・風冷指数計算機</a><a href="../heat-index-calculator/">熱指数・風冷指数計算機</a><a href="../herons-formula-calculator/">ヘロンの公式計算機</a><a href="../horsepower-to-kw-converter/">馬力からkWへの変換</a><a href="../horsepower-to-kw-converter/">馬力からkWへの変換</a><a href="../julian-calendar-converter/">ユリウス暦変換ツール</a><a href="../kelly-criterion-calculator/">ケリー基準計算機 — 最適な賭け金サイズ</a><a href="../kg-to-lbs-converter/">kgからポンドへの変換</a><a href="../liters-to-gallons-converter/">リットルからガロンへの変換</a><a href="../loan-calculator/">ローン計算機</a><a href="../lunar-calendar-converter/">グレゴリオ暦・旧暦変換</a><a href="../miles-to-km-converter/">マイルからkmへの変換</a><a href="../number-to-words/">数字を単語に変換するツール</a><a href="../oven-temperature-converter/">オーブン温度変換 — °C、°F、Gas Mark</a><a href="../password-generator/">パスワード生成ツール</a><a href="../percentage-calculator/">パーセント計算機</a><a href="../pressure-converter/">圧力変換</a><a href="../pressure-converter/">圧力変換</a><a href="../prime-number-checker/">素数チェッカー</a><a href="../pythagorean-theorem-calculator/">ピタゴラスの定理計算機</a><a href="../quadratic-formula-calculator/">二次方程式の解の公式計算機</a><a href="../recipe-scaler/">レシピスケーラー — 人数と材料量を調整</a><a href="../ring-size-converter/">指輪サイズ変換</a><a href="../ring-size-converter/">指輪サイズ変換</a><a href="../roman-numeral-converter/">ローマ数字変換ツール</a><a href="../sales-tax-tip-calculator/">国別 消費税・VAT・チップ計算機</a><a href="../screen-ppi-calculator/">画面PPI計算機</a><a href="../screen-ppi-calculator/">画面PPI計算機</a><a href="../sequence-calculator/">数列計算機</a><a href="../shoe-size-converter/">靴サイズ変換</a><a href="../shoe-size-converter/">靴サイズ変換</a><a href="../speed-distance-time-calculator/">速度・距離・時間計算機</a><a href="../speed-distance-time-calculator/">速度・距離・時間計算機</a><a href="../sphere-calculator/">球計算機</a><a href="../standard-deviation-calculator/">標準偏差計算機</a><a href="../stock-average-down-calculator/">株式ナンピン計算機 — 新しい平均取得コスト</a><a href="../tcf-score-converter/">TCFスコア変換 — スコアからCEFRレベルへ</a><a href="../time-duration-converter/">時間の長さ変換</a><a href="../tip-calculator/">チップ計算機</a><a href="../trapezoid-area-calculator/">台形面積計算機</a><a href="../unit-converter/">単位変換ツール</a><a href="../word-counter/">単語数カウンター</a></nav>
+<footer><a href="../../">French Listening Practice</a> · <a href="../../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d’outils gratuits"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Weitere kostenlose Werkzeuge"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç"}};
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+const A=document.getElementById('lux'),B=document.getElementById('fc'),O=document.getElementById('out');function fmt(n){return isFinite(n)?String(Math.round(n*10000)/10000):'—';}function render(){O.textContent=fmt(parseFloat(A.value))+' lux = '+fmt(parseFloat(B.value))+' foot-candles';}A.addEventListener('input',()=>{const v=parseFloat(A.value);B.value=isFinite(v)?Math.round((v/10.7639104)*10000)/10000:'';render();});B.addEventListener('input',()=>{const v=parseFloat(B.value);A.value=isFinite(v)?Math.round((v*10.7639104)*10000)/10000:'';render();});window.__onLang=render;render();
+</script>
+<script>(function(){var CODE="ja",SLUG="illuminance-converter",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

@@ -576,6 +576,111 @@
    "h1": "Btw-, belasting- en fooicalculator per land",
    "sub": "Kies een land voor het standaard btw-tarief en gebruikelijke fooi, voer de prijs in, kies incl.",
    "seo_html": "<h2>Hoe het werkt</h2><p>Kies een land voor het standaard btw-tarief en gebruikelijke fooi, voer de prijs in, kies incl./excl. belasting en zie belasting, fooi en totaal. Fooi over subtotaal excl. belasting.</p><p>In de VS geen nationale btw: staten en steden bepalen tarieven; in restaurants is 15 %, 18 % of 20 % gebruikelijk. In Japan geen fooi; in Frankrijk service inbegrepen.</p><p>Verkoop je naar het buitenland? Recht hangt van product af: voer je tarief in; eerst recht over prijs + verzending, dan btw van bestemming. Controleer HS-code, drempels en registratie.</p>"
+  },
+  "shoe-size-converter": {
+   "title": "Schoenmaat omrekenen | Toolingua",
+   "meta": "Schoenmaat omrekenen gratis online. 27 cm ≈ US 9.6 (men) ≈ EU 42.8 Direct resultaat, zonder registratie.",
+   "h1": "Schoenmaat omrekenen",
+   "sub": "Schoenmaat omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>EU ≈ 1.5 × (foot cm + 1.5). 27 cm ≈ US 9.6 (men) ≈ EU 42.8.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "ring-size-converter": {
+   "title": "Ringmaat omrekenen | Toolingua",
+   "meta": "Ringmaat omrekenen gratis online. 54 mm = EU 54 ≈ US 7 ≈ UK N Direct resultaat, zonder registratie.",
+   "h1": "Ringmaat omrekenen",
+   "sub": "Ringmaat omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>EU size = inner circumference in mm. 54 mm = EU 54 ≈ US 7 ≈ UK N.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "screen-ppi-calculator": {
+   "title": "Scherm PPI calculator | Toolingua",
+   "meta": "Scherm PPI calculator gratis online. 27\" 2560×1440 ≈ 109 PPI Direct resultaat, zonder registratie.",
+   "h1": "Scherm PPI calculator",
+   "sub": "Scherm PPI calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>PPI = √(w² + h²) ÷ diagonal. 27&quot; 2560×1440 ≈ 109 PPI.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "aspect-ratio-calculator": {
+   "title": "Beeldverhouding calculator | Toolingua",
+   "meta": "Beeldverhouding calculator gratis online. 1920×1080 = 16:9 Direct resultaat, zonder registratie.",
+   "h1": "Beeldverhouding calculator",
+   "sub": "Beeldverhouding calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>ratio = width : height (simplified). 1920×1080 = 16:9.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "speed-distance-time-calculator": {
+   "title": "Snelheid afstand tijd calculator | Toolingua",
+   "meta": "Snelheid afstand tijd calculator gratis online. 300 km ÷ 60 km/h = 5 h Direct resultaat, zonder registratie.",
+   "h1": "Snelheid afstand tijd calculator",
+   "sub": "Snelheid afstand tijd calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>distance = speed × time. 300 km ÷ 60 km/h = 5 h.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "horsepower-to-kw-converter": {
+   "title": "Pk naar kW omrekenen | Toolingua",
+   "meta": "Pk naar kW omrekenen gratis online. 150 hp = 111.9 kW Direct resultaat, zonder registratie.",
+   "h1": "Pk naar kW omrekenen",
+   "sub": "Pk naar kW omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>1 hp = 0.7457 kW · 1 PS = 0.7355 kW. 150 hp = 111.9 kW.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "pressure-converter": {
+   "title": "Druk omrekenen | Toolingua",
+   "meta": "Druk omrekenen gratis online. 32 psi = 2.21 bar Direct resultaat, zonder registratie.",
+   "h1": "Druk omrekenen",
+   "sub": "Druk omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>1 bar = 14.5038 psi = 100 kPa. 32 psi = 2.21 bar.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "energy-converter": {
+   "title": "Energie omrekenen | Toolingua",
+   "meta": "Energie omrekenen gratis online. 1 kWh = 860 kcal Direct resultaat, zonder registratie.",
+   "h1": "Energie omrekenen",
+   "sub": "Energie omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>1 kcal = 4184 J · 1 kWh = 3.6 MJ. 1 kWh = 860 kcal.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "data-storage-converter": {
+   "title": "Opslag omrekenen | Toolingua",
+   "meta": "Opslag omrekenen gratis online. 1 TB = 931 GiB Direct resultaat, zonder registratie.",
+   "h1": "Opslag omrekenen",
+   "sub": "Opslag omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>1 GB = 1000 MB · 1 GiB = 1073.7 MB. 1 TB = 931 GiB.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "angle-converter": {
+   "title": "Hoek omrekenen | Toolingua",
+   "meta": "Hoek omrekenen gratis online. 180° = 3.14159 rad Direct resultaat, zonder registratie.",
+   "h1": "Hoek omrekenen",
+   "sub": "Hoek omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>radians = degrees × π ÷ 180. 180° = 3.14159 rad.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "dog-age-calculator": {
+   "title": "Hondenleeftijd calculator | Toolingua",
+   "meta": "Hondenleeftijd calculator gratis online. 6 dog years ≈ 44 human years Direct resultaat, zonder registratie.",
+   "h1": "Hondenleeftijd calculator",
+   "sub": "Hondenleeftijd calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>year 1 = 15, year 2 = +9, then +5/year. 6 dog years ≈ 44 human years.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "due-date-calculator": {
+   "title": "Uitgerekende datum calculator | Toolingua",
+   "meta": "Uitgerekende datum calculator gratis online. 40 weeks from last period Direct resultaat, zonder registratie.",
+   "h1": "Uitgerekende datum calculator",
+   "sub": "Uitgerekende datum calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>due date = LMP + 280 days. 40 weeks from last period.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "golden-ratio-calculator": {
+   "title": "Gulden snede calculator | Toolingua",
+   "meta": "Gulden snede calculator gratis online. 100 → 61.8 + 38.2 Direct resultaat, zonder registratie.",
+   "h1": "Gulden snede calculator",
+   "sub": "Gulden snede calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>a = total ÷ φ · b = total − a. 100 → 61.8 + 38.2.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "heat-index-calculator": {
+   "title": "Hitte-index en gevoelstemperatuur calculator | Toolingua",
+   "meta": "Hitte-index en gevoelstemperatuur calculator gratis online. 33°C + 70% RH ≈ 43°C feels-like Direct resultaat, zonder registratie.",
+   "h1": "Hitte-index en gevoelstemperatuur calculator",
+   "sub": "Hitte-index en gevoelstemperatuur calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>heat index: Rothfusz regression (NWS). 33°C + 70% RH ≈ 43°C feels-like.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "illuminance-converter": {
+   "title": "Verlichtingssterkte omrekenen | Toolingua",
+   "meta": "Verlichtingssterkte omrekenen gratis online. 500 lux = 46.5 fc Direct resultaat, zonder registratie.",
+   "h1": "Verlichtingssterkte omrekenen",
+   "sub": "Verlichtingssterkte omrekenen gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
   }
  }
 }

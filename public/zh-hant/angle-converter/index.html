@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>角度弧度換算 — 度/弧度/百分度 | Toolingua</title>
+<meta name="description" content="免費角度換算：180 度 = π 弧度 = 200 百分度。角度與弧度即時互換。" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="角度弧度換算 — 度/弧度/百分度 | Toolingua" />
+<meta property="og:description" content="免費角度換算：180 度 = π 弧度 = 200 百分度。角度與弧度即時互換。" />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/zh-hant/angle-converter/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/angle-converter/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/angle-converter/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/angle-converter/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/angle-converter/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/angle-converter/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/angle-converter/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/angle-converter/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/angle-converter/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/angle-converter/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/angle-converter/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/angle-converter/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/angle-converter/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/angle-converter/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/angle-converter/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/angle-converter/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/angle-converter/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/angle-converter/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "角度弧度換算 — 度/弧度/百分度", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "zh-Hant", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/zh-hant/angle-converter/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>角度弧度換算</h1>
+<p class="sub">角度、弧度與百分度互換。</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+</header>
+<section class="calc"><div class="grid"><label class="f"><span>Degrees (°)</span><input type="number" id="deg" value="180" step="any"></label><label class="f"><span>Radians (rad)</span><input type="number" id="rad" value="3.1416" step="any"></label></div><div class="result"><b id="out"></b></div></section>
+<section class="calc" lang="zh-Hant">
+<h2>角度與弧度</h2><p>一圈是 360 度或 2π 弧度，角度乘以 π/180 就是弧度：90° = π/2 ≈ 1.5708 rad，45° ≈ 0.7854 rad。弧度是數學與程式的自然單位，多數程式三角函數吃弧度，是常見 bug 來源。百分度（一圈 400）用於測量。</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">年齡計算器</a><a href="../aspect-ratio-calculator/">長寬比計算</a><a href="../aspect-ratio-calculator/">長寬比計算</a><a href="../bakers-percentage-calculator/">烘焙百分比計算器 — 含水量與麵團重量</a><a href="../bmi-calculator/">BMI 計算器</a><a href="../calorie-calculator/">熱量需求計算機</a><a href="../case-converter/">英文大小寫轉換器</a><a href="../celsius-to-fahrenheit-converter/">攝氏華氏換算</a><a href="../chinese-age-calculator/">虛歲實歲計算</a><a href="../chinese-zodiac-calculator/">我的生肖是什麼？</a><a href="../circle-calculator/">圓計算器</a><a href="../cm-to-inches-converter/">公分英吋換算</a><a href="../combination-permutation-calculator/">組合與排列計算器</a><a href="../compound-interest-calculator/">複利計算器（每月定存）</a><a href="../cup-to-grams/">杯換克換算器（依食材）</a><a href="../data-storage-converter/">數據儲存換算</a><a href="../data-storage-converter/">數據儲存換算</a><a href="../date-difference-calculator/">日期差計算機</a><a href="../discount-calculator/">折扣計算機</a><a href="../dividend-yield-calculator/">股息殖利率計算器 — 殖利率與年收入</a><a href="../dog-age-calculator/">狗年齡換算</a><a href="../dog-age-calculator/">狗年齡換算</a><a href="../due-date-calculator/">懷孕預產期計算</a><a href="../due-date-calculator/">懷孕預產期計算</a><a href="../electricity-cost-calculator/">電費計算機</a><a href="../energy-converter/">能量換算</a><a href="../energy-converter/">能量換算</a><a href="../fraction-calculator/">分數計算器</a><a href="../french-date-pronunciation/">法文日期唸法</a><a href="../french-number-converter/">法文數字轉換器（含發音）</a><a href="../french-verb-conjugator/">法文動詞變位</a><a href="../fuel-cost-calculator/">油耗油錢計算機</a><a href="../gcd-lcm-calculator/">最大公因數與最小公倍數計算器</a><a href="../golden-ratio-calculator/">黃金比例計算</a><a href="../golden-ratio-calculator/">黃金比例計算</a><a href="../heat-index-calculator/">熱指數與風寒指數計算</a><a href="../heat-index-calculator/">熱指數與風寒指數計算</a><a href="../herons-formula-calculator/">海龍公式計算器</a><a href="../horsepower-to-kw-converter/">馬力千瓦換算</a><a href="../horsepower-to-kw-converter/">馬力千瓦換算</a><a href="../illuminance-converter/">照度換算</a><a href="../illuminance-converter/">照度換算</a><a href="../julian-calendar-converter/">儒略曆轉換器</a><a href="../kelly-criterion-calculator/">凱利公式計算器 — 最佳下注比例</a><a href="../kg-to-lbs-converter/">公斤磅換算</a><a href="../liters-to-gallons-converter/">公升加侖換算</a><a href="../loan-calculator/">貸款計算器</a><a href="../lunar-calendar-converter/">國曆農曆轉換</a><a href="../miles-to-km-converter/">英里公里換算</a><a href="../number-to-words/">數字轉英文單字</a><a href="../oven-temperature-converter/">烤箱溫度換算器 — °C、°F 與 Gas Mark</a><a href="../password-generator/">密碼產生器</a><a href="../percentage-calculator/">百分比計算器</a><a href="../pressure-converter/">壓力單位換算</a><a href="../pressure-converter/">壓力單位換算</a><a href="../prime-number-checker/">質數檢查器</a><a href="../pythagorean-theorem-calculator/">畢氏定理計算器</a><a href="../quadratic-formula-calculator/">二次公式計算器</a><a href="../recipe-scaler/">食譜份量換算器 — 調整份數與食材量</a><a href="../ring-size-converter/">戒指尺寸換算</a><a href="../ring-size-converter/">戒指尺寸換算</a><a href="../roman-numeral-converter/">羅馬數字轉換器</a><a href="../sales-tax-tip-calculator/">各國稅率＋小費總價計算機</a><a href="../screen-ppi-calculator/">螢幕 PPI 計算</a><a href="../screen-ppi-calculator/">螢幕 PPI 計算</a><a href="../sequence-calculator/">數列計算器</a><a href="../shoe-size-converter/">鞋碼換算</a><a href="../shoe-size-converter/">鞋碼換算</a><a href="../speed-distance-time-calculator/">速度距離時間計算</a><a href="../speed-distance-time-calculator/">速度距離時間計算</a><a href="../sphere-calculator/">球體計算器</a><a href="../standard-deviation-calculator/">標準差計算器</a><a href="../stock-average-down-calculator/">股票攤平計算器 — 新平均成本</a><a href="../tcf-score-converter/">TCF 分數換算器 — 分數換 CEFR 等級</a><a href="../time-duration-converter/">時間長度換算</a><a href="../tip-calculator/">小費計算機</a><a href="../trapezoid-area-calculator/">梯形面積計算器</a><a href="../unit-converter/">單位換算器</a><a href="../word-counter/">字數計算器</a></nav>
+<footer><a href="../../">French Listening Practice</a> · <a href="../../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d’outils gratuits"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Weitere kostenlose Werkzeuge"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç"}};
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+const A=document.getElementById('deg'),B=document.getElementById('rad'),O=document.getElementById('out');function fmt(n){return isFinite(n)?String(Math.round(n*10000)/10000):'—';}function render(){const d=parseFloat(A.value);O.textContent=fmt(d)+'° = '+fmt(parseFloat(B.value))+' rad = '+fmt(d*200/180)+' gon';}A.addEventListener('input',()=>{const v=parseFloat(A.value);B.value=isFinite(v)?Math.round((v*Math.PI/180)*10000)/10000:'';render();});B.addEventListener('input',()=>{const v=parseFloat(B.value);A.value=isFinite(v)?Math.round((v*180/Math.PI)*10000)/10000:'';render();});window.__onLang=render;render();
+</script>
+<script>(function(){var CODE="zh-Hant",SLUG="angle-converter",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

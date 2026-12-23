@@ -576,6 +576,111 @@
    "h1": "Calculateur TVA, taxes et pourboire par pays",
    "sub": "Choisissez un pays pour charger son taux standard de TVA/TPS et un pourboire typique, saisissez le prix, indiquez si la taxe est incluse, et voyez taxe, pourboire et total.",
    "seo_html": "<h2>Comment ça marche</h2><p>Choisissez un pays pour charger son taux standard de TVA/TPS et un pourboire typique, saisissez le prix, indiquez si la taxe est incluse, et voyez taxe, pourboire et total. Le pourboire se calcule sur le sous-total hors taxe.</p><p>Aux États-Unis, pas de TVA nationale : chaque État fixe sa taxe et les villes ajoutent la leur ; au restaurant, 15 %, 18 % ou 20 % sont d’usage. Au Japon, pas de pourboire ; en France, le service est inclus.</p><p>Vente à l’étranger ? Les droits dépendent du produit : saisissez votre taux ; l’estimation applique la douane sur prix + livraison, puis la TVA de destination. Vérifiez code HS, seuils et immatriculation.</p>"
+  },
+  "shoe-size-converter": {
+   "title": "Convertisseur de pointures | Toolingua",
+   "meta": "Convertisseur de pointures gratuit en ligne. 27 cm ≈ US 9.6 (men) ≈ EU 42.8 Résultat instantané, sans inscription.",
+   "h1": "Convertisseur de pointures",
+   "sub": "Convertisseur de pointures gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>EU ≈ 1.5 × (foot cm + 1.5). 27 cm ≈ US 9.6 (men) ≈ EU 42.8.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "ring-size-converter": {
+   "title": "Convertisseur de taille de bague | Toolingua",
+   "meta": "Convertisseur de taille de bague gratuit en ligne. 54 mm = EU 54 ≈ US 7 ≈ UK N Résultat instantané, sans inscription.",
+   "h1": "Convertisseur de taille de bague",
+   "sub": "Convertisseur de taille de bague gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>EU size = inner circumference in mm. 54 mm = EU 54 ≈ US 7 ≈ UK N.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "screen-ppi-calculator": {
+   "title": "Calculateur PPI d’écran | Toolingua",
+   "meta": "Calculateur PPI d’écran gratuit en ligne. 27\" 2560×1440 ≈ 109 PPI Résultat instantané, sans inscription.",
+   "h1": "Calculateur PPI d’écran",
+   "sub": "Calculateur PPI d’écran gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>PPI = √(w² + h²) ÷ diagonal. 27&quot; 2560×1440 ≈ 109 PPI.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "aspect-ratio-calculator": {
+   "title": "Calculateur de ratio d’image | Toolingua",
+   "meta": "Calculateur de ratio d’image gratuit en ligne. 1920×1080 = 16:9 Résultat instantané, sans inscription.",
+   "h1": "Calculateur de ratio d’image",
+   "sub": "Calculateur de ratio d’image gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>ratio = width : height (simplified). 1920×1080 = 16:9.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "speed-distance-time-calculator": {
+   "title": "Calculateur vitesse distance temps | Toolingua",
+   "meta": "Calculateur vitesse distance temps gratuit en ligne. 300 km ÷ 60 km/h = 5 h Résultat instantané, sans inscription.",
+   "h1": "Calculateur vitesse distance temps",
+   "sub": "Calculateur vitesse distance temps gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>distance = speed × time. 300 km ÷ 60 km/h = 5 h.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "horsepower-to-kw-converter": {
+   "title": "Convertisseur chevaux en kW | Toolingua",
+   "meta": "Convertisseur chevaux en kW gratuit en ligne. 150 hp = 111.9 kW Résultat instantané, sans inscription.",
+   "h1": "Convertisseur chevaux en kW",
+   "sub": "Convertisseur chevaux en kW gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>1 hp = 0.7457 kW · 1 PS = 0.7355 kW. 150 hp = 111.9 kW.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "pressure-converter": {
+   "title": "Convertisseur de pression | Toolingua",
+   "meta": "Convertisseur de pression gratuit en ligne. 32 psi = 2.21 bar Résultat instantané, sans inscription.",
+   "h1": "Convertisseur de pression",
+   "sub": "Convertisseur de pression gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>1 bar = 14.5038 psi = 100 kPa. 32 psi = 2.21 bar.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "energy-converter": {
+   "title": "Convertisseur d’énergie | Toolingua",
+   "meta": "Convertisseur d’énergie gratuit en ligne. 1 kWh = 860 kcal Résultat instantané, sans inscription.",
+   "h1": "Convertisseur d’énergie",
+   "sub": "Convertisseur d’énergie gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>1 kcal = 4184 J · 1 kWh = 3.6 MJ. 1 kWh = 860 kcal.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "data-storage-converter": {
+   "title": "Convertisseur de stockage | Toolingua",
+   "meta": "Convertisseur de stockage gratuit en ligne. 1 TB = 931 GiB Résultat instantané, sans inscription.",
+   "h1": "Convertisseur de stockage",
+   "sub": "Convertisseur de stockage gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>1 GB = 1000 MB · 1 GiB = 1073.7 MB. 1 TB = 931 GiB.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "angle-converter": {
+   "title": "Convertisseur d’angles | Toolingua",
+   "meta": "Convertisseur d’angles gratuit en ligne. 180° = 3.14159 rad Résultat instantané, sans inscription.",
+   "h1": "Convertisseur d’angles",
+   "sub": "Convertisseur d’angles gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>radians = degrees × π ÷ 180. 180° = 3.14159 rad.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "dog-age-calculator": {
+   "title": "Calculateur d’âge du chien | Toolingua",
+   "meta": "Calculateur d’âge du chien gratuit en ligne. 6 dog years ≈ 44 human years Résultat instantané, sans inscription.",
+   "h1": "Calculateur d’âge du chien",
+   "sub": "Calculateur d’âge du chien gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>year 1 = 15, year 2 = +9, then +5/year. 6 dog years ≈ 44 human years.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "due-date-calculator": {
+   "title": "Calculateur de date d’accouchement | Toolingua",
+   "meta": "Calculateur de date d’accouchement gratuit en ligne. 40 weeks from last period Résultat instantané, sans inscription.",
+   "h1": "Calculateur de date d’accouchement",
+   "sub": "Calculateur de date d’accouchement gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>due date = LMP + 280 days. 40 weeks from last period.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "golden-ratio-calculator": {
+   "title": "Calculateur du nombre d’or | Toolingua",
+   "meta": "Calculateur du nombre d’or gratuit en ligne. 100 → 61.8 + 38.2 Résultat instantané, sans inscription.",
+   "h1": "Calculateur du nombre d’or",
+   "sub": "Calculateur du nombre d’or gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>a = total ÷ φ · b = total − a. 100 → 61.8 + 38.2.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "heat-index-calculator": {
+   "title": "Calculateur indice de chaleur et refroidissement éolien | Toolingua",
+   "meta": "Calculateur indice de chaleur et refroidissement éolien gratuit en ligne. 33°C + 70% RH ≈ 43°C feels-like Résultat instantané, sans inscription.",
+   "h1": "Calculateur indice de chaleur et refroidissement éolien",
+   "sub": "Calculateur indice de chaleur et refroidissement éolien gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>heat index: Rothfusz regression (NWS). 33°C + 70% RH ≈ 43°C feels-like.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "illuminance-converter": {
+   "title": "Convertisseur d’éclairement | Toolingua",
+   "meta": "Convertisseur d’éclairement gratuit en ligne. 500 lux = 46.5 fc Résultat instantané, sans inscription.",
+   "h1": "Convertisseur d’éclairement",
+   "sub": "Convertisseur d’éclairement gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
   }
  }
 }

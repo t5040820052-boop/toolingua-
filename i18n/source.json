@@ -356,6 +356,111 @@
    "h1": "Sales Tax, VAT & Tip Calculator by Country",
    "sub": "Pick a country to load its standard VAT, GST or consumption tax rate and a typical restaurant tip.",
    "seo_html": "<h2>How it works</h2><p>Pick a country to load its standard VAT, GST or consumption tax rate and a typical restaurant tip. Enter the price, choose whether tax is already included, and see the tax, tip and total instantly. Tip is calculated on the pre-tax subtotal.</p><p>In the US there is no national VAT: each state sets its own sales tax and cities add local tax, so the combined rate is what you usually pay. Restaurant tips of 15%, 18% or 20% are customary. In Japan tipping is not customary, and in France service is included in menu prices.</p><p>Selling abroad? Customs duty depends on the product category, so enter your duty rate; the estimate adds duty on price + shipping, then destination VAT/GST on top. Always confirm HS code, de minimis thresholds and registration rules before shipping.</p>"
+  },
+  "shoe-size-converter": {
+   "title": "Shoe Size Converter — US, UK, EU & CM | Toolingua",
+   "meta": "Free shoe size converter: 27 cm foot ≈ US 9.6 men / EU 42.8. Convert foot length to US, UK, EU sizes.",
+   "h1": "Shoe Size Converter",
+   "sub": "Foot length in cm to US, UK and EU shoe sizes, men and women.",
+   "seo_html": "<h2>Shoe sizes from foot length</h2><p>Measure your foot in centimeters standing up, heel to longest toe. A 27 cm foot is about US 9.6 / UK 9.1 / EU 42.8 for men; a 24 cm foot is about US 7.5 / UK 5.5 / EU 38 for women. Brands vary by up to half a size, and running shoes are usually bought 0.5–1 cm longer than the foot.</p>"
+  },
+  "ring-size-converter": {
+   "title": "Ring Size Converter — US, EU, UK & MM | Toolingua",
+   "meta": "Free ring size converter: 54 mm circumference = EU 54 ≈ US 7. Convert ring size between mm, US, EU and UK.",
+   "h1": "Ring Size Converter",
+   "sub": "Ring inner circumference in mm to US, EU and UK sizes.",
+   "seo_html": "<h2>Ring sizes explained</h2><p>The EU ring size is simply the inner circumference in millimeters: a 54 mm ring is EU 54, about US 7 and UK N. Each US size step adds about 2.55 mm of circumference. Measure an existing ring’s inner diameter and multiply by π, or wrap a strip of paper around the finger — measure in the evening when fingers are slightly larger.</p>"
+  },
+  "screen-ppi-calculator": {
+   "title": "Screen PPI Calculator — Pixels Per Inch | Toolingua",
+   "meta": "Free PPI calculator: a 27-inch 2560×1440 monitor has about 109 PPI. Calculate screen pixel density and dot pitch.",
+   "h1": "Screen PPI Calculator",
+   "sub": "Pixel density from diagonal size and resolution.",
+   "seo_html": "<h2>What PPI means</h2><p>Pixels per inch measures sharpness: divide the diagonal pixel count by the diagonal size in inches. A 27-inch 2560×1440 monitor gives about 109 PPI; a 6.1-inch 1170×2532 phone gives about 460 PPI, far beyond what the eye resolves at normal distance. Around 100–120 PPI is typical for desktop monitors, 200+ for laptops with scaling.</p>"
+  },
+  "aspect-ratio-calculator": {
+   "title": "Aspect Ratio Calculator — Resize Keeping Ratio | Toolingua",
+   "meta": "Free aspect ratio calculator: 1920×1080 = 16:9. Resize images and video keeping the same ratio.",
+   "h1": "Aspect Ratio Calculator",
+   "sub": "Simplify a ratio and resize width/height proportionally.",
+   "seo_html": "<h2>Common aspect ratios</h2><p>16:9 is standard video, 4:3 older TV and many photos, 3:2 most cameras, 1:1 square social posts, 9:16 vertical phone video, and 21:9 ultrawide cinema. To resize without distortion, multiply both sides by the same factor — this calculator finds the matching height for any new width.</p>"
+  },
+  "speed-distance-time-calculator": {
+   "title": "Speed Distance Time Calculator | Toolingua",
+   "meta": "Free speed distance time calculator: 300 km at 60 km/h takes 5 hours. Solve any of the three values.",
+   "h1": "Speed Distance Time Calculator",
+   "sub": "Solve speed, distance or time from the other two.",
+   "seo_html": "<h2>The speed-distance-time triangle</h2><p>Distance equals speed multiplied by time. Rearranged: time = distance ÷ speed, and speed = distance ÷ time. Driving 300 km at an average 60 km/h takes 5 hours; covering it in 4 hours needs a 75 km/h average. Remember average speed over a trip is total distance over total time, including stops.</p>"
+  },
+  "horsepower-to-kw-converter": {
+   "title": "Horsepower to kW Converter — hp, PS & Kilowatts | Toolingua",
+   "meta": "Free horsepower to kW converter: 150 hp = 111.9 kW. Convert hp, PS and kilowatts both ways.",
+   "h1": "Horsepower to kW Converter",
+   "sub": "Convert horsepower (hp and PS) to kilowatts and back.",
+   "seo_html": "<h2>hp vs PS vs kW</h2><p>Mechanical horsepower (hp, used in the US and UK) is 0.7457 kW. Metric horsepower (PS, used in Europe and Taiwan car specs) is slightly smaller at 0.7355 kW. So 150 hp = 111.9 kW ≈ 152 PS. Electric cars are usually rated directly in kW; divide by 0.7457 to get the hp figure for comparison.</p>"
+  },
+  "pressure-converter": {
+   "title": "Pressure Converter — psi, bar, kPa & atm | Toolingua",
+   "meta": "Free pressure converter: 32 psi = 2.21 bar = 220.6 kPa. Convert tire pressure and more between psi, bar, kPa, atm.",
+   "h1": "Pressure Converter",
+   "sub": "Convert psi, bar, kilopascals and atmospheres.",
+   "seo_html": "<h2>Tire pressure units</h2><p>Car tires are usually 30–35 psi, which is 2.1–2.4 bar or 207–241 kPa. One bar is 14.5038 psi and exactly 100 kPa; one atmosphere is 1.01325 bar or 14.696 psi. Bicycle tires run much higher, often 60–100 psi. Always inflate to the value on the door jamb sticker, not the tire sidewall maximum.</p>"
+  },
+  "energy-converter": {
+   "title": "Energy Converter — Calories, Joules & kWh | Toolingua",
+   "meta": "Free energy converter: 1 kcal = 4184 J, 1 kWh = 860 kcal. Convert calories, joules and kilowatt-hours.",
+   "h1": "Energy Converter",
+   "sub": "Convert kcal, joules and kilowatt-hours.",
+   "seo_html": "<h2>Food calories vs electrical energy</h2><p>One food calorie (kcal) is 4,184 joules. One kilowatt-hour of electricity is 3.6 megajoules, equal to about 860 kcal — roughly a large meal. A human eating 2,000 kcal a day runs on about 2.3 kWh of energy, an average power of under 100 watts, which is why exercise equipment “calorie” displays look so small next to a kettle.</p>"
+  },
+  "data-storage-converter": {
+   "title": "Data Storage Converter — MB, GB, TB & GiB | Toolingua",
+   "meta": "Free data storage converter: 1 TB = 1000 GB = 931 GiB. See why your drive shows less space than advertised.",
+   "h1": "Data Storage Converter",
+   "sub": "Convert MB, GB, TB and binary GiB/TiB.",
+   "seo_html": "<h2>Why a 1 TB drive shows 931 GB</h2><p>Drive makers use decimal units: 1 TB = 1,000 GB = 10¹² bytes. Operating systems often count in binary gibibytes: 1 GiB = 2³⁰ bytes ≈ 1.074 GB. So a 1 TB drive appears as about 931 GiB in Windows. Neither number is wrong; they are different units with confusingly similar names.</p>"
+  },
+  "angle-converter": {
+   "title": "Angle Converter — Degrees, Radians & Gradians | Toolingua",
+   "meta": "Free angle converter: 180 degrees = π radians = 200 gradians. Convert degrees to radians instantly.",
+   "h1": "Angle Converter",
+   "sub": "Convert degrees, radians and gradians.",
+   "seo_html": "<h2>Degrees vs radians</h2><p>A full circle is 360 degrees or 2π radians, so multiply degrees by π/180 to get radians: 90° = π/2 ≈ 1.5708 rad, 45° ≈ 0.7854 rad. Radians are the natural unit in mathematics and programming — most trig functions in code expect radians, a classic source of bugs. Gradians (400 per circle) appear in surveying.</p>"
+  },
+  "dog-age-calculator": {
+   "title": "Dog Age Calculator — Dog Years to Human Years | Toolingua",
+   "meta": "Free dog age calculator: a 6-year-old dog is about 44 in human years. Uses the AVMA 15-9-5 guideline.",
+   "h1": "Dog Age Calculator",
+   "sub": "Convert dog years to human years with the AVMA guideline.",
+   "seo_html": "<h2>Why “multiply by 7” is wrong</h2><p>Dogs mature fast: a 1-year-old dog is roughly a 15-year-old human, and a 2-year-old about 24. After that, each dog year adds about 5 human years, so a 6-year-old dog is around 44. The American Veterinary Medical Association guideline used here is an average — large breeds age faster than small ones.</p>"
+  },
+  "due-date-calculator": {
+   "title": "Due Date Calculator — Pregnancy Due Date from LMP | Toolingua",
+   "meta": "Free due date calculator: due date is 280 days (40 weeks) from the first day of the last period, with current week.",
+   "h1": "Due Date Calculator",
+   "sub": "Estimated due date 280 days from the last period.",
+   "seo_html": "<h2>How due dates are estimated</h2><p>The standard estimate adds 280 days (40 weeks) to the first day of the last menstrual period, assuming a 28-day cycle. Only about 5% of babies arrive on the exact date; delivery between weeks 37 and 42 is considered full term. Ultrasound dating in the first trimester is more accurate — treat this as a planning estimate, not medical advice.</p>"
+  },
+  "golden-ratio-calculator": {
+   "title": "Golden Ratio Calculator — φ = 1.618 Split | Toolingua",
+   "meta": "Free golden ratio calculator: split 100 into 61.8 and 38.2 with φ = 1.618. For design, art and layout.",
+   "h1": "Golden Ratio Calculator",
+   "sub": "Split a length into golden ratio parts.",
+   "seo_html": "<h2>The golden ratio φ</h2><p>φ ≈ 1.618 is the ratio where the whole to the larger part equals the larger part to the smaller. Splitting 100 gives 61.8 and 38.2. Designers use it for layout columns, logo proportions and typography scales; it also appears in the Fibonacci sequence, where consecutive ratios converge to φ.</p>"
+  },
+  "heat-index-calculator": {
+   "title": "Heat Index & Wind Chill Calculator — Feels Like | Toolingua",
+   "meta": "Free heat index calculator: 33°C at 70% humidity feels like about 43°C. Includes wind chill for cold weather.",
+   "h1": "Heat Index & Wind Chill Calculator",
+   "sub": "Feels-like temperature from heat, humidity and wind.",
+   "seo_html": "<h2>Why humidity makes heat dangerous</h2><p>Sweat cools you only if it evaporates. At 33°C with 70% humidity, the heat index is about 43°C — the danger zone for heat exhaustion during exercise. Wind chill works the other way: −5°C with a 30 km/h wind feels like about −13°C on exposed skin. Both indices assume shade and light clothing adjustments matter in real life.</p>"
+  },
+  "illuminance-converter": {
+   "title": "Illuminance Converter — Lux to Foot-Candles | Toolingua",
+   "meta": "Free illuminance converter: 500 lux = 46.5 foot-candles. Convert lux to foot-candles for office and studio lighting.",
+   "h1": "Illuminance Converter",
+   "sub": "Convert lux and foot-candles for lighting design.",
+   "seo_html": "<h2>How much light do you need?</h2><p>Typical targets: 100–200 lux for living rooms, 300–500 lux for offices and kitchens, 750–1000 lux for detailed work, and full daylight outdoors is 10,000–100,000 lux. One foot-candle (the US unit) equals 10.7639 lux, so a 50 fc office standard is about 538 lux.</p>"
   }
  },
  "ui_strings": [

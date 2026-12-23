@@ -576,6 +576,111 @@
    "h1": "Kalkulator PPN, Pajak & Tip per Negara",
    "sub": "Pilih negara untuk memuat tarif PPN/GST standar dan tip umum, masukkan harga, pilih sebelum/termasuk pajak, lalu lihat pajak, tip, dan total.",
    "seo_html": "<h2>Cara kerja</h2><p>Pilih negara untuk memuat tarif PPN/GST standar dan tip umum, masukkan harga, pilih sebelum/termasuk pajak, lalu lihat pajak, tip, dan total. Tip dihitung dari subtotal sebelum pajak.</p><p>AS tidak punya PPN nasional: tiap negara bagian dan kota menetapkan tarif, total gabungan yang biasanya dibayar. Tip restoran 15%, 18%, atau 20% adalah kebiasaan. Di Jepang tidak ada tip, di Prancis layanan sudah termasuk.</p><p>Menjual ke luar negeri? Bea tergantung kategori produk: masukkan tarif Anda; bea atas harga + ongkir, lalu PPN/GST tujuan. Periksa kode HS, batas bebas bea, dan pendaftaran.</p>"
+  },
+  "shoe-size-converter": {
+   "title": "Konverter ukuran sepatu | Toolingua",
+   "meta": "Konverter ukuran sepatu gratis online. 27 cm ≈ US 9.6 (men) ≈ EU 42.8 Hasil instan, tanpa daftar.",
+   "h1": "Konverter ukuran sepatu",
+   "sub": "Konverter ukuran sepatu: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>EU ≈ 1.5 × (foot cm + 1.5). 27 cm ≈ US 9.6 (men) ≈ EU 42.8.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "ring-size-converter": {
+   "title": "Konverter ukuran cincin | Toolingua",
+   "meta": "Konverter ukuran cincin gratis online. 54 mm = EU 54 ≈ US 7 ≈ UK N Hasil instan, tanpa daftar.",
+   "h1": "Konverter ukuran cincin",
+   "sub": "Konverter ukuran cincin: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>EU size = inner circumference in mm. 54 mm = EU 54 ≈ US 7 ≈ UK N.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "screen-ppi-calculator": {
+   "title": "Kalkulator PPI layar | Toolingua",
+   "meta": "Kalkulator PPI layar gratis online. 27\" 2560×1440 ≈ 109 PPI Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator PPI layar",
+   "sub": "Kalkulator PPI layar: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>PPI = √(w² + h²) ÷ diagonal. 27&quot; 2560×1440 ≈ 109 PPI.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "aspect-ratio-calculator": {
+   "title": "Kalkulator rasio aspek | Toolingua",
+   "meta": "Kalkulator rasio aspek gratis online. 1920×1080 = 16:9 Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator rasio aspek",
+   "sub": "Kalkulator rasio aspek: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>ratio = width : height (simplified). 1920×1080 = 16:9.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "speed-distance-time-calculator": {
+   "title": "Kalkulator kecepatan jarak waktu | Toolingua",
+   "meta": "Kalkulator kecepatan jarak waktu gratis online. 300 km ÷ 60 km/h = 5 h Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator kecepatan jarak waktu",
+   "sub": "Kalkulator kecepatan jarak waktu: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>distance = speed × time. 300 km ÷ 60 km/h = 5 h.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "horsepower-to-kw-converter": {
+   "title": "Konverter hp ke kW | Toolingua",
+   "meta": "Konverter hp ke kW gratis online. 150 hp = 111.9 kW Hasil instan, tanpa daftar.",
+   "h1": "Konverter hp ke kW",
+   "sub": "Konverter hp ke kW: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>1 hp = 0.7457 kW · 1 PS = 0.7355 kW. 150 hp = 111.9 kW.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "pressure-converter": {
+   "title": "Konverter tekanan | Toolingua",
+   "meta": "Konverter tekanan gratis online. 32 psi = 2.21 bar Hasil instan, tanpa daftar.",
+   "h1": "Konverter tekanan",
+   "sub": "Konverter tekanan: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>1 bar = 14.5038 psi = 100 kPa. 32 psi = 2.21 bar.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "energy-converter": {
+   "title": "Konverter energi | Toolingua",
+   "meta": "Konverter energi gratis online. 1 kWh = 860 kcal Hasil instan, tanpa daftar.",
+   "h1": "Konverter energi",
+   "sub": "Konverter energi: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>1 kcal = 4184 J · 1 kWh = 3.6 MJ. 1 kWh = 860 kcal.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "data-storage-converter": {
+   "title": "Konverter penyimpanan data | Toolingua",
+   "meta": "Konverter penyimpanan data gratis online. 1 TB = 931 GiB Hasil instan, tanpa daftar.",
+   "h1": "Konverter penyimpanan data",
+   "sub": "Konverter penyimpanan data: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>1 GB = 1000 MB · 1 GiB = 1073.7 MB. 1 TB = 931 GiB.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "angle-converter": {
+   "title": "Konverter sudut | Toolingua",
+   "meta": "Konverter sudut gratis online. 180° = 3.14159 rad Hasil instan, tanpa daftar.",
+   "h1": "Konverter sudut",
+   "sub": "Konverter sudut: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>radians = degrees × π ÷ 180. 180° = 3.14159 rad.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "dog-age-calculator": {
+   "title": "Kalkulator usia anjing | Toolingua",
+   "meta": "Kalkulator usia anjing gratis online. 6 dog years ≈ 44 human years Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator usia anjing",
+   "sub": "Kalkulator usia anjing: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>year 1 = 15, year 2 = +9, then +5/year. 6 dog years ≈ 44 human years.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "due-date-calculator": {
+   "title": "Kalkulator tanggal lahiran | Toolingua",
+   "meta": "Kalkulator tanggal lahiran gratis online. 40 weeks from last period Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator tanggal lahiran",
+   "sub": "Kalkulator tanggal lahiran: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>due date = LMP + 280 days. 40 weeks from last period.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "golden-ratio-calculator": {
+   "title": "Kalkulator rasio emas | Toolingua",
+   "meta": "Kalkulator rasio emas gratis online. 100 → 61.8 + 38.2 Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator rasio emas",
+   "sub": "Kalkulator rasio emas: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>a = total ÷ φ · b = total − a. 100 → 61.8 + 38.2.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "heat-index-calculator": {
+   "title": "Kalkulator indeks panas & wind chill | Toolingua",
+   "meta": "Kalkulator indeks panas & wind chill gratis online. 33°C + 70% RH ≈ 43°C feels-like Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator indeks panas & wind chill",
+   "sub": "Kalkulator indeks panas & wind chill: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>heat index: Rothfusz regression (NWS). 33°C + 70% RH ≈ 43°C feels-like.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "illuminance-converter": {
+   "title": "Konverter iluminansi | Toolingua",
+   "meta": "Konverter iluminansi gratis online. 500 lux = 46.5 fc Hasil instan, tanpa daftar.",
+   "h1": "Konverter iluminansi",
+   "sub": "Konverter iluminansi: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
   }
  }
 }

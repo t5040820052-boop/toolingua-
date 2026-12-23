@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Calculateur de ratio d’image | Toolingua</title>
+<meta name="description" content="Calculateur de ratio d’image gratuit en ligne. 1920×1080 = 16:9 Résultat instantané, sans inscription." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Calculateur de ratio d’image | Toolingua" />
+<meta property="og:description" content="Calculateur de ratio d’image gratuit en ligne. 1920×1080 = 16:9 Résultat instantané, sans inscription." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/fr/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/aspect-ratio-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/aspect-ratio-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculateur de ratio d’image", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "zh-Hant", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/fr/aspect-ratio-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Calculateur de ratio d’image</h1>
+<p class="sub">Calculateur de ratio d’image gratuit en ligne, résultat instantané, sans inscription.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+</header>
+<section class="calc"><div class="grid"><label class="f"><span data-i18n="width"></span><input type="number" id="arW" value="1920" step="any" ></label><label class="f"><span data-i18n="height"></span><input type="number" id="arH" value="1080" step="any" ></label><label class="f"><span data-i18n="newWidth"></span><input type="number" id="arNW" value="1280" step="any" ></label></div><div class="result"><b id="out"></b></div></section>
+<section class="calc" lang="fr">
+<h2>Comment ça marche</h2><p>ratio = width : height (simplified). 1920×1080 = 16:9.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Calculateur d&#x27;âge</a><a href="../angle-converter/">Convertisseur d’angles</a><a href="../angle-converter/">Convertisseur d’angles</a><a href="../bakers-percentage-calculator/">Calculateur du pourcentage du boulanger — hydratation et poids de pâte</a><a href="../bmi-calculator/">Calculateur d&#x27;IMC</a><a href="../calorie-calculator/">Calculateur de calories (BMR et TDEE)</a><a href="../case-converter/">Convertisseur de casse</a><a href="../celsius-to-fahrenheit-converter/">Convertisseur Celsius en Fahrenheit</a><a href="../chinese-age-calculator/">Âge chinois : 虛歲 et 實歲</a><a href="../chinese-zodiac-calculator/">Quel est mon signe astrologique chinois ?</a><a href="../circle-calculator/">Calculateur de cercle</a><a href="../cm-to-inches-converter/">Convertisseur cm en pouces</a><a href="../combination-permutation-calculator/">Calculateur de combinaisons et permutations</a><a href="../compound-interest-calculator/">Calculateur d&#x27;intérêts composés avec versements mensuels</a><a href="../cup-to-grams/">Convertisseur tasses en grammes par ingrédient</a><a href="../data-storage-converter/">Convertisseur de stockage</a><a href="../data-storage-converter/">Convertisseur de stockage</a><a href="../date-difference-calculator/">Calculateur de différence de dates</a><a href="../discount-calculator/">Calculateur de remise</a><a href="../dividend-yield-calculator/">Calculateur de rendement du dividende — rendement et revenu annuel</a><a href="../dog-age-calculator/">Calculateur d’âge du chien</a><a href="../dog-age-calculator/">Calculateur d’âge du chien</a><a href="../due-date-calculator/">Calculateur de date d’accouchement</a><a href="../due-date-calculator/">Calculateur de date d’accouchement</a><a href="../electricity-cost-calculator/">Calculateur de coût d’électricité</a><a href="../energy-converter/">Convertisseur d’énergie</a><a href="../energy-converter/">Convertisseur d’énergie</a><a href="../fraction-calculator/">Calculateur de fractions</a><a href="../french-date-pronunciation/">Prononciation des dates en français</a><a href="../french-number-converter/">Convertisseur de nombres en français avec prononciation</a><a href="../french-verb-conjugator/">Conjugueur de verbes français</a><a href="../fuel-cost-calculator/">Calculateur de coût de carburant</a><a href="../gcd-lcm-calculator/">Calculateur PGCD et PPCM</a><a href="../golden-ratio-calculator/">Calculateur du nombre d’or</a><a href="../golden-ratio-calculator/">Calculateur du nombre d’or</a><a href="../heat-index-calculator/">Calculateur indice de chaleur et refroidissement éolien</a><a href="../heat-index-calculator/">Calculateur indice de chaleur et refroidissement éolien</a><a href="../herons-formula-calculator/">Calculateur de la formule de Héron</a><a href="../horsepower-to-kw-converter/">Convertisseur chevaux en kW</a><a href="../horsepower-to-kw-converter/">Convertisseur chevaux en kW</a><a href="../illuminance-converter/">Convertisseur d’éclairement</a><a href="../illuminance-converter/">Convertisseur d’éclairement</a><a href="../julian-calendar-converter/">Convertisseur de calendrier julien</a><a href="../kelly-criterion-calculator/">Calculateur du critère de Kelly — taille de mise optimale</a><a href="../kg-to-lbs-converter/">Convertisseur kg en livres (lbs)</a><a href="../liters-to-gallons-converter/">Convertisseur litres en gallons</a><a href="../loan-calculator/">Calculateur de prêt</a><a href="../lunar-calendar-converter/">Calendrier lunaire chinois 國曆農曆轉換</a><a href="../miles-to-km-converter/">Convertisseur miles en km</a><a href="../number-to-words/">Convertisseur de nombres en lettres (anglais)</a><a href="../oven-temperature-converter/">Convertisseur de température de four — °C, °F et Gas Mark</a><a href="../password-generator/">Générateur de mots de passe</a><a href="../percentage-calculator/">Calculateur de pourcentages</a><a href="../pressure-converter/">Convertisseur de pression</a><a href="../pressure-converter/">Convertisseur de pression</a><a href="../prime-number-checker/">Vérificateur de nombres premiers</a><a href="../pythagorean-theorem-calculator/">Calculateur du théorème de Pythagore</a><a href="../quadratic-formula-calculator/">Calculateur d&#x27;équation quadratique</a><a href="../recipe-scaler/">Ajusteur de recette — portions et quantités d&#x27;ingrédients</a><a href="../ring-size-converter/">Convertisseur de taille de bague</a><a href="../ring-size-converter/">Convertisseur de taille de bague</a><a href="../roman-numeral-converter/">Convertisseur de chiffres romains</a><a href="../sales-tax-tip-calculator/">Calculateur TVA, taxes et pourboire par pays</a><a href="../screen-ppi-calculator/">Calculateur PPI d’écran</a><a href="../screen-ppi-calculator/">Calculateur PPI d’écran</a><a href="../sequence-calculator/">Calculateur de suites</a><a href="../shoe-size-converter/">Convertisseur de pointures</a><a href="../shoe-size-converter/">Convertisseur de pointures</a><a href="../speed-distance-time-calculator/">Calculateur vitesse distance temps</a><a href="../speed-distance-time-calculator/">Calculateur vitesse distance temps</a><a href="../sphere-calculator/">Calculateur de sphère</a><a href="../standard-deviation-calculator/">Calculateur d&#x27;écart type</a><a href="../stock-average-down-calculator/">Calculateur de prix moyen d&#x27;action — nouveau coût moyen</a><a href="../tcf-score-converter/">Convertisseur de score TCF — du score au niveau CEFR</a><a href="../time-duration-converter/">Convertisseur de durée</a><a href="../tip-calculator/">Calculateur de pourboire</a><a href="../trapezoid-area-calculator/">Calculateur d&#x27;aire de trapèze</a><a href="../unit-converter/">Convertisseur d&#x27;unités</a><a href="../word-counter/">Compteur de mots</a></nav>
+<footer><a href="../../">French Listening Practice</a> · <a href="../../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "height": "Height", "newWidth": "New width", "width": "Width"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "height": "高度", "newWidth": "新寬度", "width": "寬度"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d’outils gratuits", "height": "Hauteur", "newWidth": "Nouvelle largeur", "width": "Largeur"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Weitere kostenlose Werkzeuge", "height": "Höhe", "newWidth": "Neue Breite", "width": "Breite"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "height": "Alto", "newWidth": "Nuevo ancho", "width": "Ancho"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "height": "Altura", "newWidth": "Nova largura", "width": "Largura"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "height": "Altezza", "newWidth": "Nuova larghezza", "width": "Larghezza"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "height": "Hoogte", "newWidth": "Nieuwe breedte", "width": "Breedte"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "height": "高さ", "newWidth": "新しい幅", "width": "幅"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "height": "높이", "newWidth": "새 너비", "width": "너비"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "height": "高度", "newWidth": "新宽度", "width": "宽度"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "height": "الارتفاع", "newWidth": "العرض الجديد", "width": "العرض"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "height": "ऊंचाई", "newWidth": "नई चौड़ाई", "width": "चौड़ाई"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "height": "Высота", "newWidth": "Новая ширина", "width": "Ширина"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "height": "Tinggi", "newWidth": "Lebar baru", "width": "Lebar"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "height": "Yükseklik", "newWidth": "Yeni genişlik", "width": "Genişlik"}};
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+const O=document.getElementById('out');function gcd(a,b){return b?gcd(b,a%b):a;}function fmt(n){return isFinite(n)?String(Math.round(n*100)/100):'—';}function render(){const w=parseFloat(arW.value),h=parseFloat(arH.value),nw=parseFloat(arNW.value);const g=gcd(Math.round(w),Math.round(h))||1;O.textContent=fmt(w)+':'+fmt(h)+' = '+(Math.round(w)/g)+':'+(Math.round(h)/g)+' ('+fmt(w/h)+':1) · new height '+fmt(nw*h/w);}['arW','arH','arNW'].forEach(id=>document.getElementById(id).addEventListener('input',render));window.__onLang=render;render();
+</script>
+<script>(function(){var CODE="fr",SLUG="aspect-ratio-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

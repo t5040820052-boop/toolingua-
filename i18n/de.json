@@ -576,6 +576,111 @@
    "h1": "Mehrwertsteuer-, Verkaufssteuer- & Trinkgeld-Rechner nach Land",
    "sub": "Land wählen, Standardsatz und übliches Trinkgeld laden, Preis eingeben, mit/ohne Steuer wählen und Steuer, Trinkgeld und Gesamt sehen.",
    "seo_html": "<h2>So funktioniert es</h2><p>Land wählen, Standardsatz und übliches Trinkgeld laden, Preis eingeben, mit/ohne Steuer wählen und Steuer, Trinkgeld und Gesamt sehen. Trinkgeld auf die Nettosumme.</p><p>In den USA gibt es keine nationale MwSt.: Staaten und Städte setzen eigene Sätze; im Restaurant sind 15 %, 18 % oder 20 % üblich. In Japan kein Trinkgeld, in Frankreich Service inklusive.</p><p>Verkauf ins Ausland? Zoll hängt von der Ware ab: Satz eingeben; Schätzung: Zoll auf Preis + Versand, dann MwSt. des Ziellands. HS-Code, Freigrenzen und Registrierung prüfen.</p>"
+  },
+  "shoe-size-converter": {
+   "title": "Schuhgrößen-Umrechner | Toolingua",
+   "meta": "Schuhgrößen-Umrechner kostenlos online. 27 cm ≈ US 9.6 (men) ≈ EU 42.8 Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Schuhgrößen-Umrechner",
+   "sub": "Schuhgrößen-Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>EU ≈ 1.5 × (foot cm + 1.5). 27 cm ≈ US 9.6 (men) ≈ EU 42.8.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "ring-size-converter": {
+   "title": "Ringgrößen-Umrechner | Toolingua",
+   "meta": "Ringgrößen-Umrechner kostenlos online. 54 mm = EU 54 ≈ US 7 ≈ UK N Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Ringgrößen-Umrechner",
+   "sub": "Ringgrößen-Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>EU size = inner circumference in mm. 54 mm = EU 54 ≈ US 7 ≈ UK N.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "screen-ppi-calculator": {
+   "title": "Bildschirm-PPI-Rechner | Toolingua",
+   "meta": "Bildschirm-PPI-Rechner kostenlos online. 27\" 2560×1440 ≈ 109 PPI Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Bildschirm-PPI-Rechner",
+   "sub": "Bildschirm-PPI-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>PPI = √(w² + h²) ÷ diagonal. 27&quot; 2560×1440 ≈ 109 PPI.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "aspect-ratio-calculator": {
+   "title": "Seitenverhältnis-Rechner | Toolingua",
+   "meta": "Seitenverhältnis-Rechner kostenlos online. 1920×1080 = 16:9 Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Seitenverhältnis-Rechner",
+   "sub": "Seitenverhältnis-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>ratio = width : height (simplified). 1920×1080 = 16:9.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "speed-distance-time-calculator": {
+   "title": "Geschwindigkeit-Weg-Zeit-Rechner | Toolingua",
+   "meta": "Geschwindigkeit-Weg-Zeit-Rechner kostenlos online. 300 km ÷ 60 km/h = 5 h Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Geschwindigkeit-Weg-Zeit-Rechner",
+   "sub": "Geschwindigkeit-Weg-Zeit-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>distance = speed × time. 300 km ÷ 60 km/h = 5 h.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "horsepower-to-kw-converter": {
+   "title": "PS in kW Umrechner | Toolingua",
+   "meta": "PS in kW Umrechner kostenlos online. 150 hp = 111.9 kW Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "PS in kW Umrechner",
+   "sub": "PS in kW Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>1 hp = 0.7457 kW · 1 PS = 0.7355 kW. 150 hp = 111.9 kW.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "pressure-converter": {
+   "title": "Druck-Umrechner | Toolingua",
+   "meta": "Druck-Umrechner kostenlos online. 32 psi = 2.21 bar Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Druck-Umrechner",
+   "sub": "Druck-Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>1 bar = 14.5038 psi = 100 kPa. 32 psi = 2.21 bar.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "energy-converter": {
+   "title": "Energie-Umrechner | Toolingua",
+   "meta": "Energie-Umrechner kostenlos online. 1 kWh = 860 kcal Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Energie-Umrechner",
+   "sub": "Energie-Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>1 kcal = 4184 J · 1 kWh = 3.6 MJ. 1 kWh = 860 kcal.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "data-storage-converter": {
+   "title": "Datenspeicher-Umrechner | Toolingua",
+   "meta": "Datenspeicher-Umrechner kostenlos online. 1 TB = 931 GiB Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Datenspeicher-Umrechner",
+   "sub": "Datenspeicher-Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>1 GB = 1000 MB · 1 GiB = 1073.7 MB. 1 TB = 931 GiB.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "angle-converter": {
+   "title": "Winkel-Umrechner | Toolingua",
+   "meta": "Winkel-Umrechner kostenlos online. 180° = 3.14159 rad Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Winkel-Umrechner",
+   "sub": "Winkel-Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>radians = degrees × π ÷ 180. 180° = 3.14159 rad.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "dog-age-calculator": {
+   "title": "Hundealter-Rechner | Toolingua",
+   "meta": "Hundealter-Rechner kostenlos online. 6 dog years ≈ 44 human years Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Hundealter-Rechner",
+   "sub": "Hundealter-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>year 1 = 15, year 2 = +9, then +5/year. 6 dog years ≈ 44 human years.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "due-date-calculator": {
+   "title": "Geburtstermin-Rechner | Toolingua",
+   "meta": "Geburtstermin-Rechner kostenlos online. 40 weeks from last period Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Geburtstermin-Rechner",
+   "sub": "Geburtstermin-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>due date = LMP + 280 days. 40 weeks from last period.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "golden-ratio-calculator": {
+   "title": "Goldener-Schnitt-Rechner | Toolingua",
+   "meta": "Goldener-Schnitt-Rechner kostenlos online. 100 → 61.8 + 38.2 Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Goldener-Schnitt-Rechner",
+   "sub": "Goldener-Schnitt-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>a = total ÷ φ · b = total − a. 100 → 61.8 + 38.2.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "heat-index-calculator": {
+   "title": "Hitzeindex- und Windchill-Rechner | Toolingua",
+   "meta": "Hitzeindex- und Windchill-Rechner kostenlos online. 33°C + 70% RH ≈ 43°C feels-like Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Hitzeindex- und Windchill-Rechner",
+   "sub": "Hitzeindex- und Windchill-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>heat index: Rothfusz regression (NWS). 33°C + 70% RH ≈ 43°C feels-like.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "illuminance-converter": {
+   "title": "Beleuchtungsstärke-Umrechner | Toolingua",
+   "meta": "Beleuchtungsstärke-Umrechner kostenlos online. 500 lux = 46.5 fc Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Beleuchtungsstärke-Umrechner",
+   "sub": "Beleuchtungsstärke-Umrechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>1 foot-candle = 10.7639 lux. 500 lux = 46.5 fc.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
   }
  }
 }
