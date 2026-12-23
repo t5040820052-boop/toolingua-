@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Kalorienrechner (BMR &amp; TDEE) | Toolingua</title>
+<meta name="description" content="Kalorienrechner (BMR &amp; TDEE) kostenlos online. TDEE = BMR × activity factor Sofortiges Ergebnis, ohne Anmeldung." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Kalorienrechner (BMR &amp; TDEE) | Toolingua" />
+<meta property="og:description" content="Kalorienrechner (BMR &amp; TDEE) kostenlos online. TDEE = BMR × activity factor Sofortiges Ergebnis, ohne Anmeldung." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/de/calorie-calculator/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/calorie-calculator/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/calorie-calculator/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/calorie-calculator/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/calorie-calculator/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/calorie-calculator/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/calorie-calculator/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/calorie-calculator/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/calorie-calculator/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/calorie-calculator/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/calorie-calculator/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/calorie-calculator/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/calorie-calculator/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/calorie-calculator/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/calorie-calculator/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/calorie-calculator/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/calorie-calculator/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/calorie-calculator/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kalorienrechner (BMR & TDEE)", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "zh-Hant", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/de/calorie-calculator/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style></head>
+<body>
+<div class="wrap">
+<header>
+<h1>Kalorienrechner (BMR &amp; TDEE)</h1>
+<p class="sub">Kalorienrechner (BMR &amp; TDEE) kostenlos online, sofortiges Ergebnis, ohne Anmeldung.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+</header>
+<section class="calc"><div class="grid"><label class="f"><span data-i18n="sex"></span><select id="calSex"><option value="m" data-i18n="male"></option><option value="f" data-i18n="female"></option></select></label><label class="f"><span data-i18n="age"></span><input type="number" id="calAge" value="30" step="any" ></label><label class="f"><span data-i18n="weightKg"></span><input type="number" id="calKg" value="70" step="any" ></label><label class="f"><span data-i18n="heightCm"></span><input type="number" id="calCm" value="170" step="any" ></label><label class="f"><span data-i18n="activity"></span><select id="calAct"><option value="1.2" data-i18n="act1"></option><option value="1.375" data-i18n="act2"></option><option value="1.55" selected data-i18n="act3"></option><option value="1.725" data-i18n="act4"></option><option value="1.9" data-i18n="act5"></option></select></label></div><div class="result"><b id="out"></b></div></section>
+<section class="calc" lang="de">
+<h2>So funktioniert es</h2><p>BMR (men) = 10×kg + 6.25×cm − 5×age + 5. TDEE = BMR × activity factor.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Altersrechner</a><a href="../bakers-percentage-calculator/">Bäckerprozent-Rechner — Hydration &amp; Teiggewicht</a><a href="../bmi-calculator/">BMI-Rechner</a><a href="../case-converter/">Schreibweisen-Umrechner</a><a href="../celsius-to-fahrenheit-converter/">Celsius in Fahrenheit Umrechner</a><a href="../celsius-to-fahrenheit-converter/">Celsius in Fahrenheit Umrechner</a><a href="../chinese-age-calculator/">Chinesisches Alter berechnen</a><a href="../chinese-zodiac-calculator/">Was ist mein chinesisches Sternzeichen?</a><a href="../circle-calculator/">Kreisrechner</a><a href="../cm-to-inches-converter/">cm in Zoll Umrechner</a><a href="../cm-to-inches-converter/">cm in Zoll Umrechner</a><a href="../combination-permutation-calculator/">Kombinationen &amp; Permutationen Rechner</a><a href="../compound-interest-calculator/">Zinseszins-Rechner mit monatlichen Beiträgen</a><a href="../cup-to-grams/">Cup in Gramm Umrechner nach Zutat</a><a href="../date-difference-calculator/">Datumsdifferenz-Rechner</a><a href="../date-difference-calculator/">Datumsdifferenz-Rechner</a><a href="../discount-calculator/">Rabattrechner</a><a href="../discount-calculator/">Rabattrechner</a><a href="../dividend-yield-calculator/">Dividendenrendite-Rechner — Rendite &amp; Jahreseinkommen</a><a href="../electricity-cost-calculator/">Stromkostenrechner</a><a href="../electricity-cost-calculator/">Stromkostenrechner</a><a href="../fraction-calculator/">Bruchrechner</a><a href="../french-date-pronunciation/">Französisches Datum aussprechen</a><a href="../french-number-converter/">Französische Zahlen Umrechner mit Aussprache</a><a href="../french-verb-conjugator/">Französische Verben konjugieren</a><a href="../fuel-cost-calculator/">Spritkostenrechner</a><a href="../fuel-cost-calculator/">Spritkostenrechner</a><a href="../gcd-lcm-calculator/">ggT &amp; kgV Rechner</a><a href="../herons-formula-calculator/">Satz des Heron Rechner</a><a href="../julian-calendar-converter/">Julianischer Kalender Umrechner</a><a href="../kelly-criterion-calculator/">Kelly-Kriterium Rechner — Optimale Einsatzgröße</a><a href="../kg-to-lbs-converter/">kg in lbs Umrechner</a><a href="../kg-to-lbs-converter/">kg in lbs Umrechner</a><a href="../liters-to-gallons-converter/">Liter in Gallonen Umrechner</a><a href="../liters-to-gallons-converter/">Liter in Gallonen Umrechner</a><a href="../loan-calculator/">Kreditrechner</a><a href="../lunar-calendar-converter/">Mondkalender Umrechner</a><a href="../miles-to-km-converter/">Meilen in km Umrechner</a><a href="../miles-to-km-converter/">Meilen in km Umrechner</a><a href="../number-to-words/">Zahl in Worte Umrechner</a><a href="../oven-temperature-converter/">Backofentemperatur Umrechner — °C, °F &amp; Gas Mark</a><a href="../password-generator/">Passwort-Generator</a><a href="../percentage-calculator/">Prozentrechner</a><a href="../prime-number-checker/">Primzahlprüfer</a><a href="../pythagorean-theorem-calculator/">Satz des Pythagoras Rechner</a><a href="../quadratic-formula-calculator/">Quadratische Formel Rechner</a><a href="../recipe-scaler/">Rezept-Skalierer — Portionen &amp; Zutatenmengen anpassen</a><a href="../roman-numeral-converter/">Römische Zahlen Umrechner</a><a href="../sequence-calculator/">Folgen-Rechner</a><a href="../sphere-calculator/">Kugelrechner</a><a href="../standard-deviation-calculator/">Standardabweichung Rechner</a><a href="../stock-average-down-calculator/">Aktien-Nachkauf Rechner — Neuer Durchschnittskurs</a><a href="../tcf-score-converter/">TCF-Punkte Umrechner — Punktzahl zu CEFR-Niveau</a><a href="../time-duration-converter/">Zeitdauer-Umrechner</a><a href="../time-duration-converter/">Zeitdauer-Umrechner</a><a href="../tip-calculator/">Trinkgeldrechner</a><a href="../tip-calculator/">Trinkgeldrechner</a><a href="../trapezoid-area-calculator/">Trapezfläche Rechner</a><a href="../unit-converter/">Einheiten-Umrechner</a><a href="../word-counter/">Wortzähler</a></nav>
+<footer><a href="../../">French Listening Practice</a> · <a href="../../calculators.html">All Calculators</a> · <a href="../../privacy.html">Privacy</a> · <a href="../../about.html">About</a></footer>
+</div>
+<script>
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "act1": "Sedentary (desk job)", "act2": "Light (1–3 days/week)", "act3": "Moderate (3–5 days/week)", "act4": "Active (6–7 days/week)", "act5": "Athlete / physical job", "activity": "Activity level", "age": "Age (years)", "female": "Female", "heightCm": "Height (cm)", "male": "Male", "sex": "Sex", "weightKg": "Weight (kg)"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "act1": "久坐（辦公室）", "act2": "輕度（每週 1–3 天）", "act3": "中度（每週 3–5 天）", "act4": "高度（每週 6–7 天）", "act5": "運動員／體力工作", "activity": "活動量", "age": "年齡（歲）", "female": "女", "heightCm": "身高（公分）", "male": "男", "sex": "性別", "weightKg": "體重（公斤）"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d’outils gratuits", "act1": "Sédentaire", "act2": "Léger (1–3 j/sem)", "act3": "Modéré (3–5 j/sem)", "act4": "Actif (6–7 j/sem)", "act5": "Athlète / travail physique", "activity": "Niveau d’activité", "age": "Âge (ans)", "female": "Femme", "heightCm": "Taille (cm)", "male": "Homme", "sex": "Sexe", "weightKg": "Poids (kg)"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Weitere kostenlose Werkzeuge", "act1": "Sitzend", "act2": "Leicht (1–3 Tage/Woche)", "act3": "Mäßig (3–5 Tage/Woche)", "act4": "Aktiv (6–7 Tage/Woche)", "act5": "Sportler / körperliche Arbeit", "activity": "Aktivitätslevel", "age": "Alter (Jahre)", "female": "Frau", "heightCm": "Größe (cm)", "male": "Mann", "sex": "Geschlecht", "weightKg": "Gewicht (kg)"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "act1": "Sedentario", "act2": "Ligero (1–3 días/sem)", "act3": "Moderado (3–5 días/sem)", "act4": "Activo (6–7 días/sem)", "act5": "Atleta / trabajo físico", "activity": "Nivel de actividad", "age": "Edad (años)", "female": "Mujer", "heightCm": "Altura (cm)", "male": "Hombre", "sex": "Sexo", "weightKg": "Peso (kg)"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "act1": "Sedentário", "act2": "Leve (1–3 dias/sem)", "act3": "Moderado (3–5 dias/sem)", "act4": "Ativo (6–7 dias/sem)", "act5": "Atleta / trabalho físico", "activity": "Nível de atividade", "age": "Idade (anos)", "female": "Mulher", "heightCm": "Altura (cm)", "male": "Homem", "sex": "Sexo", "weightKg": "Peso (kg)"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "act1": "Sedentario", "act2": "Leggero (1–3 giorni/sett)", "act3": "Moderato (3–5 giorni/sett)", "act4": "Attivo (6–7 giorni/sett)", "act5": "Atleta / lavoro fisico", "activity": "Livello di attività", "age": "Età (anni)", "female": "Donna", "heightCm": "Altezza (cm)", "male": "Uomo", "sex": "Sesso", "weightKg": "Peso (kg)"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "act1": "Zittend", "act2": "Licht (1–3 dagen/week)", "act3": "Matig (3–5 dagen/week)", "act4": "Actief (6–7 dagen/week)", "act5": "Atleet / fysiek werk", "activity": "Activiteitsniveau", "age": "Leeftijd (jaar)", "female": "Vrouw", "heightCm": "Lengte (cm)", "male": "Man", "sex": "Geslacht", "weightKg": "Gewicht (kg)"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "act1": "座り仕事中心", "act2": "軽い（週1–3日）", "act3": "中程度（週3–5日）", "act4": "活発（週6–7日）", "act5": "アスリート／肉体労働", "activity": "活動レベル", "age": "年齢（歳）", "female": "女性", "heightCm": "身長（cm）", "male": "男性", "sex": "性別", "weightKg": "体重（kg）"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "act1": "앉아서 일함", "act2": "가벼움(주 1–3일)", "act3": "보통(주 3–5일)", "act4": "활동적(주 6–7일)", "act5": "운동선수/육체노동", "activity": "활동 수준", "age": "나이(세)", "female": "여성", "heightCm": "키(cm)", "male": "남성", "sex": "성별", "weightKg": "체중(kg)"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "act1": "久坐（办公室）", "act2": "轻度（每周 1–3 天）", "act3": "中度（每周 3–5 天）", "act4": "高度（每周 6–7 天）", "act5": "运动员／体力工作", "activity": "活动量", "age": "年龄（岁）", "female": "女", "heightCm": "身高（厘米）", "male": "男", "sex": "性别", "weightKg": "体重（公斤）"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "act1": "قليل الحركة", "act2": "خفيف (1–3 أيام/أسبوع)", "act3": "متوسط (3–5 أيام/أسبوع)", "act4": "نشط (6–7 أيام/أسبوع)", "act5": "رياضي / عمل بدني", "activity": "مستوى النشاط", "age": "العمر (سنوات)", "female": "أنثى", "heightCm": "الطول (سم)", "male": "ذكر", "sex": "الجنس", "weightKg": "الوزن (كجم)"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "act1": "बैठा हुआ काम", "act2": "हल्का (1–3 दिन/सप्ताह)", "act3": "मध्यम (3–5 दिन/सप्ताह)", "act4": "सक्रिय (6–7 दिन/सप्ताह)", "act5": "खिलाड़ी / शारीरिक काम", "activity": "गतिविधि स्तर", "age": "आयु (वर्ष)", "female": "महिला", "heightCm": "ऊंचाई (सेमी)", "male": "पुरुष", "sex": "लिंग", "weightKg": "वजन (किग्रा)"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "act1": "Малоподвижный", "act2": "Лёгкий (1–3 дня/нед)", "act3": "Умеренный (3–5 дней/нед)", "act4": "Активный (6–7 дней/нед)", "act5": "Спортсмен / физическая работа", "activity": "Уровень активности", "age": "Возраст (лет)", "female": "Женщина", "heightCm": "Рост (см)", "male": "Мужчина", "sex": "Пол", "weightKg": "Вес (кг)"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "act1": "Duduk terus", "act2": "Ringan (1–3 hari/minggu)", "act3": "Sedang (3–5 hari/minggu)", "act4": "Aktif (6–7 hari/minggu)", "act5": "Atlet / kerja fisik", "activity": "Tingkat aktivitas", "age": "Usia (tahun)", "female": "Wanita", "heightCm": "Tinggi (cm)", "male": "Pria", "sex": "Jenis kelamin", "weightKg": "Berat (kg)"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "act1": "Hareketsiz", "act2": "Hafif (haftada 1–3 gün)", "act3": "Orta (haftada 3–5 gün)", "act4": "Aktif (haftada 6–7 gün)", "act5": "Sporcu / fiziksel iş", "activity": "Aktivite düzeyi", "age": "Yaş (yıl)", "female": "Kadın", "heightCm": "Boy (cm)", "male": "Erkek", "sex": "Cinsiyet", "weightKg": "Kilo (kg)"}};
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+const O=document.getElementById('out');function render(){const kg=parseFloat(calKg.value),cm=parseFloat(calCm.value),age=parseFloat(calAge.value);let bmr=10*kg+6.25*cm-5*age+(calSex.value==='m'?5:-161);const tdee=bmr*parseFloat(calAct.value);O.textContent='BMR '+Math.round(bmr)+' kcal · TDEE '+Math.round(tdee)+' kcal · −500 → '+Math.round(tdee-500)+' · +300 → '+Math.round(tdee+300);}['calSex','calAge','calKg','calCm','calAct'].forEach(id=>document.getElementById(id).addEventListener('input',render));window.__onLang=render;render();
+</script>
+<script>(function(){var CODE="de",SLUG="calorie-calculator",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+</body>
+</html>

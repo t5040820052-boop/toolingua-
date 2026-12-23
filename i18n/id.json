@@ -485,6 +485,90 @@
    "h1": "Penghitung Kata",
    "sub": "Tempel teks dan hitung kata, karakter, dan waktu membaca.",
    "seo_html": "<h2>Apa yang diukur penghitung kata ini</h2><p>Tempel teks apa pun dan Anda seketika mendapatkan jumlah kata, jumlah karakter dengan dan tanpa spasi, jumlah kalimat dan paragraf, dan perkiraan waktu membaca sekitar 200 kata per menit. Semuanya berjalan di browser — teks Anda tidak pernah diunggah.</p><h3>Cara kata dihitung</h3><p>Bahasa Inggris dan bahasa berpisah spasi lain dihitung berdasarkan batas kata, jadi <em>don’t</em> dan <em>well-known</em> masing-masing dihitung satu kata. Karakter Tionghoa, Jepang, dan Korea tidak memiliki spasi, jadi setiap karakter dihitung satu kata, yang sesuai cara esai dan ujian dalam bahasa itu biasanya diukur. Teks campuran ditangani dengan benar.</p><h3>Batas khas</h3><p>Unggahan sosial, abstrak, surat lamaran, dan esai ujian semuanya memberlakukan batas. Jumlah karakter tanpa spasi adalah metrik yang digunakan banyak universitas dan penerbit Asia, sedangkan tugas bahasa Inggris biasanya menentukan kata.</p>"
+  },
+  "cm-to-inches-converter": {
+   "title": "Konverter cm ke inci | Toolingua",
+   "meta": "Konverter cm ke inci gratis online. 100 cm = 39.37 in Hasil instan, tanpa daftar.",
+   "h1": "Konverter cm ke inci",
+   "sub": "Konverter cm ke inci: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>inches = cm ÷ 2.54. 100 cm = 39.37 in.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "kg-to-lbs-converter": {
+   "title": "Konverter kg ke lbs | Toolingua",
+   "meta": "Konverter kg ke lbs gratis online. 70 kg = 154.32 lbs Hasil instan, tanpa daftar.",
+   "h1": "Konverter kg ke lbs",
+   "sub": "Konverter kg ke lbs: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>lbs = kg × 2.20462. 70 kg = 154.32 lbs.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "miles-to-km-converter": {
+   "title": "Konverter mil ke km | Toolingua",
+   "meta": "Konverter mil ke km gratis online. 60 miles = 96.56 km Hasil instan, tanpa daftar.",
+   "h1": "Konverter mil ke km",
+   "sub": "Konverter mil ke km: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>km = miles × 1.60934. 60 miles = 96.56 km.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "liters-to-gallons-converter": {
+   "title": "Konverter liter ke galon | Toolingua",
+   "meta": "Konverter liter ke galon gratis online. 10 L = 2.64 US gal Hasil instan, tanpa daftar.",
+   "h1": "Konverter liter ke galon",
+   "sub": "Konverter liter ke galon: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>US gallons = liters ÷ 3.78541. 10 L = 2.64 US gal.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "celsius-to-fahrenheit-converter": {
+   "title": "Konverter Celsius ke Fahrenheit | Toolingua",
+   "meta": "Konverter Celsius ke Fahrenheit gratis online. 0°C = 32°F · 37°C = 98.6°F Hasil instan, tanpa daftar.",
+   "h1": "Konverter Celsius ke Fahrenheit",
+   "sub": "Konverter Celsius ke Fahrenheit: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>°F = °C × 9/5 + 32. 0°C = 32°F · 37°C = 98.6°F.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "tip-calculator": {
+   "title": "Kalkulator tip | Toolingua",
+   "meta": "Kalkulator tip gratis online. 80 + 15% tip ÷ 4 people = 23 each Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator tip",
+   "sub": "Kalkulator tip: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>tip = bill × tip% ÷ 100. 80 + 15% tip ÷ 4 people = 23 each.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "discount-calculator": {
+   "title": "Kalkulator diskon | Toolingua",
+   "meta": "Kalkulator diskon gratis online. 120 − 25% + 8% tax = 97.2 Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator diskon",
+   "sub": "Kalkulator diskon: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>final = price × (1 − discount%) × (1 + tax%). 120 − 25% + 8% tax = 97.2.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "date-difference-calculator": {
+   "title": "Kalkulator selisih tanggal | Toolingua",
+   "meta": "Kalkulator selisih tanggal gratis online. 2026-01-01 → 2026-12-31 = 364 days Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator selisih tanggal",
+   "sub": "Kalkulator selisih tanggal: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>days = end date − start date. 2026-01-01 → 2026-12-31 = 364 days.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "time-duration-converter": {
+   "title": "Konverter durasi waktu | Toolingua",
+   "meta": "Konverter durasi waktu gratis online. 1:30:00 = 90 min = 5400 s Hasil instan, tanpa daftar.",
+   "h1": "Konverter durasi waktu",
+   "sub": "Konverter durasi waktu: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>total seconds = h×3600 + m×60 + s. 1:30:00 = 90 min = 5400 s.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "calorie-calculator": {
+   "title": "Kalkulator kalori (BMR & TDEE) | Toolingua",
+   "meta": "Kalkulator kalori (BMR & TDEE) gratis online. TDEE = BMR × activity factor Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator kalori (BMR & TDEE)",
+   "sub": "Kalkulator kalori (BMR & TDEE): gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>BMR (men) = 10×kg + 6.25×cm − 5×age + 5. TDEE = BMR × activity factor.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "fuel-cost-calculator": {
+   "title": "Kalkulator biaya bahan bakar | Toolingua",
+   "meta": "Kalkulator biaya bahan bakar gratis online. 500 km × 7 L/100 km = 35 L Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator biaya bahan bakar",
+   "sub": "Kalkulator biaya bahan bakar: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>liters = distance × consumption ÷ 100. 500 km × 7 L/100 km = 35 L.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "electricity-cost-calculator": {
+   "title": "Kalkulator biaya listrik | Toolingua",
+   "meta": "Kalkulator biaya listrik gratis online. 1000 W × 5 h = 5 kWh Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator biaya listrik",
+   "sub": "Kalkulator biaya listrik: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
   }
  }
 }

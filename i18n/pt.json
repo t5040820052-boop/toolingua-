@@ -485,6 +485,90 @@
    "h1": "Contador de Palavras",
    "sub": "Cole texto e conte palavras, caracteres e tempo de leitura.",
    "seo_html": "<h2>O que este contador de palavras mede</h2><p>Cole qualquer texto e você obtém na hora contagem de palavras, caracteres com e sem espaços, frases e parágrafos e tempo estimado de leitura a cerca de 200 palavras por minuto. Tudo roda no seu navegador — seu texto nunca é enviado.</p><h3>Como as palavras são contadas</h3><p>Inglês e outros idiomas separados por espaços são contados por fronteiras de palavras, por isso <em>don’t</em> e <em>well-known</em> contam como uma palavra cada. Caracteres chineses, japoneses e coreanos não têm espaços, por isso cada caractere conta como uma palavra, como redações e exames nesses idiomas costumam ser medidos. Texto misto é tratado corretamente.</p><h3>Limites típicos</h3><p>Posts sociais, resumos, cartas de apresentação e redações de exame impõem limites. Contagem de caracteres sem espaços é a métrica que muitas universidades e editoras asiáticas usam, enquanto trabalhos em inglês normalmente especificam palavras.</p>"
+  },
+  "cm-to-inches-converter": {
+   "title": "Conversor de cm para polegadas | Toolingua",
+   "meta": "Conversor de cm para polegadas grátis online. 100 cm = 39.37 in Resultado instantâneo, sem cadastro.",
+   "h1": "Conversor de cm para polegadas",
+   "sub": "Conversor de cm para polegadas grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>inches = cm ÷ 2.54. 100 cm = 39.37 in.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "kg-to-lbs-converter": {
+   "title": "Conversor de kg para libras | Toolingua",
+   "meta": "Conversor de kg para libras grátis online. 70 kg = 154.32 lbs Resultado instantâneo, sem cadastro.",
+   "h1": "Conversor de kg para libras",
+   "sub": "Conversor de kg para libras grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>lbs = kg × 2.20462. 70 kg = 154.32 lbs.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "miles-to-km-converter": {
+   "title": "Conversor de milhas para km | Toolingua",
+   "meta": "Conversor de milhas para km grátis online. 60 miles = 96.56 km Resultado instantâneo, sem cadastro.",
+   "h1": "Conversor de milhas para km",
+   "sub": "Conversor de milhas para km grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>km = miles × 1.60934. 60 miles = 96.56 km.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "liters-to-gallons-converter": {
+   "title": "Conversor de litros para galões | Toolingua",
+   "meta": "Conversor de litros para galões grátis online. 10 L = 2.64 US gal Resultado instantâneo, sem cadastro.",
+   "h1": "Conversor de litros para galões",
+   "sub": "Conversor de litros para galões grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>US gallons = liters ÷ 3.78541. 10 L = 2.64 US gal.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "celsius-to-fahrenheit-converter": {
+   "title": "Conversor de Celsius para Fahrenheit | Toolingua",
+   "meta": "Conversor de Celsius para Fahrenheit grátis online. 0°C = 32°F · 37°C = 98.6°F Resultado instantâneo, sem cadastro.",
+   "h1": "Conversor de Celsius para Fahrenheit",
+   "sub": "Conversor de Celsius para Fahrenheit grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>°F = °C × 9/5 + 32. 0°C = 32°F · 37°C = 98.6°F.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "tip-calculator": {
+   "title": "Calculadora de gorjeta | Toolingua",
+   "meta": "Calculadora de gorjeta grátis online. 80 + 15% tip ÷ 4 people = 23 each Resultado instantâneo, sem cadastro.",
+   "h1": "Calculadora de gorjeta",
+   "sub": "Calculadora de gorjeta grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>tip = bill × tip% ÷ 100. 80 + 15% tip ÷ 4 people = 23 each.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "discount-calculator": {
+   "title": "Calculadora de desconto | Toolingua",
+   "meta": "Calculadora de desconto grátis online. 120 − 25% + 8% tax = 97.2 Resultado instantâneo, sem cadastro.",
+   "h1": "Calculadora de desconto",
+   "sub": "Calculadora de desconto grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>final = price × (1 − discount%) × (1 + tax%). 120 − 25% + 8% tax = 97.2.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "date-difference-calculator": {
+   "title": "Calculadora de diferença de datas | Toolingua",
+   "meta": "Calculadora de diferença de datas grátis online. 2026-01-01 → 2026-12-31 = 364 days Resultado instantâneo, sem cadastro.",
+   "h1": "Calculadora de diferença de datas",
+   "sub": "Calculadora de diferença de datas grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>days = end date − start date. 2026-01-01 → 2026-12-31 = 364 days.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "time-duration-converter": {
+   "title": "Conversor de duração | Toolingua",
+   "meta": "Conversor de duração grátis online. 1:30:00 = 90 min = 5400 s Resultado instantâneo, sem cadastro.",
+   "h1": "Conversor de duração",
+   "sub": "Conversor de duração grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>total seconds = h×3600 + m×60 + s. 1:30:00 = 90 min = 5400 s.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "calorie-calculator": {
+   "title": "Calculadora de calorias (TMB e TDEE) | Toolingua",
+   "meta": "Calculadora de calorias (TMB e TDEE) grátis online. TDEE = BMR × activity factor Resultado instantâneo, sem cadastro.",
+   "h1": "Calculadora de calorias (TMB e TDEE)",
+   "sub": "Calculadora de calorias (TMB e TDEE) grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>BMR (men) = 10×kg + 6.25×cm − 5×age + 5. TDEE = BMR × activity factor.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "fuel-cost-calculator": {
+   "title": "Calculadora de custo de combustível | Toolingua",
+   "meta": "Calculadora de custo de combustível grátis online. 500 km × 7 L/100 km = 35 L Resultado instantâneo, sem cadastro.",
+   "h1": "Calculadora de custo de combustível",
+   "sub": "Calculadora de custo de combustível grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>liters = distance × consumption ÷ 100. 500 km × 7 L/100 km = 35 L.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "electricity-cost-calculator": {
+   "title": "Calculadora de custo de eletricidade | Toolingua",
+   "meta": "Calculadora de custo de eletricidade grátis online. 1000 W × 5 h = 5 kWh Resultado instantâneo, sem cadastro.",
+   "h1": "Calculadora de custo de eletricidade",
+   "sub": "Calculadora de custo de eletricidade grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>kWh = watts × hours ÷ 1000. 1000 W × 5 h = 5 kWh.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
   }
  }
 }
