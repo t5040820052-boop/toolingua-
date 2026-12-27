@@ -688,6 +688,20 @@
    "h1": "Guide des plantes d’intérieur et calculateur d’arrosage",
    "sub": "Choisissez votre ville (ou zone climatique), le lieu et l’ensoleillement, puis une plante.",
    "seo_html": "<h2>Comment ça marche</h2><p>Choisissez votre ville (ou zone climatique), le lieu et l’ensoleillement, puis une plante. Le guide note l’adaptation ce mois-ci, la meilleure plantation et l’eau en ml selon votre pot.</p><p>Sous les tropiques comme à Bora Bora, basilic, piment, gingembre et taro prospèrent, mais pucerons, aleurodes et pourriture des racines sont fréquents : espacez pour l’air et évitez les feuilles mouillées la nuit. En hiver froid, tomate et basilic attendent ou rentrent.</p><p>Règle d’arrosage : la plupart des plantes préfèrent un sol légèrement sec entre deux arrosages ; trop d’eau tue plus que pas assez. Pot toujours percé.</p>"
+  },
+  "log-table-calculator": {
+   "title": "Table de logarithmes et calculateur log | Toolingua",
+   "meta": "Table de logarithmes et calculateur log gratuit en ligne. log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3 Résultat instantané, sans inscription.",
+   "h1": "Table de logarithmes et calculateur log",
+   "sub": "Table de logarithmes et calculateur log gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>log_b(x) = ln(x) ÷ ln(b). log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "difference-of-squares-calculator": {
+   "title": "Calculateur de différence de carrés | Toolingua",
+   "meta": "Calculateur de différence de carrés gratuit en ligne. 101² − 99² = 200 × 2 = 400 Résultat instantané, sans inscription.",
+   "h1": "Calculateur de différence de carrés",
+   "sub": "Calculateur de différence de carrés gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
   }
  }
 }

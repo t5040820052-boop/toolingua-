@@ -688,6 +688,20 @@
    "h1": "Guia de plantas em casa e calculadora de rega",
    "sub": "Escolha cidade (ou zona climática), local e sol, depois a planta.",
    "seo_html": "<h2>Como funciona</h2><p>Escolha cidade (ou zona climática), local e sol, depois a planta. O guia pontua a adequação neste mês, como plantar e quanta água em ml pelo vaso.</p><p>Nos trópicos como Bora Bora, manjericão, pimenta, gengibre e taro vão bem, mas pulgões, mosca-branca e podridão de raiz são comuns: espaçe para ventilar e folhas secas à noite. No inverno frio, tomate e manjericão esperam ou entram.</p><p>Regra de rega: a maioria prefere terra levemente seca entre regas; excesso de água mata mais que falta. Vaso sempre com drenagem.</p>"
+  },
+  "log-table-calculator": {
+   "title": "Tabela de logaritmos e calculadora log | Toolingua",
+   "meta": "Tabela de logaritmos e calculadora log grátis online. log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3 Resultado instantâneo, sem cadastro.",
+   "h1": "Tabela de logaritmos e calculadora log",
+   "sub": "Tabela de logaritmos e calculadora log grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>log_b(x) = ln(x) ÷ ln(b). log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
+  },
+  "difference-of-squares-calculator": {
+   "title": "Calculadora de diferença de quadrados | Toolingua",
+   "meta": "Calculadora de diferença de quadrados grátis online. 101² − 99² = 200 × 2 = 400 Resultado instantâneo, sem cadastro.",
+   "h1": "Calculadora de diferença de quadrados",
+   "sub": "Calculadora de diferença de quadrados grátis online, resultado instantâneo, sem cadastro.",
+   "seo_html": "<h2>Como funciona</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Grátis, sem cadastro. O cálculo é feito inteiramente no seu navegador.</p>"
   }
  }
 }

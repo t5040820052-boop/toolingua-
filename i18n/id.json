@@ -688,6 +688,20 @@
    "h1": "Panduan Tanaman Rumahan & Kalkulator Penyiraman",
    "sub": "Pilih kota (atau zona iklim), tempat dan matahari, lalu tanaman.",
    "seo_html": "<h2>Cara kerja</h2><p>Pilih kota (atau zona iklim), tempat dan matahari, lalu tanaman. Panduan menilai kesesuaian bulan ini, cara tanam, dan air ml menurut pot Anda.</p><p>Di tropis seperti Bora Bora, basil, cabai, jahe, talas subur, tetapi kutu daun, kutu kebul, busuk akar umum — beri jarak udara, daun kering malam hari. Musim dingin, tomat dan basil menunggu atau masuk rumah.</p><p>Aturan siram: kebanyakan suka tanah agak kering di antara siraman; kebanyakan air lebih mematikan daripada kekurangan. Pot selalu berlubang drainase.</p>"
+  },
+  "log-table-calculator": {
+   "title": "Tabel logaritma & kalkulator log | Toolingua",
+   "meta": "Tabel logaritma & kalkulator log gratis online. log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3 Hasil instan, tanpa daftar.",
+   "h1": "Tabel logaritma & kalkulator log",
+   "sub": "Tabel logaritma & kalkulator log: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>log_b(x) = ln(x) ÷ ln(b). log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
+  },
+  "difference-of-squares-calculator": {
+   "title": "Kalkulator selisih kuadrat | Toolingua",
+   "meta": "Kalkulator selisih kuadrat gratis online. 101² − 99² = 200 × 2 = 400 Hasil instan, tanpa daftar.",
+   "h1": "Kalkulator selisih kuadrat",
+   "sub": "Kalkulator selisih kuadrat: gratis online, hasil instan, tanpa daftar.",
+   "seo_html": "<h2>Cara kerja</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Gratis, tanpa daftar. Perhitungan dilakukan sepenuhnya di browser Anda.</p>"
   }
  }
 }

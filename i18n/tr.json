@@ -688,6 +688,20 @@
    "h1": "Ev Bitkisi Bakım Rehberi ve Sulama Hesaplayıcı",
    "sub": "Şehrinizi (veya iklim kuşağını), yeri ve güneşi seçin, sonra bitkiyi.",
    "seo_html": "<h2>Nasıl çalışır</h2><p>Şehrinizi (veya iklim kuşağını), yeri ve güneşi seçin, sonra bitkiyi. Rehber bu ay uygunluğu, dikim yolunu ve saksınıza göre ml suyu puanlar.</p><p>Bora Bora gibi tropiklerde fesleğen, biber, zencefil, taro iyi olur ama yaprak biti, beyaz sinek, kök çürümesi yaygındır — hava için aralık bırakın, yapraklar gece kuru olsun. Soğuk kışta domates ve fesleğen bekler veya içeri girer.</p><p>Sulama kuralı: çoğu arada hafif kuru toprak sever; fazla su azdan daha çok öldürür. Saksı her zaman drenajlı olsun.</p>"
+  },
+  "log-table-calculator": {
+   "title": "Log tablosu ve log hesaplayıcı | Toolingua",
+   "meta": "Log tablosu ve log hesaplayıcı ücretsiz çevrimiçi. log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3 Anında sonuç, kayıt gerekmez.",
+   "h1": "Log tablosu ve log hesaplayıcı",
+   "sub": "Log tablosu ve log hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>log_b(x) = ln(x) ÷ ln(b). log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "difference-of-squares-calculator": {
+   "title": "İki kare farkı hesaplayıcı | Toolingua",
+   "meta": "İki kare farkı hesaplayıcı ücretsiz çevrimiçi. 101² − 99² = 200 × 2 = 400 Anında sonuç, kayıt gerekmez.",
+   "h1": "İki kare farkı hesaplayıcı",
+   "sub": "İki kare farkı hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
   }
  }
 }

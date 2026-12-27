@@ -688,6 +688,20 @@
    "h1": "Guida alle piante in casa e calcolatore di irrigazione",
    "sub": "Scegli città (o zona climatica), luogo e sole, poi la pianta.",
    "seo_html": "<h2>Come funziona</h2><p>Scegli città (o zona climatica), luogo e sole, poi la pianta. La guida valuta l’idoneità questo mese, come piantare e quanta acqua in ml per il vaso.</p><p>Ai tropici come Bora Bora basilico, peperoncino, zenzero e taro prosperano, ma afidi, mosca bianca e marciume radicale sono comuni: spazio per l’aria, foglie asciutte di notte. In inverno freddo pomodoro e basilico aspettano o entrano.</p><p>Regola: la maggior parte preferisce terra un po’ secca tra un’annaffiatura e l’altra; troppa acqua uccide più di poca. Vaso sempre con drenaggio.</p>"
+  },
+  "log-table-calculator": {
+   "title": "Tabella dei logaritmi e calcolatore log | Toolingua",
+   "meta": "Tabella dei logaritmi e calcolatore log gratuito online. log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3 Risultato immediato, senza registrazione.",
+   "h1": "Tabella dei logaritmi e calcolatore log",
+   "sub": "Tabella dei logaritmi e calcolatore log gratuito online, risultato immediato, senza registrazione.",
+   "seo_html": "<h2>Come funziona</h2><p>log_b(x) = ln(x) ÷ ln(b). log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3.</p><p>Gratuito, senza registrazione. Il calcolo avviene interamente nel tuo browser.</p>"
+  },
+  "difference-of-squares-calculator": {
+   "title": "Calcolatore differenza di quadrati | Toolingua",
+   "meta": "Calcolatore differenza di quadrati gratuito online. 101² − 99² = 200 × 2 = 400 Risultato immediato, senza registrazione.",
+   "h1": "Calcolatore differenza di quadrati",
+   "sub": "Calcolatore differenza di quadrati gratuito online, risultato immediato, senza registrazione.",
+   "seo_html": "<h2>Come funziona</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Gratuito, senza registrazione. Il calcolo avviene interamente nel tuo browser.</p>"
   }
  }
 }

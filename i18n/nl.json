@@ -688,6 +688,20 @@
    "h1": "Plantenverzorgingsgids & watercalculator voor thuis",
    "sub": "Kies stad (of klimaatzone), plek en zon, dan een plant.",
    "seo_html": "<h2>Hoe het werkt</h2><p>Kies stad (of klimaatzone), plek en zon, dan een plant. De gids scoort geschiktheid deze maand, plantwijze en water in ml voor je pot.</p><p>In tropen als Bora Bora doen basilicum, chili, gember en taro het goed, maar bladluis, witte vlieg en wortelrot zijn gewoon — ruimte voor lucht, bladeren ’s nachts droog. In koude winter wachten tomaat en basilicum of gaan naar binnen.</p><p>Waterregel: de meeste planten willen licht droge grond tussendoor; te veel water doodt meer dan te weinig. Pot altijd met drainage.</p>"
+  },
+  "log-table-calculator": {
+   "title": "Logaritmetabel en log-calculator | Toolingua",
+   "meta": "Logaritmetabel en log-calculator gratis online. log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3 Direct resultaat, zonder registratie.",
+   "h1": "Logaritmetabel en log-calculator",
+   "sub": "Logaritmetabel en log-calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>log_b(x) = ln(x) ÷ ln(b). log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
+  },
+  "difference-of-squares-calculator": {
+   "title": "Verschil van kwadraten calculator | Toolingua",
+   "meta": "Verschil van kwadraten calculator gratis online. 101² − 99² = 200 × 2 = 400 Direct resultaat, zonder registratie.",
+   "h1": "Verschil van kwadraten calculator",
+   "sub": "Verschil van kwadraten calculator gratis online, direct resultaat, zonder registratie.",
+   "seo_html": "<h2>Hoe het werkt</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Gratis, zonder registratie. De berekening gebeurt volledig in je browser.</p>"
   }
  }
 }

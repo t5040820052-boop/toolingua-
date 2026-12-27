@@ -688,6 +688,20 @@
    "h1": "Pflanzenpflege-Ratgeber & Gießrechner für zu Hause",
    "sub": "Stadt (oder Klimazone), Ort und Sonne wählen, dann Pflanze.",
    "seo_html": "<h2>So funktioniert es</h2><p>Stadt (oder Klimazone), Ort und Sonne wählen, dann Pflanze. Der Ratgeber bewertet die Eignung diesen Monat, die Pflanzart und die Wassermenge in ml für Ihren Topf.</p><p>In den Tropen wie Bora Bora gedeihen Basilikum, Chili, Ingwer und Taro, aber Blattläuse, Weiße Fliege und Wurzelfäule sind häufig — Abstand für Luft lassen, Blätter nachts trocken halten. Im kalten Winter warten Tomaten und Basilikum oder kommen ins Haus.</p><p>Gießregel: Die meisten Pflanzen mögen leicht trockene Erde dazwischen; zu viel Wasser tötet mehr als zu wenig. Topf immer mit Abflussloch.</p>"
+  },
+  "log-table-calculator": {
+   "title": "Logarithmentafel und Log-Rechner | Toolingua",
+   "meta": "Logarithmentafel und Log-Rechner kostenlos online. log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3 Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Logarithmentafel und Log-Rechner",
+   "sub": "Logarithmentafel und Log-Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>log_b(x) = ln(x) ÷ ln(b). log10(100) = 2 · ln(10) ≈ 2.3026 · log2(8) = 3.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
+  },
+  "difference-of-squares-calculator": {
+   "title": "Differenz von Quadraten Rechner | Toolingua",
+   "meta": "Differenz von Quadraten Rechner kostenlos online. 101² − 99² = 200 × 2 = 400 Sofortiges Ergebnis, ohne Anmeldung.",
+   "h1": "Differenz von Quadraten Rechner",
+   "sub": "Differenz von Quadraten Rechner kostenlos online, sofortiges Ergebnis, ohne Anmeldung.",
+   "seo_html": "<h2>So funktioniert es</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Kostenlos, ohne Anmeldung. Die Berechnung läuft vollständig in Ihrem Browser.</p>"
   }
  }
 }
