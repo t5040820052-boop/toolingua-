@@ -1,0 +1,24 @@
+# Toolingua
+
+> Free online calculators, converters and French language learning tools in 16 languages. No sign-up; calculations run in the browser.
+
+## Main pages
+- [All calculators](https://toolingua.com/calculators.html)
+- [About](https://toolingua.com/about.html)
+
+## Popular tools
+- [French Number Converter](https://toolingua.com/french-number-converter/)
+- [French Verb Conjugator](https://toolingua.com/french-verb-conjugator/)
+- [DELF A1–B2 法文閱讀練習 4000題｜Compréhension écrite](https://toolingua.com/delf-reading-practice/)
+- [TCF Score Converter](https://toolingua.com/tcf-score-converter/)
+- [Sales Tax, VAT & Tip Calculator by Country](https://toolingua.com/sales-tax-tip-calculator/)
+- [Home Plant Care Guide & Watering Calculator](https://toolingua.com/plant-care-guide/)
+- [BMI Calculator](https://toolingua.com/bmi-calculator/)
+- [Compound Interest Calculator](https://toolingua.com/compound-interest-calculator/)
+- [Loan Calculator](https://toolingua.com/loan-calculator/)
+- [Percentage Calculator](https://toolingua.com/percentage-calculator/)
+- [Log Table 1 to 100 & Logarithm Calculator (log, ln, log2)](https://toolingua.com/log-table-calculator/)
+- [Difference of Squares Calculator](https://toolingua.com/difference-of-squares-calculator/)
+
+## Languages
+en, zh-Hant, fr, de, es, pt, it, nl, ja, ko, zh-Hans, ar, hi, ru, id, tr
