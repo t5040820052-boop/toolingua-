@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<title>Beneish M-Score Calculator &amp; Financial Statement Red Flag Checker | Toolingua</title>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1" />
+<meta name="theme-color" content="#1d4ed8" />
+<meta property="og:url" content="https://toolingua.com/financial-statement-red-flag-checker/" />
+<meta property="og:site_name" content="Toolingua" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:image" content="https://toolingua.com/og-image.svg" />
+<meta name="twitter:title" content="Beneish M-Score Calculator &amp; Financial Statement Red Flag Checker | Toolingua" />
+<meta name="twitter:description" content="Free Beneish M-Score calculator with automatic Taiwan stock statement fetch, accrual and receivables red flags, non-financial footprint divergence, governance checklist and Benford law test. M-Score above -1.78 flags manipulation risk." />
+<meta name="twitter:image" content="https://toolingua.com/og-image.svg" />
+<meta name="description" content="Free Beneish M-Score calculator with automatic Taiwan stock statement fetch, accrual and receivables red flags, non-financial footprint divergence, governance checklist and Benford law test. M-Score above -1.78 flags manipulation risk." />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Beneish M-Score Calculator &amp; Financial Statement Red Flag Checker | Toolingua" />
+<meta property="og:description" content="Free Beneish M-Score calculator with automatic Taiwan stock statement fetch, accrual and receivables red flags, non-financial footprint divergence, governance checklist and Benford law test. M-Score above -1.78 flags manipulation risk." />
+<meta name="twitter:card" content="summary" />
+<link rel="canonical" href="https://toolingua.com/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="en" href="https://toolingua.com/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://toolingua.com/zh-hant/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="fr" href="https://toolingua.com/fr/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="de" href="https://toolingua.com/de/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="es" href="https://toolingua.com/es/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="pt" href="https://toolingua.com/pt/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="it" href="https://toolingua.com/it/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="nl" href="https://toolingua.com/nl/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="ja" href="https://toolingua.com/ja/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="ko" href="https://toolingua.com/ko/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://toolingua.com/zh-hans/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="ar" href="https://toolingua.com/ar/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="hi" href="https://toolingua.com/hi/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="ru" href="https://toolingua.com/ru/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="id" href="https://toolingua.com/id/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="tr" href="https://toolingua.com/tr/financial-statement-red-flag-checker/" />
+<link rel="alternate" hreflang="x-default" href="https://toolingua.com/financial-statement-red-flag-checker/" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Beneish M-Score Calculator & Financial Statement Red Flag Checker", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "inLanguage": ["en", "zh-Hant", "fr", "de", "es", "pt", "it", "nl", "ja", "ko", "zh-Hans", "ar", "hi", "ru", "id", "tr"], "url": "https://toolingua.com/financial-statement-red-flag-checker/"}</script>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--muted:#5b6b85;--line:#dde4ef;--blue:#1d4ed8;--blue-deep:#173a8f;--red:#d92d20;--green:#12805c;--chip:#eef3fd;--warn-bg:#fff1f0;--ok-bg:#e9f7f1;--shadow:0 18px 50px rgba(20,33,61,.14);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1220;--card:#141e33;--ink:#eef3fc;--muted:#9fb0c9;--line:#27354f;--blue:#4f83f1;--blue-deep:#2f5fc4;--red:#ff6b5e;--green:#3ecf9b;--chip:#1b2947;--warn-bg:#3a1f22;--ok-bg:#14352a;--shadow:0 18px 50px rgba(0,0,0,.45)}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+header{text-align:center;padding:18px 0 6px}
+h1{font-size:1.7rem;margin:.2em 0}
+.sub{color:var(--muted);margin:.3em 0 1em}
+.langbar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+select,input[type=number],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+select{max-width:100%}
+nav.toc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:10px 0 20px}
+nav.toc a{background:var(--chip);color:var(--blue-deep);text-decoration:none;padding:7px 13px;border-radius:999px;font-size:.92rem;border:1px solid var(--line)}
+section.calc{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:20px 18px;margin:18px 0}
+section.calc h2{margin:.1em 0 .35em;font-size:1.3rem}
+section.calc p.desc{color:var(--muted);margin:.2em 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:520px){.grid{grid-template-columns:1fr}}
+label.f{display:flex;flex-direction:column;gap:5px;font-size:.93rem;color:var(--muted)}
+label.f input,label.f select{width:100%}
+.result{background:var(--ok-bg);border-radius:12px;padding:14px 16px;margin-top:14px;font-size:1.05rem;word-break:break-word}
+.result b{font-size:1.25rem}
+.big-fr{font-size:1.55rem;font-weight:700;line-height:1.35}
+.muted{color:var(--muted);font-size:.92rem}
+.warn{background:var(--warn-bg);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.93rem}
+button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:12px 20px;min-height:48px;background:var(--blue);color:#fff;font-weight:600}
+button.ghost{background:var(--chip);color:var(--blue-deep);border:1px solid var(--line)}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:.95rem}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:start}
+th{color:var(--muted);font-weight:600}
+.scrollx{overflow-x:auto}
+.recipe-row{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:8px;margin-bottom:8px}
+@media(max-width:520px){.recipe-row{grid-template-columns:1.6fr 1fr .9fr 1.1fr}}
+.recipe-row input{width:100%;min-width:0}
+.scaled-cell{display:flex;align-items:center;font-weight:700}
+.speed-toggle{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden}
+.speed-toggle button{background:transparent;color:var(--muted);border-radius:0;padding:10px 16px;min-height:44px}
+.speed-toggle button.on{background:var(--blue);color:#fff}
+.level-badge{display:inline-block;background:var(--blue);color:#fff;font-weight:800;border-radius:10px;padding:2px 14px;font-size:1.3rem}
+footer{text-align:center;color:var(--muted);margin-top:28px;font-size:.93rem}
+footer a{color:var(--blue-deep)}
+
+textarea{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:130px}
+input[type=date]{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%}
+.chk{display:flex;gap:8px;align-items:center;font-size:.95rem;color:var(--ink)}
+.statgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.stat{background:var(--chip);border:1px solid var(--line);border-radius:12px;padding:12px;text-align:center}
+.stat b{display:block;font-size:1.4rem}
+.verbgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tense h3{margin:.2em 0 .4em}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;word-break:break-all}
+</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Toolingua","item":"https://toolingua.com/"},{"@type":"ListItem","position":2,"name":"All calculators","item":"https://toolingua.com/calculators.html"},{"@type":"ListItem","position":3,"name":"Beneish M-Score Calculator & Financial Statement Red Flag Checker","item":"https://toolingua.com/financial-statement-red-flag-checker/"}]}</script>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Beneish M-Score &amp; Financial Red Flag Checker</h1>
+<p class="sub">Enter a Taiwan stock code to fetch statements automatically, or type any company numbers: Beneish M-Score, cash quality, non-financial footprint, governance flags and Benford check in one score.</p>
+<div class="langbar">
+<select id="langSel" aria-label="Language"></select>
+<a href="../" data-i18n="backPractice" style="color:var(--blue-deep)"></a>
+</div>
+</header>
+
+<section class="calc">
+<h2 data-i18n="autoTitle"></h2>
+<div class="grid">
+<label class="f"><span data-i18n="stockCode"></span><input type="text" id="stockCode" value="2330" inputmode="numeric"></label>
+<label class="f"><span data-i18n="tokenLabel"></span><input type="password" id="fmToken" autocomplete="off" style="font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;width:100%"></label>
+</div>
+<div class="btnrow"><button id="fetchBtn" data-i18n="fetchBtn"></button><button class="ghost" id="sampleBtn" data-i18n="sampleBtn"></button></div>
+<p class="muted" data-i18n="autoNote"></p>
+<div id="fetchStatus" class="muted" role="status"></div>
+</section>
+<section class="calc">
+<h2 data-i18n="manualTitle"></h2>
+<div class="scrollx"><table><thead><tr><th></th><th data-i18n="curPeriod"></th><th data-i18n="prevPeriod"></th></tr></thead>
+<tbody><tr><td data-i18n="rev"></td><td><input type="number" step="any" id="f_rev_c" style="width:100%"></td><td><input type="number" step="any" id="f_rev_p" style="width:100%"></td></tr><tr><td data-i18n="cogs"></td><td><input type="number" step="any" id="f_cogs_c" style="width:100%"></td><td><input type="number" step="any" id="f_cogs_p" style="width:100%"></td></tr><tr><td data-i18n="rec"></td><td><input type="number" step="any" id="f_rec_c" style="width:100%"></td><td><input type="number" step="any" id="f_rec_p" style="width:100%"></td></tr><tr><td data-i18n="inv"></td><td><input type="number" step="any" id="f_inv_c" style="width:100%"></td><td><input type="number" step="any" id="f_inv_p" style="width:100%"></td></tr><tr><td data-i18n="ca"></td><td><input type="number" step="any" id="f_ca_c" style="width:100%"></td><td><input type="number" step="any" id="f_ca_p" style="width:100%"></td></tr><tr><td data-i18n="cash"></td><td><input type="number" step="any" id="f_cash_c" style="width:100%"></td><td><input type="number" step="any" id="f_cash_p" style="width:100%"></td></tr><tr><td data-i18n="ppe"></td><td><input type="number" step="any" id="f_ppe_c" style="width:100%"></td><td><input type="number" step="any" id="f_ppe_p" style="width:100%"></td></tr><tr><td data-i18n="ta"></td><td><input type="number" step="any" id="f_ta_c" style="width:100%"></td><td><input type="number" step="any" id="f_ta_p" style="width:100%"></td></tr><tr><td data-i18n="cl"></td><td><input type="number" step="any" id="f_cl_c" style="width:100%"></td><td><input type="number" step="any" id="f_cl_p" style="width:100%"></td></tr><tr><td data-i18n="ncl"></td><td><input type="number" step="any" id="f_ncl_c" style="width:100%"></td><td><input type="number" step="any" id="f_ncl_p" style="width:100%"></td></tr><tr><td data-i18n="sga"></td><td><input type="number" step="any" id="f_sga_c" style="width:100%"></td><td><input type="number" step="any" id="f_sga_p" style="width:100%"></td></tr><tr><td data-i18n="dep"></td><td><input type="number" step="any" id="f_dep_c" style="width:100%"></td><td><input type="number" step="any" id="f_dep_p" style="width:100%"></td></tr><tr><td data-i18n="ni"></td><td><input type="number" step="any" id="f_ni_c" style="width:100%"></td><td><input type="number" step="any" id="f_ni_p" style="width:100%"></td></tr><tr><td data-i18n="cfo"></td><td><input type="number" step="any" id="f_cfo_c" style="width:100%"></td><td><input type="number" step="any" id="f_cfo_p" style="width:100%"></td></tr><tr><td data-i18n="otherRec"></td><td><input type="number" step="any" id="f_otherRec_c" style="width:100%"></td><td><input type="number" step="any" id="f_otherRec_p" style="width:100%"></td></tr><tr><td data-i18n="prepay"></td><td><input type="number" step="any" id="f_prepay_c" style="width:100%"></td><td><input type="number" step="any" id="f_prepay_p" style="width:100%"></td></tr><tr><td data-i18n="contract"></td><td><input type="number" step="any" id="f_contract_c" style="width:100%"></td><td><input type="number" step="any" id="f_contract_p" style="width:100%"></td></tr><tr><td data-i18n="relatedSales"></td><td><input type="number" step="any" id="f_relatedSales_c" style="width:100%"></td><td><input type="number" step="any" id="f_relatedSales_p" style="width:100%"></td></tr></tbody></table></div>
+</section>
+<section class="calc">
+<h2 data-i18n="footTitle"></h2>
+<div class="grid"><label class="f"><span data-i18n="empGrowth"></span><input type="number" step="any" id="foot_empGrowth"></label><label class="f"><span data-i18n="elecGrowth"></span><input type="number" step="any" id="foot_elecGrowth"></label><label class="f"><span data-i18n="storeGrowth"></span><input type="number" step="any" id="foot_storeGrowth"></label><label class="f"><span data-i18n="searchGrowth"></span><input type="number" step="any" id="foot_searchGrowth"></label><label class="f"><span data-i18n="jobGrowth"></span><input type="number" step="any" id="foot_jobGrowth"></label></div>
+<h2 style="margin-top:18px" data-i18n="govTitle"></h2>
+<div style="display:grid;gap:10px"><label class="chk"><input type="checkbox" class="govchk" data-score="6"> <span data-i18n="gov1"></span></label><label class="chk"><input type="checkbox" class="govchk" data-score="6"> <span data-i18n="gov2"></span></label><label class="chk"><input type="checkbox" class="govchk" data-score="8"> <span data-i18n="gov3"></span></label><label class="chk"><input type="checkbox" class="govchk" data-score="8"> <span data-i18n="gov4"></span></label><label class="chk"><input type="checkbox" class="govchk" data-score="6"> <span data-i18n="gov5"></span></label><label class="chk"><input type="checkbox" class="govchk" data-score="5"> <span data-i18n="gov6"></span></label><label class="chk"><input type="checkbox" class="govchk" data-score="6"> <span data-i18n="gov7"></span></label><label class="chk"><input type="checkbox" class="govchk" data-score="5"> <span data-i18n="gov8"></span></label></div>
+</section>
+<section class="calc">
+<h2 data-i18n="resultTitle"></h2>
+<div class="statgrid">
+<div class="stat"><span data-i18n="mscore"></span><b id="rM">—</b></div>
+<div class="stat"><span data-i18n="finLayer"></span><b id="rFin">—</b></div>
+<div class="stat"><span data-i18n="footLayer"></span><b id="rFoot">—</b></div>
+<div class="stat"><span data-i18n="govLayer"></span><b id="rGov">—</b></div>
+<div class="stat"><span data-i18n="totalScore"></span><b id="rTotal">—</b></div>
+</div>
+<div class="result"><b id="rVerdict"></b></div>
+<div class="scrollx"><table><tbody id="indTable"></tbody></table></div>
+<div class="warn" data-i18n="disclaimer"></div>
+</section>
+<section class="calc">
+<h2 data-i18n="benfordTitle"></h2>
+<textarea id="benfordInput" placeholder="1234 567 89012 ..."></textarea>
+<div class="btnrow"><button id="benfordBtn" data-i18n="benfordBtn"></button></div>
+<div id="benfordOut" class="result" style="display:none"></div>
+</section>
+<span hidden data-i18n="verdictLow"></span><span hidden data-i18n="verdictMid"></span><span hidden data-i18n="verdictHigh"></span><span hidden data-i18n="verdictTop"></span><span hidden data-i18n="loading"></span><span hidden data-i18n="fetchFail"></span>
+
+<section class="calc" lang="en">
+<h2>How the red-flag system works</h2><p>The Beneish M-Score combines eight ratios — receivables vs sales (DSRI), gross margin (GMI), asset quality (AQI), sales growth (SGI), depreciation (DEPI), overhead (SGAI), leverage (LVGI) and accruals (TATA) — into one score; above -1.78 resembles known earnings manipulators, below -2.22 is relatively clean. This checker adds what accountants can most easily make balance: cash quality (profit vs operating cash flow), hidden accounts (other receivables, prepayments, contract assets), related-party sales, plus two layers outside the ledger — non-financial footprint divergence (revenue growth vs employees, electricity, stores and product searches) and governance behaviour (auditor changes, restatements, director pledges). A Benford first-digit test is included for large raw datasets of 300+ amounts; it is not meaningful on a handful of statement lines. A high total score means “worth investigating”, never proof of fraud.</p>
+</section>
+<h2 style="text-align:center" data-i18n="moreTools"></h2>
+<nav class="toc" aria-label="More tools"><a href="../age-calculator/">Age Calculator</a><a href="../angle-converter/">Angle Converter</a><a href="../aspect-ratio-calculator/">Aspect Ratio Calculator</a><a href="../bakers-percentage-calculator/">Baker&#x27;s Percentage Calculator — Hydration &amp; Dough Weight</a><a href="../bmi-calculator/">BMI Calculator</a><a href="../calorie-calculator/">Calorie Calculator (BMR &amp; TDEE)</a><a href="../case-converter/">Case Converter</a><a href="../celsius-to-fahrenheit-converter/">Celsius to Fahrenheit Converter</a><a href="../chinese-age-calculator/">虛歲實歲計算</a><a href="../chinese-zodiac-calculator/">What Is My Chinese Zodiac Sign?</a><a href="../circle-calculator/">Circle Calculator</a><a href="../cm-to-inches-converter/">CM to Inches Converter</a><a href="../combination-permutation-calculator/">Combination &amp; Permutation Calculator</a><a href="../compound-interest-calculator/">Compound Interest Calculator with Monthly Contributions</a><a href="../cup-to-grams/">Cups to Grams Converter by Ingredient</a><a href="../data-storage-converter/">Data Storage Converter</a><a href="../date-difference-calculator/">Date Difference Calculator</a><a href="../difference-of-squares-calculator/">Difference of Squares Calculator</a><a href="../discount-calculator/">Discount Calculator</a><a href="../dividend-yield-calculator/">Dividend Yield Calculator — Yield &amp; Annual Income</a><a href="../dog-age-calculator/">Dog Age Calculator</a><a href="../due-date-calculator/">Due Date Calculator</a><a href="../electricity-cost-calculator/">Electricity Cost Calculator</a><a href="../energy-converter/">Energy Converter</a><a href="../fraction-calculator/">Fraction Calculator</a><a href="../french-date-pronunciation/">French Date Pronunciation</a><a href="../french-number-converter/">French Number Converter with Pronunciation</a><a href="../french-verb-conjugator/">French Verb Conjugator</a><a href="../fuel-cost-calculator/">Fuel Cost Calculator</a><a href="../gcd-lcm-calculator/">GCD &amp; LCM Calculator</a><a href="../golden-ratio-calculator/">Golden Ratio Calculator</a><a href="../heat-index-calculator/">Heat Index &amp; Wind Chill Calculator</a><a href="../herons-formula-calculator/">Heron&#x27;s Formula Calculator</a><a href="../horsepower-to-kw-converter/">Horsepower to kW Converter</a><a href="../illuminance-converter/">Illuminance Converter</a><a href="../julian-calendar-converter/">Julian Calendar Converter</a><a href="../kelly-criterion-calculator/">Kelly Criterion Calculator — Optimal Bet Size</a><a href="../kg-to-lbs-converter/">KG to LBS Converter</a><a href="../liters-to-gallons-converter/">Liters to Gallons Converter</a><a href="../loan-calculator/">Loan Calculator</a><a href="../log-table-calculator/">Log Table &amp; Logarithm Calculator</a><a href="../lunar-calendar-converter/">國曆農曆轉換</a><a href="../miles-to-km-converter/">Miles to KM Converter</a><a href="../number-to-words/">Number to Words Converter</a><a href="../oven-temperature-converter/">Oven Temperature Converter — °C, °F &amp; Gas Mark</a><a href="../password-generator/">Password Generator</a><a href="../percentage-calculator/">Percentage Calculator</a><a href="../plant-care-guide/">Home Plant Care Guide &amp; Watering Calculator</a><a href="../pressure-converter/">Pressure Converter</a><a href="../prime-number-checker/">Prime Number Checker</a><a href="../pythagorean-theorem-calculator/">Pythagorean Theorem Calculator</a><a href="../quadratic-formula-calculator/">Quadratic Formula Calculator</a><a href="../recipe-scaler/">Recipe Scaler — Adjust Servings &amp; Ingredient Amounts</a><a href="../ring-size-converter/">Ring Size Converter</a><a href="../roman-numeral-converter/">Roman Numeral Converter</a><a href="../sales-tax-tip-calculator/">Sales Tax, VAT &amp; Tip Calculator by Country</a><a href="../screen-ppi-calculator/">Screen PPI Calculator</a><a href="../sequence-calculator/">Sequence Calculator</a><a href="../shoe-size-converter/">Shoe Size Converter</a><a href="../speed-distance-time-calculator/">Speed Distance Time Calculator</a><a href="../sphere-calculator/">Sphere Calculator</a><a href="../standard-deviation-calculator/">Standard Deviation Calculator</a><a href="../stock-average-down-calculator/">Stock Average Down Calculator — New Average Cost</a><a href="../tcf-score-converter/">TCF Score Converter — Score to CEFR Level</a><a href="../time-duration-converter/">Time Duration Converter</a><a href="../tip-calculator/">Tip Calculator</a><a href="../trapezoid-area-calculator/">Trapezoid Area Calculator</a><a href="../unit-converter/">Unit Converter</a><a href="../word-counter/">Word Counter</a></nav>
+<footer><a href="../">French Listening Practice</a> · <a href="../calculators.html">All Calculators</a> · <a href="../privacy.html">Privacy</a> · <a href="../about.html">About</a></footer>
+</div>
+<script>
+const I18N={"en": {"backPractice": "French Listening Practice", "moreTools": "More free tools", "autoNote": "Data is fetched in your browser from FinMind (Taiwan financial statements) and scored as latest 12 months vs previous 12 months. Nothing is uploaded to Toolingua. Financial companies (banks, insurers) are not suitable for this model.", "autoTitle": "Automatic check — Taiwan listed / OTC stocks", "benfordBtn": "Run Benford check", "benfordTitle": "Benford check (paste 300+ raw amounts)", "ca": "Current assets", "cash": "Cash & equivalents", "cfo": "Operating cash flow", "cl": "Current liabilities", "cogs": "Cost of goods sold", "contract": "Contract assets", "curPeriod": "Current", "dep": "Depreciation", "disclaimer": "A high score means “worth investigating”, not proof of fraud. Growth, mergers and industry swings cause false alarms. Always check the original filings before drawing conclusions.", "elecGrowth": "Electricity use growth %", "empGrowth": "Employees growth %", "fetchBtn": "Fetch & check automatically", "fetchFail": "Automatic fetch failed (code, quota or network). You can type the numbers manually below.", "finLayer": "Financial layer", "footLayer": "Footprint layer", "footTitle": "Non-financial footprint (growth % vs last year)", "gov1": "Auditor changed unexpectedly", "gov2": "CFO / chief accountant resigned", "gov3": "Statements restated or filed late", "gov4": "Qualified opinion / going-concern doubt", "gov5": "Directors pledged >50% of shares", "gov6": "Frequent capital raises, profit not improving", "gov7": "Large related-party deals, vague pricing", "gov8": "Tax-haven subsidiaries with large flows", "govLayer": "Governance layer", "govTitle": "Governance red flags (tick if present)", "inv": "Inventory", "jobGrowth": "Job postings growth %", "loading": "Fetching financial statements…", "manualTitle": "Financial data (auto-filled, or type your own)", "mscore": "Beneish M-Score", "ncl": "Non-current liabilities", "ni": "Net income", "otherRec": "Other receivables", "ppe": "Property, plant & equipment", "prepay": "Prepayments", "prevPeriod": "Previous", "rec": "Receivables (notes + accounts)", "relatedSales": "Related-party sales", "resultTitle": "Result", "rev": "Revenue", "sampleBtn": "Load suspicious sample", "searchGrowth": "Product search growth % (Google Trends)", "sga": "Operating expenses (SG&A + R&D)", "stockCode": "Stock code (e.g. 2330)", "storeGrowth": "Stores / capacity growth %", "ta": "Total assets", "tokenLabel": "Your FinMind token (optional)", "totalScore": "Total red-flag score", "verdictHigh": "High alert — find an explanation for every flag", "verdictLow": "Low alert — no obvious anomaly (not a guarantee)", "verdictMid": "Medium alert — watch next quarter", "verdictTop": "Priority deep-dive — read notes & related parties"}, "zh-Hant": {"backPractice": "法文聽力練習", "moreTools": "更多免費工具", "autoNote": "資料由你的瀏覽器向 FinMind 抓取台灣財報，以最近 12 個月對比前 12 個月計算，不會上傳到 Toolingua。金融業（銀行、保險）不適用此模型。", "autoTitle": "全自動檢查 — 台灣上市櫃股票", "benfordBtn": "執行班佛檢查", "benfordTitle": "班佛檢查（貼上 300 筆以上原始金額）", "ca": "流動資產合計", "cash": "現金及約當現金", "cfo": "營業活動現金流量", "cl": "流動負債合計", "cogs": "營業成本", "contract": "合約資產", "curPeriod": "本期", "dep": "折舊費用", "disclaimer": "分數高代表「值得深挖」，不是造假證據。高成長、併購、景氣反轉都會誤報，下結論前務必回到原始財報附註核對。", "elecGrowth": "用電量成長 %", "empGrowth": "員工人數成長 %", "fetchBtn": "自動抓財報並檢查", "fetchFail": "自動抓取失敗（代號、額度或網路問題），可改在下方手動輸入數字。", "finLayer": "財報層", "footLayer": "足跡層", "footTitle": "非財務足跡（與去年相比成長 %）", "gov1": "會計師異常更換", "gov2": "財務長／主辦會計離職", "gov3": "財報更正／重編／延遲申報", "gov4": "保留意見／繼續經營疑慮", "gov5": "董監持股質押 >50%", "gov6": "頻繁增資／可轉債，獲利未改善", "gov7": "重大關係人交易且定價含糊", "gov8": "租稅天堂子公司交易金額大", "govLayer": "治理層", "govTitle": "治理紅旗（有就勾選）", "inv": "存貨", "jobGrowth": "招聘職缺成長 %", "loading": "正在抓取財報…", "manualTitle": "財報數字（自動填入，也可手動輸入）", "mscore": "Beneish M-Score", "ncl": "非流動負債合計", "ni": "本期淨利", "otherRec": "其他應收款", "ppe": "不動產、廠房及設備", "prepay": "預付款項", "prevPeriod": "上期", "rec": "應收票據及帳款", "relatedSales": "關係人銷貨收入", "resultTitle": "檢查結果", "rev": "營業收入", "sampleBtn": "載入可疑公司範例", "searchGrowth": "產品搜尋量成長 %（Google Trends）", "sga": "營業費用（推銷+管理+研發）", "stockCode": "股票代號（例如 2330）", "storeGrowth": "門市／產能成長 %", "ta": "資產總計", "tokenLabel": "你的 FinMind token（選填）", "totalScore": "紅旗總分", "verdictHigh": "高警示 — 每一項紅旗都要找到合理解釋", "verdictLow": "低警示 — 未見明顯異常（不保證沒問題）", "verdictMid": "中警示 — 列入觀察，下一季追蹤", "verdictTop": "優先深挖 — 逐項讀附註與關係人交易"}, "fr": {"backPractice": "Entraînement à la compréhension orale du français", "moreTools": "Plus d’outils gratuits", "autoNote": "Les données sont récupérées dans votre navigateur via FinMind et comparées sur 12 mois. Rien n’est envoyé à Toolingua.", "autoTitle": "Contrôle automatique — actions taïwanaises", "benfordBtn": "Lancer le test", "benfordTitle": "Test de Benford (300+ montants)", "ca": "Actifs courants", "cash": "Trésorerie", "cfo": "Flux de trésorerie d’exploitation", "cl": "Passifs courants", "cogs": "Coût des ventes", "contract": "Actifs sur contrats", "curPeriod": "Actuel", "dep": "Amortissement", "disclaimer": "Un score élevé signifie « à investiguer », pas une preuve de fraude.", "elecGrowth": "Croissance de l’électricité %", "empGrowth": "Croissance des employés %", "fetchBtn": "Récupérer et vérifier", "fetchFail": "Échec de récupération. Saisie manuelle possible.", "finLayer": "Couche financière", "footLayer": "Couche empreinte", "footTitle": "Empreinte non financière (croissance %)", "gov1": "Changement d’auditeur inattendu", "gov2": "Directeur financier démissionnaire", "gov3": "États retraités ou en retard", "gov4": "Opinion avec réserve / continuité douteuse", "gov5": "Administrateurs ont nanti >50 %", "gov6": "Levées fréquentes, profit stagnant", "gov7": "Transactions liées opaques", "gov8": "Filiales en paradis fiscaux, gros flux", "govLayer": "Couche gouvernance", "govTitle": "Signaux de gouvernance", "inv": "Stocks", "jobGrowth": "Croissance des offres d’emploi %", "loading": "Récupération des états…", "manualTitle": "Données financières (auto ou manuelles)", "mscore": "Score M de Beneish", "ncl": "Passifs non courants", "ni": "Résultat net", "otherRec": "Autres créances", "ppe": "Immobilisations corporelles", "prepay": "Charges payées d’avance", "prevPeriod": "Précédent", "rec": "Créances clients", "relatedSales": "Ventes aux parties liées", "resultTitle": "Résultat", "rev": "Chiffre d’affaires", "sampleBtn": "Charger un exemple suspect", "searchGrowth": "Croissance des recherches produit %", "sga": "Charges d’exploitation", "stockCode": "Code boursier (ex. 2330)", "storeGrowth": "Croissance magasins/capacité %", "ta": "Total des actifs", "tokenLabel": "Votre jeton FinMind (optionnel)", "totalScore": "Score total", "verdictHigh": "Alerte élevée", "verdictLow": "Alerte faible", "verdictMid": "Alerte moyenne — à surveiller", "verdictTop": "Priorité — lire les notes"}, "de": {"backPractice": "Französisch-Hörverständnis üben", "moreTools": "Weitere kostenlose Werkzeuge", "autoNote": "Die Daten werden in Ihrem Browser von FinMind geladen (letzte 12 Monate vs. vorherige 12). Nichts wird hochgeladen.", "autoTitle": "Automatische Prüfung — Taiwan-Aktien", "benfordBtn": "Benford prüfen", "benfordTitle": "Benford-Test (300+ Beträge)", "ca": "Umlaufvermögen", "cash": "Zahlungsmittel", "cfo": "Operativer Cashflow", "cl": "Kurzfristige Verbindlichkeiten", "cogs": "Umsatzkosten", "contract": "Vertragsvermögenswerte", "curPeriod": "Aktuell", "dep": "Abschreibung", "disclaimer": "Ein hoher Wert heißt „prüfen“, nicht Betrugsbeweis.", "elecGrowth": "Stromverbrauchswachstum %", "empGrowth": "Mitarbeiterwachstum %", "fetchBtn": "Abrufen & prüfen", "fetchFail": "Abruf fehlgeschlagen. Manuelle Eingabe möglich.", "finLayer": "Finanzebene", "footLayer": "Spuren-Ebene", "footTitle": "Nicht-finanzielle Spuren (Wachstum %)", "gov1": "Unerwarteter Prüferwechsel", "gov2": "Finanzchef zurückgetreten", "gov3": "Abschluss korrigiert/verspätet", "gov4": "Eingeschränktes Testat / Fortführung zweifelhaft", "gov5": "Vorstand verpfändete >50 %", "gov6": "Häufige Kapitalerhöhungen ohne Gewinn", "gov7": "Undurchsichtige Nahestehenden-Geschäfte", "gov8": "Steueroasen-Tochter mit großen Strömen", "govLayer": "Governance-Ebene", "govTitle": "Governance-Warnsignale", "inv": "Vorräte", "jobGrowth": "Stellenanzeigenwachstum %", "loading": "Lade Abschlüsse…", "manualTitle": "Finanzdaten (auto oder manuell)", "mscore": "Beneish M-Score", "ncl": "Langfristige Verbindlichkeiten", "ni": "Nettogewinn", "otherRec": "Sonstige Forderungen", "ppe": "Sachanlagen", "prepay": "Vorauszahlungen", "prevPeriod": "Vorherig", "rec": "Forderungen", "relatedSales": "Umsatz mit verbundenen Unternehmen", "resultTitle": "Ergebnis", "rev": "Umsatz", "sampleBtn": "Verdächtiges Beispiel laden", "searchGrowth": "Produkt-Suchwachstum %", "sga": "Betriebsaufwand", "stockCode": "Aktienkürzel (z. B. 2330)", "storeGrowth": "Filial-/Kapazitätswachstum %", "ta": "Gesamtvermögen", "tokenLabel": "Ihr FinMind-Token (optional)", "totalScore": "Gesamtwert", "verdictHigh": "Hohe Warnung", "verdictLow": "Niedrige Warnung", "verdictMid": "Mittlere Warnung — beobachten", "verdictTop": "Priorität — Anhang lesen"}, "es": {"backPractice": "Práctica de comprensión auditiva en francés", "moreTools": "Más herramientas gratuitas", "autoNote": "Los datos se obtienen en tu navegador desde FinMind (últimos 12 meses vs. anteriores). Nada se sube a Toolingua.", "autoTitle": "Control automático — acciones de Taiwán", "benfordBtn": "Ejecutar Benford", "benfordTitle": "Prueba de Benford (300+ importes)", "ca": "Activos corrientes", "cash": "Efectivo", "cfo": "Flujo de caja operativo", "cl": "Pasivos corrientes", "cogs": "Costo de ventas", "contract": "Activos por contrato", "curPeriod": "Actual", "dep": "Depreciación", "disclaimer": "Una puntuación alta significa «investigar», no prueba de fraude.", "elecGrowth": "Crecimiento de electricidad %", "empGrowth": "Crecimiento de empleados %", "fetchBtn": "Obtener y comprobar", "fetchFail": "Fallo de obtención. Entrada manual disponible.", "finLayer": "Capa financiera", "footLayer": "Capa huella", "footTitle": "Huella no financiera (crecimiento %)", "gov1": "Cambio inesperado de auditor", "gov2": "Renuncia del director financiero", "gov3": "Estados reformulados o tardíos", "gov4": "Opinión calificada / empresa en marcha", "gov5": "Directores pignoraron >50 %", "gov6": "Ampliaciones frecuentes sin mejora", "gov7": "Operaciones vinculadas opacas", "gov8": "Filiales en paraísos fiscales", "govLayer": "Capa gobernanza", "govTitle": "Señales de gobernanza", "inv": "Inventario", "jobGrowth": "Crecimiento de ofertas de empleo %", "loading": "Obteniendo estados…", "manualTitle": "Datos financieros (auto o manual)", "mscore": "M-Score de Beneish", "ncl": "Pasivos no corrientes", "ni": "Beneficio neto", "otherRec": "Otras cuentas por cobrar", "ppe": "Propiedad, planta y equipo", "prepay": "Pagos anticipados", "prevPeriod": "Anterior", "rec": "Cuentas por cobrar", "relatedSales": "Ventas a partes relacionadas", "resultTitle": "Resultado", "rev": "Ingresos", "sampleBtn": "Cargar ejemplo sospechoso", "searchGrowth": "Crecimiento de búsquedas %", "sga": "Gastos operativos", "stockCode": "Código bursátil (ej. 2330)", "storeGrowth": "Crecimiento tiendas/capacidad %", "ta": "Activos totales", "tokenLabel": "Tu token FinMind (opcional)", "totalScore": "Puntuación total", "verdictHigh": "Alerta alta", "verdictLow": "Alerta baja", "verdictMid": "Alerta media — vigilar", "verdictTop": "Prioridad — leer notas"}, "pt": {"backPractice": "Prática de compreensão oral em francês", "moreTools": "Mais ferramentas gratuitas", "autoNote": "Os dados são buscados no seu navegador via FinMind (últimos 12 meses vs. anteriores). Nada é enviado ao Toolingua.", "autoTitle": "Verificação automática — ações de Taiwan", "benfordBtn": "Executar Benford", "benfordTitle": "Teste de Benford (300+ valores)", "ca": "Ativo circulante", "cash": "Caixa", "cfo": "Fluxo de caixa operacional", "cl": "Passivo circulante", "cogs": "Custo das mercadorias", "contract": "Ativos de contrato", "curPeriod": "Atual", "dep": "Depreciação", "disclaimer": "Pontuação alta significa “investigar”, não prova de fraude.", "elecGrowth": "Crescimento de eletricidade %", "empGrowth": "Crescimento de funcionários %", "fetchBtn": "Buscar e verificar", "fetchFail": "Falha na busca. Entrada manual disponível.", "finLayer": "Camada financeira", "footLayer": "Camada pegada", "footTitle": "Pegada não financeira (crescimento %)", "gov1": "Troca inesperada de auditor", "gov2": "Saída do diretor financeiro", "gov3": "Demonstrações reapresentadas/atrasadas", "gov4": "Opinião qualificada / continuidade", "gov5": "Diretores penhoraram >50 %", "gov6": "Captações frequentes sem melhora", "gov7": "Transações com partes relacionadas opacas", "gov8": "Subsidiárias em paraísos fiscais", "govLayer": "Camada governança", "govTitle": "Sinais de governança", "inv": "Estoque", "jobGrowth": "Crescimento de vagas %", "loading": "Buscando demonstrações…", "manualTitle": "Dados financeiros (auto ou manual)", "mscore": "M-Score de Beneish", "ncl": "Passivo não circulante", "ni": "Lucro líquido", "otherRec": "Outros recebíveis", "ppe": "Imobilizado", "prepay": "Pagamentos antecipados", "prevPeriod": "Anterior", "rec": "Contas a receber", "relatedSales": "Vendas a partes relacionadas", "resultTitle": "Resultado", "rev": "Receita", "sampleBtn": "Carregar exemplo suspeito", "searchGrowth": "Crescimento de buscas %", "sga": "Despesas operacionais", "stockCode": "Código da ação (ex. 2330)", "storeGrowth": "Crescimento lojas/capacidade %", "ta": "Ativos totais", "tokenLabel": "Seu token FinMind (opcional)", "totalScore": "Pontuação total", "verdictHigh": "Alerta alto", "verdictLow": "Alerta baixo", "verdictMid": "Alerta médio — acompanhar", "verdictTop": "Prioridade — ler notas"}, "it": {"backPractice": "Esercizi di ascolto in francese", "moreTools": "Altri strumenti gratuiti", "autoNote": "I dati sono recuperati nel browser da FinMind (ultimi 12 mesi vs precedenti). Nulla viene caricato.", "autoTitle": "Controllo automatico — azioni Taiwan", "benfordBtn": "Esegui Benford", "benfordTitle": "Test di Benford (300+ importi)", "ca": "Attività correnti", "cash": "Liquidità", "cfo": "Flusso di cassa operativo", "cl": "Passività correnti", "cogs": "Costo del venduto", "contract": "Attività contrattuali", "curPeriod": "Attuale", "dep": "Ammortamento", "disclaimer": "Un punteggio alto significa “da verificare”, non prova di frode.", "elecGrowth": "Crescita elettricità %", "empGrowth": "Crescita dipendenti %", "fetchBtn": "Recupera e verifica", "fetchFail": "Recupero fallito. Inserimento manuale possibile.", "finLayer": "Livello finanziario", "footLayer": "Livello impronta", "footTitle": "Impronta non finanziaria (crescita %)", "gov1": "Cambio revisore inatteso", "gov2": "Dimissioni del CFO", "gov3": "Bilancio rettificato/in ritardo", "gov4": "Giudizio con rilievi / continuità", "gov5": "Amministratori hanno pegnato >50 %", "gov6": "Aumenti frequenti senza utili", "gov7": "Operazioni correlate opache", "gov8": "Controllate in paradisi fiscali", "govLayer": "Livello governance", "govTitle": "Segnali di governance", "inv": "Magazzino", "jobGrowth": "Crescita offerte di lavoro %", "loading": "Recupero bilanci…", "manualTitle": "Dati finanziari (auto o manuali)", "mscore": "M-Score di Beneish", "ncl": "Passività non correnti", "ni": "Utile netto", "otherRec": "Altri crediti", "ppe": "Immobili, impianti e macchinari", "prepay": "Pagamenti anticipati", "prevPeriod": "Precedente", "rec": "Crediti commerciali", "relatedSales": "Vendite a parti correlate", "resultTitle": "Risultato", "rev": "Ricavi", "sampleBtn": "Carica esempio sospetto", "searchGrowth": "Crescita ricerche prodotto %", "sga": "Costi operativi", "stockCode": "Codice azionario (es. 2330)", "storeGrowth": "Crescita negozi/capacità %", "ta": "Totale attività", "tokenLabel": "Token FinMind (facoltativo)", "totalScore": "Punteggio totale", "verdictHigh": "Allerta alta", "verdictLow": "Allerta bassa", "verdictMid": "Allerta media — monitorare", "verdictTop": "Priorità — leggere le note"}, "nl": {"backPractice": "Frans luisteren oefenen", "moreTools": "Meer gratis tools", "autoNote": "Gegevens worden in je browser opgehaald via FinMind (laatste 12 maanden vs vorige). Niets wordt geüpload.", "autoTitle": "Automatische controle — Taiwan-aandelen", "benfordBtn": "Benford uitvoeren", "benfordTitle": "Benford-test (300+ bedragen)", "ca": "Vlottende activa", "cash": "Geldmiddelen", "cfo": "Operationele kasstroom", "cl": "Kortlopende schulden", "cogs": "Kostprijs van de omzet", "contract": "Contractactiva", "curPeriod": "Huidig", "dep": "Afschrijving", "disclaimer": "Een hoge score betekent “onderzoeken”, geen bewijs van fraude.", "elecGrowth": "Groei elektriciteitsverbruik %", "empGrowth": "Groei werknemers %", "fetchBtn": "Ophalen & controleren", "fetchFail": "Ophalen mislukt. Handmatig invoeren kan.", "finLayer": "Financiële laag", "footLayer": "Voetafdruklaag", "footTitle": "Niet-financiële voetafdruk (groei %)", "gov1": "Onverwachte accountantswissel", "gov2": "CFO vertrokken", "gov3": "Jaarrekening herzien/laat", "gov4": "Verklaring met beperking / continuïteit", "gov5": "Bestuurders verpandden >50 %", "gov6": "Frequente emissies zonder winst", "gov7": "Ondoorzichtige verbonden transacties", "gov8": "Belastingparadijs-dochter, grote stromen", "govLayer": "Governance-laag", "govTitle": "Governance-waarschuwingen", "inv": "Voorraad", "jobGrowth": "Groei vacatures %", "loading": "Ophalen…", "manualTitle": "Financiële gegevens (auto of handmatig)", "mscore": "Beneish M-Score", "ncl": "Langlopende schulden", "ni": "Nettowinst", "otherRec": "Overige vorderingen", "ppe": "Materiële vaste activa", "prepay": "Vooruitbetalingen", "prevPeriod": "Vorig", "rec": "Vorderingen", "relatedSales": "Verkoop aan verbonden partijen", "resultTitle": "Resultaat", "rev": "Omzet", "sampleBtn": "Verdacht voorbeeld laden", "searchGrowth": "Groei productzoekopdrachten %", "sga": "Bedrijfskosten", "stockCode": "Aandelencode (bijv. 2330)", "storeGrowth": "Groei winkels/capaciteit %", "ta": "Totale activa", "tokenLabel": "Je FinMind-token (optioneel)", "totalScore": "Totale score", "verdictHigh": "Hoog alarm", "verdictLow": "Laag alarm", "verdictMid": "Middel alarm — volgen", "verdictTop": "Prioriteit — lees toelichting"}, "ja": {"backPractice": "フランス語リスニング練習", "moreTools": "その他の無料ツール", "autoNote": "データはブラウザから FinMind を取得し、直近12か月と前12か月を比較します。Toolingua へ送信されません。", "autoTitle": "自動チェック — 台湾上場・店頭株", "benfordBtn": "ベンフォード実行", "benfordTitle": "ベンフォード検定（300件以上）", "ca": "流動資産合計", "cash": "現金及び現金同等物", "cfo": "営業キャッシュフロー", "cl": "流動負債合計", "cogs": "売上原価", "contract": "契約資産", "curPeriod": "当期", "dep": "減価償却費", "disclaimer": "高スコアは「要調査」であって不正の証明ではありません。", "elecGrowth": "電力使用量成長 %", "empGrowth": "従業員数成長 %", "fetchBtn": "自動取得してチェック", "fetchFail": "自動取得に失敗。手入力できます。", "finLayer": "財務層", "footLayer": "フットプリント層", "footTitle": "非財務フットプリント（前年比 %）", "gov1": "監査人の予期せぬ交代", "gov2": "CFO・経理責任者の退職", "gov3": "財務諸表の訂正・遅延", "gov4": "限定付意見・継続企業疑義", "gov5": "取締役が株式50%超を担保", "gov6": "頻繁な増資、利益改善なし", "gov7": "関連当事者取引が大きく価格不透明", "gov8": "タックスヘイブン子会社の大口取引", "govLayer": "ガバナンス層", "govTitle": "ガバナンスの危険信号", "inv": "棚卸資産", "jobGrowth": "求人数成長 %", "loading": "財務諸表を取得中…", "manualTitle": "財務データ（自動入力・手入力可）", "mscore": "Beneish Mスコア", "ncl": "固定負債合計", "ni": "当期純利益", "otherRec": "その他の未収金", "ppe": "有形固定資産", "prepay": "前払金", "prevPeriod": "前期", "rec": "受取手形・売掛金", "relatedSales": "関連当事者への売上", "resultTitle": "結果", "rev": "売上高", "sampleBtn": "疑わしい例を読み込む", "searchGrowth": "製品検索量成長 %", "sga": "営業費用", "stockCode": "銘柄コード（例 2330）", "storeGrowth": "店舗・生産能力成長 %", "ta": "資産合計", "tokenLabel": "FinMind トークン（任意）", "totalScore": "合計スコア", "verdictHigh": "高警戒", "verdictLow": "低警戒", "verdictMid": "中警戒 — 次四半期も確認", "verdictTop": "優先調査 — 注記を読む"}, "ko": {"backPractice": "프랑스어 듣기 연습", "moreTools": "무료 도구 더 보기", "autoNote": "데이터는 브라우저에서 FinMind로 조회하며 최근 12개월과 이전 12개월을 비교합니다.", "autoTitle": "자동 검사 — 대만 상장·OTC 주식", "benfordBtn": "벤포드 실행", "benfordTitle": "벤포드 검사(300건 이상)", "ca": "유동자산", "cash": "현금및현금성자산", "cfo": "영업활동현금흐름", "cl": "유동부채", "cogs": "매출원가", "contract": "계약자산", "curPeriod": "당기", "dep": "감가상각비", "disclaimer": "높은 점수는 조사 필요를 뜻하며 사기의 증거가 아닙니다.", "elecGrowth": "전력 사용 성장 %", "empGrowth": "직원 수 성장 %", "fetchBtn": "자동 조회 및 검사", "fetchFail": "자동 조회 실패. 직접 입력하세요.", "finLayer": "재무 층", "footLayer": "발자국 층", "footTitle": "비재무 발자국(전년 대비 %)", "gov1": "감사인 예상 외 교체", "gov2": "CFO/회계책임자 사임", "gov3": "재무제표 정정/지연 제출", "gov4": "한정의견/계속기업 불확실성", "gov5": "이사 지분 담보 >50%", "gov6": "잦은 증자, 이익 개선 없음", "gov7": "특수관계자 거래 크고 가격 불투명", "gov8": "조세피난처 자회사 대규모 거래", "govLayer": "지배구조 층", "govTitle": "지배구조 위험 신호", "inv": "재고자산", "jobGrowth": "채용 공고 성장 %", "loading": "재무제표 조회 중…", "manualTitle": "재무 데이터(자동 입력 또는 직접 입력)", "mscore": "Beneish M-Score", "ncl": "비유동부채", "ni": "당기순이익", "otherRec": "기타수취채권", "ppe": "유형자산", "prepay": "선급금", "prevPeriod": "전기", "rec": "매출채권", "relatedSales": "특수관계자 매출", "resultTitle": "결과", "rev": "매출액", "sampleBtn": "의심 사례 불러오기", "searchGrowth": "제품 검색량 성장 %", "sga": "영업비용", "stockCode": "종목 코드(예: 2330)", "storeGrowth": "매장/생산능력 성장 %", "ta": "자산총계", "tokenLabel": "FinMind 토큰(선택)", "totalScore": "총점", "verdictHigh": "높은 경보", "verdictLow": "낮은 경보", "verdictMid": "중간 경보 — 다음 분기 관찰", "verdictTop": "우선 심층 조사 — 주석 확인"}, "zh-Hans": {"backPractice": "法语听力练习", "moreTools": "更多免费工具", "autoNote": "数据由你的浏览器向 FinMind 抓取，以最近 12 个月对比前 12 个月计算，不会上传。", "autoTitle": "全自动检查 — 台湾上市柜股票", "benfordBtn": "执行班佛检查", "benfordTitle": "班佛检查（贴上 300 笔以上原始金额）", "ca": "流动资产合计", "cash": "现金及约当现金", "cfo": "营业活动现金流量", "cl": "流动负债合计", "cogs": "营业成本", "contract": "合约资产", "curPeriod": "本期", "dep": "折旧费用", "disclaimer": "分数高代表「值得深挖」，不是造假证据。下结论前务必核对原始财报。", "elecGrowth": "用电量成长 %", "empGrowth": "员工人数成长 %", "fetchBtn": "自动抓财报并检查", "fetchFail": "自动抓取失败，可改在下方手动输入数字。", "finLayer": "财报层", "footLayer": "足迹层", "footTitle": "非财务足迹（与去年相比成长 %）", "gov1": "会计师异常更换", "gov2": "财务长／主办会计离职", "gov3": "财报更正／重编／延迟申报", "gov4": "保留意见／继续经营疑虑", "gov5": "董监持股质押 >50%", "gov6": "频繁增资／可转债，获利未改善", "gov7": "重大关系人交易且定价含糊", "gov8": "租税天堂子公司交易金额大", "govLayer": "治理层", "govTitle": "治理红旗（有就勾选）", "inv": "存货", "jobGrowth": "招聘职缺成长 %", "loading": "正在抓取财报…", "manualTitle": "财报数字（自动填入，也可手动输入）", "mscore": "Beneish M-Score", "ncl": "非流动负债合计", "ni": "本期净利", "otherRec": "其他应收款", "ppe": "不动产、厂房及设备", "prepay": "预付款项", "prevPeriod": "上期", "rec": "应收票据及账款", "relatedSales": "关系人销货收入", "resultTitle": "检查结果", "rev": "营业收入", "sampleBtn": "载入可疑公司范例", "searchGrowth": "产品搜寻量成长 %", "sga": "营业费用", "stockCode": "股票代码（例如 2330）", "storeGrowth": "门市／产能成长 %", "ta": "资产总计", "tokenLabel": "你的 FinMind token（选填）", "totalScore": "红旗总分", "verdictHigh": "高警示 — 每一项红旗都要找到合理解释", "verdictLow": "低警示 — 未见明显异常", "verdictMid": "中警示 — 列入观察，下一季追踪", "verdictTop": "优先深挖 — 逐项读附注与关系人交易"}, "ar": {"backPractice": "تدريب الاستماع للفرنسية", "moreTools": "المزيد من الأدوات المجانية", "autoNote": "تُجلب البيانات في متصفحك من FinMind وتُقارن آخر 12 شهرًا بالسابقة.", "autoTitle": "فحص تلقائي — أسهم تايوان", "benfordBtn": "تشغيل بنفورد", "benfordTitle": "فحص بنفورد (300+ مبلغ)", "ca": "الأصول المتداولة", "cash": "النقد", "cfo": "التدفق النقدي التشغيلي", "cl": "الخصوم المتداولة", "cogs": "تكلفة المبيعات", "contract": "أصول العقود", "curPeriod": "الحالي", "dep": "الإهلاك", "disclaimer": "النتيجة المرتفعة تعني التحقيق، لا إثبات الاحتيال.", "elecGrowth": "نمو الكهرباء %", "empGrowth": "نمو الموظفين %", "fetchBtn": "جلب وفحص تلقائيًا", "fetchFail": "فشل الجلب. الإدخال اليدوي متاح.", "finLayer": "الطبقة المالية", "footLayer": "طبقة البصمة", "footTitle": "البصمة غير المالية (النمو %)", "gov1": "تغيير مدقق غير متوقع", "gov2": "استقالة المدير المالي", "gov3": "إعادة إصدار أو تأخير", "gov4": "رأي متحفظ / شك الاستمرارية", "gov5": "رهن المديرين >50٪", "gov6": "زيادات رأس مال متكررة دون تحسن", "gov7": "صفقات أطراف ذات علاقة غامضة", "gov8": "شركات في ملاذات ضريبية", "govLayer": "طبقة الحوكمة", "govTitle": "إشارات حوكمة", "inv": "المخزون", "jobGrowth": "نمو إعلانات الوظائف %", "loading": "جارٍ الجلب…", "manualTitle": "البيانات المالية (تلقائي أو يدوي)", "mscore": "درجة Beneish M", "ncl": "الخصوم غير المتداولة", "ni": "صافي الدخل", "otherRec": "ذمم أخرى", "ppe": "الممتلكات والمعدات", "prepay": "مدفوعات مقدمة", "prevPeriod": "السابق", "rec": "الذمم المدينة", "relatedSales": "مبيعات للأطراف ذات العلاقة", "resultTitle": "النتيجة", "rev": "الإيرادات", "sampleBtn": "تحميل مثال مشبوه", "searchGrowth": "نمو بحث المنتج %", "sga": "المصروفات التشغيلية", "stockCode": "رمز السهم (مثال 2330)", "storeGrowth": "نمو المتاجر/الطاقة %", "ta": "إجمالي الأصول", "tokenLabel": "رمز FinMind الخاص بك (اختياري)", "totalScore": "النتيجة الإجمالية", "verdictHigh": "تنبيه مرتفع", "verdictLow": "تنبيه منخفض", "verdictMid": "تنبيه متوسط", "verdictTop": "أولوية قصوى"}, "hi": {"backPractice": "फ्रेंच सुनने का अभ्यास", "moreTools": "और मुफ़्त उपकरण", "autoNote": "डेटा आपके ब्राउज़र में FinMind से लिया जाता है (पिछले 12 माह बनाम उससे पहले के 12 माह)।", "autoTitle": "स्वचालित जाँच — ताइवान शेयर", "benfordBtn": "बेनफोर्ड चलाएँ", "benfordTitle": "बेनफोर्ड जाँच (300+ राशियाँ)", "ca": "चालू परिसंपत्तियाँ", "cash": "नकद", "cfo": "परिचालन नकदी प्रवाह", "cl": "चालू देनदारियाँ", "cogs": "बिक्री की लागत", "contract": "अनुबंध परिसंपत्तियाँ", "curPeriod": "वर्तमान", "dep": "मूल्यह्रास", "disclaimer": "उच्च स्कोर का अर्थ जाँच है, धोखाधड़ी का प्रमाण नहीं।", "elecGrowth": "बिजली उपयोग वृद्धि %", "empGrowth": "कर्मचारी वृद्धि %", "fetchBtn": "स्वतः लाएँ और जाँचें", "fetchFail": "स्वतः प्राप्ति विफल। मैन्युअल 입력 संभव।", "finLayer": "वित्तीय परत", "footLayer": "पदचिह्न परत", "footTitle": "गैर-वित्तीय पदचिह्न (वृद्धि %)", "gov1": "लेखा परीक्षक का अप्रत्याशित बदलाव", "gov2": "CFO का इस्तीफ़ा", "gov3": "वित्तीय विवरण संशोधित/देरी", "gov4": "योग्य राय / चालू व्यवसाय संदेह", "gov5": "निदेशकों ने >50% गिरवी रखे", "gov6": "बार-बार पूंजी जुटाना, लाभ नहीं", "gov7": "संबंधित पक्ष सौदे अपारदर्शी", "gov8": "टैक्स हेवन सहायक कंपनियाँ", "govLayer": "शासन परत", "govTitle": "शासन लाल झंडे", "inv": "इन्वेंटरी", "jobGrowth": "नौकरी पोस्टिंग वृद्धि %", "loading": "वित्तीय विवरण ला रहे हैं…", "manualTitle": "वित्तीय डेटा (स्वतः या मैन्युअल)", "mscore": "Beneish M-Score", "ncl": "गैर-चालू देनदारियाँ", "ni": "शुद्ध आय", "otherRec": "अन्य प्राप्य", "ppe": "संपत्ति, संयंत्र और उपकरण", "prepay": "पूर्व भुगतान", "prevPeriod": "पिछला", "rec": "प्राप्य खाते", "relatedSales": "संबंधित पक्ष बिक्री", "resultTitle": "परिणाम", "rev": "आय", "sampleBtn": "संदिग्ध उदाहरण लोड करें", "searchGrowth": "उत्पाद खोज वृद्धि %", "sga": "परिचालन व्यय", "stockCode": "स्टॉक कोड (जैसे 2330)", "storeGrowth": "स्टोर/क्षमता वृद्धि %", "ta": "कुल परिसंपत्तियाँ", "tokenLabel": "आपका FinMind टोकन (वैकल्पिक)", "totalScore": "कुल स्कोर", "verdictHigh": "उच्च चेतावनी", "verdictLow": "कम चेतावनी", "verdictMid": "मध्यम चेतावनी", "verdictTop": "प्राथमिकता गहन जाँच"}, "ru": {"backPractice": "Практика аудирования на французском", "moreTools": "Ещё бесплатные инструменты", "autoNote": "Данные загружаются в браузере из FinMind: последние 12 месяцев против предыдущих 12.", "autoTitle": "Автопроверка — акции Тайваня", "benfordBtn": "Проверить Бенфорда", "benfordTitle": "Проверка Бенфорда (300+ сумм)", "ca": "Оборотные активы", "cash": "Денежные средства", "cfo": "Операционный денежный поток", "cl": "Краткосрочные обязательства", "cogs": "Себестоимость", "contract": "Контрактные активы", "curPeriod": "Текущий", "dep": "Амортизация", "disclaimer": "Высокий балл — повод проверить, а не доказательство мошенничества.", "elecGrowth": "Рост потребления электроэнергии %", "empGrowth": "Рост сотрудников %", "fetchBtn": "Загрузить и проверить", "fetchFail": "Загрузка не удалась. Введите вручную.", "finLayer": "Финансовый слой", "footLayer": "Слой следа", "footTitle": "Нефинансовый след (рост %)", "gov1": "Неожиданная смена аудитора", "gov2": "Уход финансового директора", "gov3": "Пересмотр или задержка отчётности", "gov4": "Оговорка / сомнение в непрерывности", "gov5": "Директора заложили >50%", "gov6": "Частые допэмиссии без прибыли", "gov7": "Непрозрачные сделки со связанными сторонами", "gov8": "Дочерние компании в офшорах", "govLayer": "Слой управления", "govTitle": "Управленческие красные флаги", "inv": "Запасы", "jobGrowth": "Рост вакансий %", "loading": "Загрузка отчётности…", "manualTitle": "Финансовые данные (авто или вручную)", "mscore": "Beneish M-Score", "ncl": "Долгосрочные обязательства", "ni": "Чистая прибыль", "otherRec": "Прочая дебиторская задолженность", "ppe": "Основные средства", "prepay": "Предоплаты", "prevPeriod": "Предыдущий", "rec": "Дебиторская задолженность", "relatedSales": "Продажи связанным сторонам", "resultTitle": "Результат", "rev": "Выручка", "sampleBtn": "Загрузить подозрительный пример", "searchGrowth": "Рост поиска продукта %", "sga": "Операционные расходы", "stockCode": "Код акции (напр. 2330)", "storeGrowth": "Рост магазинов/мощностей %", "ta": "Итого активы", "tokenLabel": "Ваш токен FinMind (необязательно)", "totalScore": "Итоговый балл", "verdictHigh": "Высокий уровень", "verdictLow": "Низкий уровень", "verdictMid": "Средний уровень", "verdictTop": "Приоритетная проверка"}, "id": {"backPractice": "Latihan Mendengarkan Bahasa Prancis", "moreTools": "Alat gratis lainnya", "autoNote": "Data diambil di browser Anda dari FinMind: 12 bulan terakhir vs 12 bulan sebelumnya.", "autoTitle": "Cek otomatis — saham Taiwan", "benfordBtn": "Jalankan Benford", "benfordTitle": "Cek Benford (300+ nominal)", "ca": "Aset lancar", "cash": "Kas", "cfo": "Arus kas operasi", "cl": "Liabilitas jangka pendek", "cogs": "Harga pokok penjualan", "contract": "Aset kontrak", "curPeriod": "Saat ini", "dep": "Penyusutan", "disclaimer": "Skor tinggi berarti perlu diteliti, bukan bukti penipuan.", "elecGrowth": "Pertumbuhan listrik %", "empGrowth": "Pertumbuhan karyawan %", "fetchBtn": "Ambil & cek otomatis", "fetchFail": "Gagal mengambil. Input manual tersedia.", "finLayer": "Lapisan keuangan", "footLayer": "Lapisan jejak", "footTitle": "Jejak non-keuangan (pertumbuhan %)", "gov1": "Auditor berganti tak terduga", "gov2": "CFO mengundurkan diri", "gov3": "Laporan direstatement/terlambat", "gov4": "Opini wajar dengan pengecualian", "gov5": "Direksi menggadaikan >50%", "gov6": "Sering rights issue, laba tak membaik", "gov7": "Transaksi berelasi besar, harga kabur", "gov8": "Anak perusahaan tax haven", "govLayer": "Lapisan tata kelola", "govTitle": "Tanda bahaya tata kelola", "inv": "Persediaan", "jobGrowth": "Pertumbuhan lowongan %", "loading": "Mengambil laporan…", "manualTitle": "Data keuangan (otomatis atau manual)", "mscore": "Skor M Beneish", "ncl": "Liabilitas jangka panjang", "ni": "Laba bersih", "otherRec": "Piutang lain-lain", "ppe": "Aset tetap", "prepay": "Pembayaran di muka", "prevPeriod": "Sebelumnya", "rec": "Piutang usaha", "relatedSales": "Penjualan pihak berelasi", "resultTitle": "Hasil", "rev": "Pendapatan", "sampleBtn": "Muat contoh mencurigakan", "searchGrowth": "Pertumbuhan pencarian produk %", "sga": "Beban operasional", "stockCode": "Kode saham (mis. 2330)", "storeGrowth": "Pertumbuhan toko/kapasitas %", "ta": "Total aset", "tokenLabel": "Token FinMind Anda (opsional)", "totalScore": "Skor total", "verdictHigh": "Peringatan tinggi", "verdictLow": "Peringatan rendah", "verdictMid": "Peringatan sedang", "verdictTop": "Prioritas pendalaman"}, "tr": {"backPractice": "Fransızca Dinleme Pratiği", "moreTools": "Daha fazla ücretsiz araç", "autoNote": "Veriler tarayıcınızda FinMind’den alınır: son 12 ay, önceki 12 ay ile karşılaştırılır.", "autoTitle": "Otomatik kontrol — Tayvan hisseleri", "benfordBtn": "Benford çalıştır", "benfordTitle": "Benford kontrolü (300+ tutar)", "ca": "Dönen varlıklar", "cash": "Nakit", "cfo": "Faaliyet nakit akışı", "cl": "Kısa vadeli yükümlülükler", "cogs": "Satışların maliyeti", "contract": "Sözleşme varlıkları", "curPeriod": "Güncel", "dep": "Amortisman", "disclaimer": "Yüksek skor araştırma gerekir demektir, dolandırıcılık kanıtı değildir.", "elecGrowth": "Elektrik kullanımı büyümesi %", "empGrowth": "Çalışan büyümesi %", "fetchBtn": "Otomatik getir ve kontrol et", "fetchFail": "Getirme başarısız. Manuel giriş yapın.", "finLayer": "Finansal katman", "footLayer": "İz katmanı", "footTitle": "Finansal olmayan iz (büyüme %)", "gov1": "Denetçi beklenmedik değişti", "gov2": "CFO istifa etti", "gov3": "Finansal tablolar düzeltildi/gecikti", "gov4": "Şartlı görüş / süreklilik şüphesi", "gov5": "Yöneticiler %50’den fazlasını rehin verdi", "gov6": "Sık sermaye artırımı, kâr iyileşmiyor", "gov7": "İlişkili taraf işlemleri şeffaf değil", "gov8": "Vergi cenneti iştirakleri", "govLayer": "Yönetişim katmanı", "govTitle": "Yönetişim kırmızı bayrakları", "inv": "Stoklar", "jobGrowth": "İş ilanı büyümesi %", "loading": "Finansal tablolar alınıyor…", "manualTitle": "Finansal veriler (otomatik veya manuel)", "mscore": "Beneish M-Skoru", "ncl": "Uzun vadeli yükümlülükler", "ni": "Net kâr", "otherRec": "Diğer alacaklar", "ppe": "Maddi duran varlıklar", "prepay": "Ön ödemeler", "prevPeriod": "Önceki", "rec": "Alacaklar", "relatedSales": "İlişkili taraf satışları", "resultTitle": "Sonuç", "rev": "Hasılat", "sampleBtn": "Şüpheli örneği yükle", "searchGrowth": "Ürün arama büyümesi %", "sga": "Faaliyet giderleri", "stockCode": "Hisse kodu (örn. 2330)", "storeGrowth": "Mağaza/kapasite büyümesi %", "ta": "Toplam varlıklar", "tokenLabel": "FinMind tokenınız (isteğe bağlı)", "totalScore": "Toplam skor", "verdictHigh": "Yüksek uyarı", "verdictLow": "Düşük uyarı", "verdictMid": "Orta uyarı", "verdictTop": "Öncelikli inceleme"}};
+const LANGS=[["zh-Hant", "繁體中文"], ["en", "English"], ["fr", "Français"], ["de", "Deutsch"], ["es", "Español"], ["pt", "Português"], ["it", "Italiano"], ["nl", "Nederlands"], ["ja", "日本語"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ar", "العربية"], ["hi", "हिन्दी"], ["ru", "Русский"], ["id", "Bahasa Indonesia"], ["tr", "Türkçe"]];
+let curLang='en';
+function t(k){const d=I18N[curLang]||{};return d[k]||(I18N.en||{})[k]||k;}
+function applyLang(l){curLang=LANGS.some(x=>x[0]===l)?l:'en';document.documentElement.lang=curLang;document.documentElement.dir=(curLang==='ar')?'rtl':'ltr';
+ document.querySelectorAll('[data-i18n]').forEach(e=>{e.textContent=t(e.dataset.i18n);});
+ document.querySelectorAll('[data-i18n-ph]').forEach(e=>{e.placeholder=t(e.dataset.i18nPh);});
+ const sel=document.getElementById('langSel');if(sel)sel.value=curLang;
+ try{localStorage.setItem('fr-listening-lang',curLang);}catch(e){}
+ if(window.__onLang)window.__onLang();}
+(function(){const sel=document.getElementById('langSel');LANGS.forEach(([c,n])=>{const o=document.createElement('option');o.value=c;o.textContent=n;sel.appendChild(o);});
+ sel.addEventListener('change',()=>applyLang(sel.value));
+ let saved=null;try{saved=localStorage.getItem('fr-listening-lang');}catch(e){}
+ if(!saved){const nav=(navigator.language||'en');saved=LANGS.map(x=>x[0]).find(c=>nav.toLowerCase().startsWith(c.toLowerCase().split('-')[0]))||'en';if(nav.toLowerCase().startsWith('zh'))saved='zh-Hant';}
+ applyLang(saved);})();
+function speak(text,lang,rate){if(!('speechSynthesis' in window))return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=lang;u.rate=rate||0.92;const vs=speechSynthesis.getVoices();const v=vs.find(v=>v.lang&&v.lang.toLowerCase().startsWith(lang.slice(0,2)));if(v)u.voice=v;speechSynthesis.speak(u);return true;}
+</script>
+<script>
+
+const FIELDS=['rev','cogs','rec','inv','ca','cash','ppe','ta','cl','ncl','sga','dep','ni','cfo','otherRec','prepay','contract','relatedSales'];
+function gv(k,s){const e=document.getElementById('f_'+k+'_'+s);const v=parseFloat(e.value);return isFinite(v)?v:null;}
+function div(a,b){return (a===null||b===null||b===0)?null:a/b;}
+function fmt(n,d){return (n===null||n===undefined||!isFinite(n))?'—':n.toFixed(d===undefined?2:d);}
+function pct(n){return (n===null||!isFinite(n))?'—':(n*100).toFixed(1)+'%';}
+function compute(){
+  const c={},p={};FIELDS.forEach(k=>{c[k]=gv(k,'c');p[k]=gv(k,'p');});
+  const dsri=div(div(c.rec,c.rev),div(p.rec,p.rev));
+  const gmC=div(c.rev-c.cogs,c.rev),gmP=div(p.rev-p.cogs,p.rev);
+  const gmi=div(gmP,gmC);
+  const aqi=div(1-div(c.ca+c.ppe,c.ta),1-div(p.ca+p.ppe,p.ta));
+  const sgi=div(c.rev,p.rev);
+  const depi=div(div(p.dep,p.dep+p.ppe),div(c.dep,c.dep+c.ppe));
+  const sgai=div(div(c.sga,c.rev),div(p.sga,p.rev));
+  const lvgi=div(div(c.cl+c.ncl,c.ta),div(p.cl+p.ncl,p.ta));
+  const tata=div(c.ni-c.cfo,c.ta);
+  let m=null;
+  if([dsri,gmi,aqi,sgi,depi,sgai,lvgi,tata].every(v=>v!==null&&isFinite(v))){
+    m=-4.84+0.920*dsri+0.528*gmi+0.404*aqi+0.892*sgi+0.115*depi-0.172*sgai+4.679*tata-0.327*lvgi;
+  }
+  const accrual=div(c.ni-c.cfo,(c.ta+p.ta)/2);
+  const cfoNi=div(c.cfo,c.ni);
+  const recGap=(c.rec!==null&&p.rec)?(c.rec/p.rec-(c.rev/p.rev)):null;
+  const invGap=(c.inv!==null&&p.inv)?(c.inv/p.inv-(c.rev/p.rev)):null;
+  const soft=(c.ca!==null&&c.ppe!==null&&c.ta)?1-(c.ca+c.ppe)/c.ta:null;
+  const hideC=(c.otherRec||0)+(c.prepay||0)+(c.contract||0);
+  const hideP=(p.otherRec||0)+(p.prepay||0)+(p.contract||0);
+  const hideGrowth=hideP>0?hideC/hideP-1:null;
+  const relRatio=div(c.relatedSales,c.rev);
+  const gmJump=(gmC!==null&&gmP!==null)?gmC-gmP:null;
+  let fin=0;
+  if(m!==null)fin+=m>-1.78?19:(m>-2.22?9:0);
+  if(accrual!==null)fin+=accrual>0.10?15:(accrual>0.05?8:(accrual>0?3:0));
+  if(c.ni>0&&cfoNi!==null)fin+=cfoNi<0?15:(cfoNi<0.5?10:(cfoNi<0.8?4:0));
+  if(recGap!==null)fin+=recGap>0.20?15:(recGap>0.10?8:(recGap>0.05?3:0));
+  if(invGap!==null)fin+=invGap>0.20?10:(invGap>0.10?5:0);
+  if(soft!==null)fin+=soft>0.60?10:(soft>0.45?5:0);
+  if(hideGrowth!==null)fin+=(hideGrowth>0.50&&c.ta&&hideC/c.ta>0.05)?10:(hideGrowth>0.30?4:0);
+  if(relRatio!==null)fin+=relRatio>0.30?10:(relRatio>0.15?5:0);
+  if(gmJump!==null)fin+=gmJump>0.08?6:(gmJump>0.05?3:0);
+  const revGrowth=(c.rev&&p.rev)?c.rev/p.rev-1:null;
+  let foot=0;
+  ['empGrowth','elecGrowth','storeGrowth','searchGrowth','jobGrowth'].forEach(k=>{
+    const v=parseFloat(document.getElementById('foot_'+k).value);
+    if(revGrowth!==null&&isFinite(v)){const gap=revGrowth-v/100;foot+=gap>0.20?6:(gap>0.10?3:0);}
+  });
+  foot=Math.min(24,foot);
+  let gov=0;document.querySelectorAll('.govchk').forEach(e=>{if(e.checked)gov+=parseFloat(e.dataset.score);});
+  gov=Math.min(30,gov);
+  const total=fin+foot+gov;
+  document.getElementById('rM').textContent=fmt(m);
+  document.getElementById('rFin').textContent=fin;
+  document.getElementById('rFoot').textContent=foot;
+  document.getElementById('rGov').textContent=gov;
+  document.getElementById('rTotal').textContent=total;
+  const zh=(typeof curLang!=='undefined'&&curLang==='zh-Hant');
+  document.getElementById('rVerdict').textContent=
+    total>=75?t('verdictTop'):total>=50?t('verdictHigh'):total>=25?t('verdictMid'):t('verdictLow');
+  const rows=[
+    ['DSRI',fmt(dsri),zh?'應收相對營收膨脹程度，>1.46 強警示':'Receivables vs sales, >1.46 strong flag'],
+    ['GMI',fmt(gmi),zh?'毛利率惡化程度':'Gross margin deterioration'],
+    ['AQI',fmt(aqi),zh?'軟性資產占比變化':'Soft-asset share change'],
+    ['SGI',fmt(sgi),zh?'營收成長倍數':'Sales growth multiple'],
+    ['DEPI',fmt(depi),zh?'折舊放慢程度':'Depreciation slowdown'],
+    ['SGAI',fmt(sgai),zh?'營業費用率變化':'SG&A ratio change'],
+    ['LVGI',fmt(lvgi),zh?'槓桿變化':'Leverage change'],
+    ['TATA',fmt(tata,3),zh?'淨利與現金流差距／總資產，權重最高':'Accruals / total assets, highest weight'],
+    [zh?'應計比率':'Accrual ratio',pct(accrual),zh?'帳面賺錢但現金沒進來':'Profit without cash'],
+    ['CFO / '+(zh?'淨利':'Net income'),fmt(cfoNi),zh?'獲利品質，<0.5 警示':'Earnings quality, <0.5 flag'],
+    [zh?'應收成長−營收成長':'Receivables gap',pct(recGap),zh?'虛增營收通常先堆應收':'Inflated sales pile into receivables'],
+    [zh?'存貨成長−營收成長':'Inventory gap',pct(invGap),zh?'塞貨或成本藏存貨':'Channel stuffing / hidden costs'],
+    [zh?'軟性資產占比':'Soft assets',pct(soft),zh?'商譽與無形資產減損空間':'Goodwill / intangible impairment room'],
+    [zh?'藏匿科目成長':'Hidden-account growth',pct(hideGrowth),zh?'其他應收+預付+合約資產':'Other receivables + prepayments + contract assets'],
+    [zh?'關係人銷貨占比':'Related-party sales',pct(relRatio),zh?'循環交易溫床':'Round-tripping risk'],
+    [zh?'毛利率變化':'Gross margin change',pct(gmJump),zh?'突然跳升要問成本去哪了':'Sudden jump: where did costs go?']
+  ];
+  document.getElementById('indTable').innerHTML=rows.map(r=>
+    '<tr><td><b>'+r[0]+'</b></td><td>'+r[1]+'</td><td class="muted">'+r[2]+'</td></tr>').join('');
+}
+FIELDS.forEach(k=>['c','p'].forEach(s=>document.getElementById('f_'+k+'_'+s).addEventListener('input',compute)));
+['empGrowth','elecGrowth','storeGrowth','searchGrowth','jobGrowth'].forEach(k=>
+  document.getElementById('foot_'+k).addEventListener('input',compute));
+document.querySelectorAll('.govchk').forEach(e=>e.addEventListener('change',compute));
+document.getElementById('sampleBtn').addEventListener('click',()=>{
+  const cur=[1500,1050,600,500,1400,100,400,3000,900,600,250,30,180,-50,300,200,100,450];
+  const prev=[1000,750,250,300,900,150,420,2200,600,500,200,35,80,90,80,60,20,50];
+  FIELDS.forEach((k,i)=>{document.getElementById('f_'+k+'_c').value=cur[i];
+    document.getElementById('f_'+k+'_p').value=prev[i];});
+  document.getElementById('foot_empGrowth').value=2;
+  document.getElementById('foot_elecGrowth').value=0;
+  document.getElementById('foot_jobGrowth').value=-10;
+  compute();
+});
+function pivot(rows){
+  const by={};
+  rows.forEach(r=>{if(!by[r.date])by[r.date]={};by[r.date][r.type]=r.value;
+    if(r.origin_name)by[r.date]['@'+r.origin_name]=r.value;});
+  return by;
+}
+function pick(obj,types,origins){
+  if(!obj)return null;
+  for(const ty of types){if(obj[ty]!==undefined&&obj[ty]!==null)return obj[ty];}
+  for(const o of origins){if(obj['@'+o]!==undefined&&obj['@'+o]!==null)return obj['@'+o];}
+  return null;
+}
+function sumPick(obj,pairs){
+  let s=0,found=false;
+  pairs.forEach(pr=>{const v=pick(obj,pr[0],pr[1]);if(v!==null){s+=v;found=true;}});
+  return found?s:null;
+}
+async function fetchDataset(ds,code,token,start){
+  const url='https://api.finmindtrade.com/api/v4/data?dataset='+ds+'&data_id='+
+    encodeURIComponent(code)+'&start_date='+start;
+  const opt=token?{headers:{'Authorization':'Bearer '+token}}:{};
+  const r=await fetch(url,opt);
+  if(!r.ok)throw new Error(ds+' '+r.status);
+  const j=await r.json();
+  if(!j.data||!j.data.length)throw new Error(ds+' empty');
+  return j.data;
+}
+document.getElementById('fetchBtn').addEventListener('click',async()=>{
+  const code=document.getElementById('stockCode').value.trim();
+  const token=document.getElementById('fmToken').value.trim();
+  const st=document.getElementById('fetchStatus');
+  if(!code)return;
+  st.textContent=t('loading');
+  try{
+    const start=(new Date().getFullYear()-3)+'-01-01';
+    const [inc,bal,cf]=await Promise.all([
+      fetchDataset('TaiwanStockFinancialStatements',code,token,start),
+      fetchDataset('TaiwanStockBalanceSheet',code,token,start),
+      fetchDataset('TaiwanStockCashFlowsStatement',code,token,start)]);
+    const I=pivot(inc),B=pivot(bal),C=pivot(cf);
+    const iDates=Object.keys(I).sort().slice(-8);
+    if(iDates.length<8)throw new Error('quarters');
+    const last4=iDates.slice(-4),prev4=iDates.slice(0,4);
+    function incSum(dates,types,origins){
+      let s=0;dates.forEach(d=>{const v=pick(I[d],types,origins);if(v!==null)s+=v;});return s;
+    }
+    function sgaSum(dates){
+      let s=0;
+      dates.forEach(d=>{
+        const total=pick(I[d],['OperatingExpenses'],['營業費用合計','營業費用']);
+        if(total!==null){s+=total;return;}
+        const parts=sumPick(I[d],[
+          [['SellingExpenses'],['推銷費用']],
+          [['AdministrativeExpenses','GeneralAndAdministrativeExpenses'],['管理費用']],
+          [['ResearchAndDevelopmentExpenses'],['研究發展費用']]]);
+        if(parts!==null)s+=parts;
+      });
+      return s;
+    }
+    const bDates=Object.keys(B).sort();
+    const bLatest=bDates[bDates.length-1];
+    const ly=bLatest.replace(/^\d{4}/,y=>String(parseInt(y)-1));
+    const bPrev=B[ly]?ly:bDates[bDates.length-5];
+    function balField(date,k){
+      const o=B[date];
+      const map={
+        rec:()=>sumPick(o,[[['AccountsReceivableNet'],['應收帳款淨額']],
+          [['NotesReceivableNet'],['應收票據淨額']],
+          [['AccountsReceivableDuefromRelatedPartiesNet'],['應收帳款－關係人淨額']]]),
+        inv:()=>pick(o,['Inventories','Inventory'],['存貨']),
+        ca:()=>pick(o,['CurrentAssets'],['流動資產合計']),
+        cash:()=>pick(o,['CashAndCashEquivalents'],['現金及約當現金']),
+        ppe:()=>pick(o,['PropertyPlantAndEquipment'],['不動產、廠房及設備']),
+        ta:()=>pick(o,['TotalAssets'],['資產總計']),
+        cl:()=>pick(o,['CurrentLiabilities'],['流動負債合計']),
+        ncl:()=>{const v=pick(o,['NonCurrentLiabilities'],['非流動負債合計']);
+          if(v!==null)return v;
+          const liab=pick(o,['Liabilities'],['負債總計']);
+          const cl=pick(o,['CurrentLiabilities'],['流動負債合計']);
+          return (liab!==null&&cl!==null)?liab-cl:null;},
+        otherRec:()=>pick(o,['OtherReceivables'],['其他應收款']),
+        prepay:()=>pick(o,['Prepayments'],['預付款項']),
+        contract:()=>pick(o,['ContractAssetsCurrent','CurrentContractAssets'],['合約資產－流動','合約資產'])
+      };
+      return map[k]?map[k]():null;
+    }
+    function cfTTM(types,origins,shiftYears){
+      const dates=Object.keys(C).sort();
+      let latest=dates[dates.length-1];
+      if(shiftYears){const y=parseInt(latest.slice(0,4))-shiftYears;
+        latest=y+latest.slice(4);if(!C[latest])return null;}
+      const y=parseInt(latest.slice(0,4));
+      const cur=pick(C[latest],types,origins);
+      if(cur===null)return null;
+      if(latest.slice(5)==='12-31')return cur;
+      const fyPrev=pick(C[(y-1)+'-12-31'],types,origins);
+      const samePrev=pick(C[(y-1)+latest.slice(4)],types,origins);
+      if(fyPrev===null||samePrev===null)return cur;
+      return cur+fyPrev-samePrev;
+    }
+    const vals={
+      rev:[incSum(last4,['Revenue'],['營業收入合計','營業收入']),incSum(prev4,['Revenue'],['營業收入合計','營業收入'])],
+      cogs:[incSum(last4,['CostOfGoodsSold'],['營業成本合計','營業成本']),incSum(prev4,['CostOfGoodsSold'],['營業成本合計','營業成本'])],
+      sga:[sgaSum(last4),sgaSum(prev4)],
+      ni:[incSum(last4,['IncomeAfterTaxes'],['本期淨利（淨損）','本期淨利']),incSum(prev4,['IncomeAfterTaxes'],['本期淨利（淨損）','本期淨利'])],
+      cfo:[cfTTM(['CashFlowsFromOperatingActivities'],['營業活動之淨現金流入（流出）'],0),
+           cfTTM(['CashFlowsFromOperatingActivities'],['營業活動之淨現金流入（流出）'],1)],
+      dep:[cfTTM(['DepreciationExpense','Depreciation'],['折舊費用'],0),
+           cfTTM(['DepreciationExpense','Depreciation'],['折舊費用'],1)]
+    };
+    ['rec','inv','ca','cash','ppe','ta','cl','ncl','otherRec','prepay','contract'].forEach(k=>{
+      vals[k]=[balField(bLatest,k),balField(bPrev,k)];
+    });
+    FIELDS.forEach(k=>{
+      if(vals[k]){
+        document.getElementById('f_'+k+'_c').value=vals[k][0]===null?'':Math.round(vals[k][0]);
+        document.getElementById('f_'+k+'_p').value=vals[k][1]===null?'':Math.round(vals[k][1]);
+      }
+    });
+    compute();
+    st.textContent=code+' · TTM '+last4[0]+' ~ '+last4[3]+' vs '+prev4[0]+' ~ '+prev4[3]+
+      ' · Balance '+bLatest+' vs '+bPrev+' · FinMind';
+  }catch(e){
+    st.textContent=t('fetchFail');
+  }
+});
+document.getElementById('benfordBtn').addEventListener('click',()=>{
+  const txt=document.getElementById('benfordInput').value;
+  const nums=txt.split(/[\s;]+/).map(s=>parseFloat(s.replace(/,/g,'')))
+    .filter(v=>isFinite(v)&&v!==0);
+  const out=document.getElementById('benfordOut');out.style.display='block';
+  if(nums.length<300){out.textContent='n = '+nums.length+' (< 300) — '+
+    ((typeof curLang!=='undefined'&&curLang==='zh-Hant')?'樣本太小，不要判讀':'Sample too small, do not interpret');return;}
+  const counts=Array(10).fill(0);
+  nums.forEach(v=>{const d=parseInt(Math.abs(v).toExponential(2)[0]);counts[d]++;});
+  let mad=0,parts=[];
+  for(let d=1;d<=9;d++){
+    const obs=counts[d]/nums.length,exp=Math.log10(1+1/d);
+    mad+=Math.abs(obs-exp);
+    parts.push(d+': '+(obs*100).toFixed(1)+'% / '+(exp*100).toFixed(1)+'%');
+  }
+  mad/=9;
+  const zh=(typeof curLang!=='undefined'&&curLang==='zh-Hant');
+  const verdict=mad<=0.006?(zh?'接近班佛分布':'Close conformity'):
+    mad<=0.012?(zh?'可接受':'Acceptable'):
+    mad<=0.014?(zh?'邊際，值得看哪個數字異常':'Marginal, inspect digits'):
+    (zh?'明顯偏離，逐筆查異常數字':'Nonconformity, drill down');
+  out.innerHTML='<b>n = '+nums.length+' · MAD = '+mad.toFixed(4)+' · '+verdict+'</b><br>'+parts.join(' · ');
+});
+window.__onLang=compute;
+compute();
+
+</script>
+<script>(function(){var CODE="en",SLUG="financial-statement-red-flag-checker",MAP={"en": "", "zh-Hant": "zh-hant", "fr": "fr", "de": "de", "es": "es", "pt": "pt", "it": "it", "nl": "nl", "ja": "ja", "ko": "ko", "zh-Hans": "zh-hans", "ar": "ar", "hi": "hi", "ru": "ru", "id": "id", "tr": "tr"};
+try{localStorage.setItem('fr-listening-lang',CODE);}catch(e){}
+function wire(){try{if(typeof applyLang==='function')applyLang(CODE);}catch(e){} var sel=document.getElementById('langSel');if(!sel)return; sel.value=CODE;
+ sel.addEventListener('change',function(ev){ev.stopImmediatePropagation();var c=sel.value;var p=MAP[c];
+  var target=SLUG?('/'+(p?p+'/':'')+SLUG+'/'):('/'+(p?p+'/':'')+"");
+  try{localStorage.setItem('fr-listening-lang',c);}catch(e){}
+  location.href=target;},true);}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',wire);else wire();
+})();</script>
+<!-- seo-related-tools -->
+<nav aria-label="Related free tools" style="max-width:720px;margin:24px auto;padding:0 16px 32px;font-family:system-ui,sans-serif"><h2 style="font-size:18px">Related free tools</h2><ul style="line-height:1.9;padding-left:20px"><li><a href="/compound-interest-calculator/">Compound Interest Calculator</a></li><li><a href="/loan-calculator/">Loan Calculator</a></li><li><a href="/dividend-yield-calculator/">Dividend Yield Calculator</a></li><li><a href="/stock-average-down-calculator/">Stock Average Down Calculator</a></li><li><a href="/kelly-criterion-calculator/">Kelly Criterion Calculator</a></li><li><a href="/percentage-calculator/">Percentage Calculator</a></li><li><a href="/discount-calculator/">Discount Calculator</a></li><li><a href="/tip-calculator/">Tip Calculator</a></li><li><a href="https://toolingua.com/calculators.html">All calculators</a></li></ul></nav>
+</body>
+</html>

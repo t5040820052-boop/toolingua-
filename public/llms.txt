@@ -19,6 +19,7 @@
 - [Percentage Calculator](https://toolingua.com/percentage-calculator/)
 - [Log Table 1 to 100 & Logarithm Calculator (log, ln, log2)](https://toolingua.com/log-table-calculator/)
 - [Difference of Squares Calculator](https://toolingua.com/difference-of-squares-calculator/)
+- [Beneish M-Score Calculator & Financial Statement Red Flag Checker](https://toolingua.com/financial-statement-red-flag-checker/)
 
 ## Languages
 en, zh-Hant, fr, de, es, pt, it, nl, ja, ko, zh-Hans, ar, hi, ru, id, tr

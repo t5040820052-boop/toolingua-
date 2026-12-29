@@ -482,6 +482,13 @@
    "h1": "Difference of Squares Calculator",
    "sub": "Factor and evaluate a² − b² with the difference of squares formula, step by step.",
    "seo_html": "<h2>The difference of squares formula</h2><p>For any a and b, a² − b² = (a + b)(a − b). It turns hard subtractions into easy multiplications: 101² − 99² = (101 + 99)(101 − 99) = 200 × 2 = 400, and 52² − 48² = 100 × 4 = 400. It also factors expressions: x² − 25 = (x + 5)(x − 5), and 9x² − 16 = (3x + 4)(3x − 4). Working backwards, (a + b)(a − b) expands to a² − b² because the cross terms +ab and −ab cancel. Enter a and b above to see the factorization and the value.</p>"
+  },
+  "financial-statement-red-flag-checker": {
+   "title": "Beneish M-Score Calculator & Financial Statement Red Flag Checker | Toolingua",
+   "meta": "Free Beneish M-Score calculator with automatic Taiwan stock statement fetch, accrual and receivables red flags, non-financial footprint divergence, governance checklist and Benford law test. M-Score above -1.78 flags manipulation risk.",
+   "h1": "Beneish M-Score & Financial Red Flag Checker",
+   "sub": "Enter a Taiwan stock code to fetch statements automatically, or type any company numbers: Beneish M-Score, cash quality, non-financial footprint, governance flags and Benford check in one score.",
+   "seo_html": "<h2>How the red-flag system works</h2><p>The Beneish M-Score combines eight ratios — receivables vs sales (DSRI), gross margin (GMI), asset quality (AQI), sales growth (SGI), depreciation (DEPI), overhead (SGAI), leverage (LVGI) and accruals (TATA) — into one score; above -1.78 resembles known earnings manipulators, below -2.22 is relatively clean. This checker adds what accountants can most easily make balance: cash quality (profit vs operating cash flow), hidden accounts (other receivables, prepayments, contract assets), related-party sales, plus two layers outside the ledger — non-financial footprint divergence (revenue growth vs employees, electricity, stores and product searches) and governance behaviour (auditor changes, restatements, director pledges). A Benford first-digit test is included for large raw datasets of 300+ amounts; it is not meaningful on a handful of statement lines. A high total score means “worth investigating”, never proof of fraud.</p>"
   }
  },
  "ui_strings": [

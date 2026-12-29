@@ -30,7 +30,7 @@ CALC_LABEL = {"en":"All calculators","zh-Hant":"全部計算器","fr":"Tous les 
 GROUPS = [
  ["french-number-converter","french-verb-conjugator","french-date-pronunciation","tcf-score-converter","delf-reading-practice","number-to-words"],
  ["recipe-scaler","cup-to-grams","oven-temperature-converter","bakers-percentage-calculator"],
- ["compound-interest-calculator","loan-calculator","dividend-yield-calculator","stock-average-down-calculator","kelly-criterion-calculator","percentage-calculator","discount-calculator","tip-calculator","sales-tax-tip-calculator"],
+ ["compound-interest-calculator","loan-calculator","dividend-yield-calculator","stock-average-down-calculator","kelly-criterion-calculator","financial-statement-red-flag-checker","percentage-calculator","discount-calculator","tip-calculator","sales-tax-tip-calculator"],
  ["herons-formula-calculator","pythagorean-theorem-calculator","quadratic-formula-calculator","circle-calculator","trapezoid-area-calculator","sphere-calculator","sequence-calculator","combination-permutation-calculator","gcd-lcm-calculator","prime-number-checker","fraction-calculator","standard-deviation-calculator","log-table-calculator","difference-of-squares-calculator","golden-ratio-calculator"],
  ["cm-to-inches-converter","kg-to-lbs-converter","miles-to-km-converter","liters-to-gallons-converter","celsius-to-fahrenheit-converter","unit-converter","angle-converter","energy-converter","pressure-converter","data-storage-converter","horsepower-to-kw-converter","speed-distance-time-calculator","time-duration-converter"],
  ["age-calculator","chinese-age-calculator","lunar-calendar-converter","chinese-zodiac-calculator","julian-calendar-converter","date-difference-calculator","due-date-calculator"],
@@ -192,7 +192,7 @@ write(os.path.join(ROOT, "og-image.svg"),
 top = ["french-number-converter","french-verb-conjugator","delf-reading-practice",
  "tcf-score-converter","sales-tax-tip-calculator","plant-care-guide","bmi-calculator",
  "compound-interest-calculator","loan-calculator","percentage-calculator",
- "log-table-calculator","difference-of-squares-calculator"]
+ "log-table-calculator","difference-of-squares-calculator","financial-statement-red-flag-checker"]
 llms = ["# Toolingua", "",
  "> Free online calculators, converters and French language learning tools in 16 languages. No sign-up; calculations run in the browser.", "",
  "## Main pages", f"- [All calculators]({BASE}/calculators.html)",

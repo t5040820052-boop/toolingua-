@@ -702,6 +702,13 @@
    "h1": "İki kare farkı hesaplayıcı",
    "sub": "İki kare farkı hesaplayıcı: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
    "seo_html": "<h2>Nasıl çalışır</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
+  },
+  "financial-statement-red-flag-checker": {
+   "title": "Beneish M-Skoru ve finansal kırmızı bayraklar | Toolingua",
+   "meta": "Beneish M-Skoru ve finansal kırmızı bayraklar ücretsiz çevrimiçi. M-Score > -1.78 = manipulation risk flag Anında sonuç, kayıt gerekmez.",
+   "h1": "Beneish M-Skoru ve finansal kırmızı bayraklar",
+   "sub": "Beneish M-Skoru ve finansal kırmızı bayraklar: ücretsiz çevrimiçi, anında sonuç, kayıt gerekmez.",
+   "seo_html": "<h2>Nasıl çalışır</h2><p>M = -4.84 + 0.920·DSRI + 0.528·GMI + 0.404·AQI + 0.892·SGI + 0.115·DEPI - 0.172·SGAI + 4.679·TATA - 0.327·LVGI. M-Score &gt; -1.78 = manipulation risk flag.</p><p>Ücretsiz, kayıt gerekmez. Hesaplama tamamen tarayıcınızda yapılır.</p>"
   }
  }
 }

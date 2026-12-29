@@ -702,6 +702,13 @@
    "h1": "Calculateur de différence de carrés",
    "sub": "Calculateur de différence de carrés gratuit en ligne, résultat instantané, sans inscription.",
    "seo_html": "<h2>Comment ça marche</h2><p>a² − b² = (a + b)(a − b). 101² − 99² = 200 × 2 = 400.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
+  },
+  "financial-statement-red-flag-checker": {
+   "title": "Score M de Beneish et signaux financiers | Toolingua",
+   "meta": "Score M de Beneish et signaux financiers gratuit en ligne. M-Score > -1.78 = manipulation risk flag Résultat instantané, sans inscription.",
+   "h1": "Score M de Beneish et signaux financiers",
+   "sub": "Score M de Beneish et signaux financiers gratuit en ligne, résultat instantané, sans inscription.",
+   "seo_html": "<h2>Comment ça marche</h2><p>M = -4.84 + 0.920·DSRI + 0.528·GMI + 0.404·AQI + 0.892·SGI + 0.115·DEPI - 0.172·SGAI + 4.679·TATA - 0.327·LVGI. M-Score &gt; -1.78 = manipulation risk flag.</p><p>Gratuit, sans inscription. Le calcul se fait entièrement dans votre navigateur.</p>"
   }
  }
 }
